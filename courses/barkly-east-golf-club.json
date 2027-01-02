@@ -4,17 +4,8 @@
   "club": "Barkly East Golf Club",
   "country": "ZA",
   "region": "Eastern Cape",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    4,
-    5,
-    4,
-    3,
-    4,
-    3,
-    5,
     4,
     4,
     4,
@@ -44,7 +35,8 @@
           "slopeRating": 137,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -64,33 +56,25 @@
           "slopeRating": 120,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    5,
-    13,
-    11,
     3,
-    17,
-    9,
-    1,
-    15,
     7,
-    10,
-    16,
-    2,
-    14,
     6,
-    12,
+    2,
+    9,
+    5,
+    1,
     8,
-    18,
     4
   ],
   "lat": -30.968566,
   "lon": 27.608023,
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (BARKLY EAST GOLF CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (BARKLY EAST GOLF CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://satop100courses.com/the-a-z-of-sa-golf-courses/ (scitani 414 hrist pridruzenych ke GolfRSA, 2023) (overeno 2027-01-02)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -98,5 +82,5 @@
       "note": "web klubu neuveden nebo nefunguje"
     }
   },
-  "updatedAt": "2027-01-01T12:00:00.000Z"
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

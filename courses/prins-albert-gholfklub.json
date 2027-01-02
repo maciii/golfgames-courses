@@ -4,17 +4,8 @@
   "club": "Prins Albert Gholfklub",
   "country": "ZA",
   "region": "Western Cape",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    4,
-    4,
-    4,
-    3,
-    4,
-    5,
-    4,
-    3,
     5,
     4,
     4,
@@ -44,28 +35,20 @@
           "slopeRating": 122,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    4,
-    6,
-    10,
-    12,
-    14,
     2,
-    8,
-    16,
-    18,
     3,
-    9,
-    7,
-    11,
-    13,
-    1,
     5,
-    15,
-    17
+    6,
+    7,
+    1,
+    4,
+    8,
+    9
   ],
   "lat": -33.210597,
   "lon": 22.038076,
@@ -73,7 +56,7 @@
     "phone": "+27 23 541 1312"
   },
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (Prins Albert Gholfklub / PRINS ALBERT GOLF CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (Prins Albert Gholfklub / PRINS ALBERT GOLF CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://wheretogolf.co.za/princealbert/ a https://sosgolf.co.za/golf-courses/coastal-courses/southern-cape-golf-courses/prince-albert-golf-club/ (overeno 2027-01-02)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -81,5 +64,5 @@
       "note": "web klubu neuveden nebo nefunguje"
     }
   },
-  "updatedAt": "2027-01-01T12:00:00.000Z"
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

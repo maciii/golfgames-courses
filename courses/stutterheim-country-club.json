@@ -4,17 +4,8 @@
   "club": "Stutterheim Country Club",
   "country": "ZA",
   "region": "Eastern Cape",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    4,
-    3,
-    4,
-    4,
-    5,
-    4,
-    4,
-    3,
     5,
     4,
     3,
@@ -44,7 +35,8 @@
           "slopeRating": 135,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -64,7 +56,8 @@
           "slopeRating": 129,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -84,55 +77,38 @@
           "slopeRating": 128,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    3,
-    15,
-    17,
-    7,
-    5,
-    13,
-    1,
-    11,
-    9,
-    8,
-    18,
-    12,
     2,
-    6,
-    14,
-    10,
+    8,
+    9,
     4,
-    16
+    3,
+    7,
+    1,
+    6,
+    5
   ],
   "women": {
     "strokeIndex": [
-      3,
-      17,
-      15,
-      7,
-      5,
-      11,
-      1,
-      9,
-      13,
-      4,
-      6,
-      16,
       2,
-      12,
+      9,
       8,
-      14,
-      10,
-      18
+      4,
+      3,
+      6,
+      1,
+      5,
+      7
     ]
   },
   "lat": -32.563853,
   "lon": 27.411522,
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (STUTTERHEIM COUNTRY CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (STUTTERHEIM COUNTRY CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://satop100courses.com/the-a-z-of-sa-golf-courses/ (scitani 414 hrist pridruzenych ke GolfRSA, 2023) (overeno 2027-01-02)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -140,5 +116,5 @@
       "note": "web klubu neuveden nebo nefunguje"
     }
   },
-  "updatedAt": "2027-01-01T12:00:00.000Z"
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

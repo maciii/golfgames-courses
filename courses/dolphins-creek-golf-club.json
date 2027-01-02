@@ -4,17 +4,8 @@
   "club": "Dolphins Creek Golf Club",
   "country": "ZA",
   "region": "Western Cape",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    4,
-    4,
-    4,
-    3,
-    3,
-    4,
-    4,
-    3,
     3,
     4,
     4,
@@ -44,7 +35,8 @@
           "slopeRating": 103,
           "par": 64
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -64,7 +56,8 @@
           "slopeRating": 102,
           "par": 64
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -76,21 +69,12 @@
     9,
     5,
     11,
-    13,
-    18,
-    8,
-    2,
-    16,
-    4,
-    10,
-    6,
-    12,
-    14
+    13
   ],
   "lat": -34.049812,
   "lon": 22.239075,
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (Dolphins Creek Country Estate Golf Club / DOLPHINS CREEK GOLF CLUB), overeno 2027-01-01; poloha podle svazu, v OpenStreetMap neoverena, muze byt priblizna",
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (Dolphins Creek Country Estate Golf Club / DOLPHINS CREEK GOLF CLUB), overeno 2027-01-01; poloha podle svazu, v OpenStreetMap neoverena, muze byt priblizna; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://satop100courses.com/the-a-z-of-sa-golf-courses/ (scitani 414 hrist pridruzenych ke GolfRSA, 2023) (overeno 2027-01-02)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -98,5 +82,5 @@
       "note": "web klubu neuveden nebo nefunguje"
     }
   },
-  "updatedAt": "2027-01-01T12:00:00.000Z"
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

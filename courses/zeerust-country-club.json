@@ -4,17 +4,8 @@
   "club": "Zeerust Country Club",
   "country": "ZA",
   "region": "North West",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    4,
-    4,
-    3,
-    3,
-    5,
-    4,
-    3,
-    4,
     5,
     4,
     4,
@@ -44,7 +35,8 @@
           "slopeRating": 137,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -64,33 +56,25 @@
           "slopeRating": 125,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    9,
-    13,
     5,
-    17,
     7,
     3,
-    1,
-    15,
-    11,
-    2,
-    18,
-    8,
-    14,
-    10,
-    6,
+    9,
     4,
-    16,
-    12
+    2,
+    1,
+    8,
+    6
   ],
   "lat": -25.54639,
   "lon": 26.070191,
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (ZEERUST COUNTRY CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (ZEERUST COUNTRY CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://satop100courses.com/the-a-z-of-sa-golf-courses/ (scitani 414 hrist pridruzenych ke GolfRSA, 2023) (overeno 2027-01-02)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -98,5 +82,5 @@
       "note": "web klubu neuveden nebo nefunguje"
     }
   },
-  "updatedAt": "2027-01-01T12:00:00.000Z"
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

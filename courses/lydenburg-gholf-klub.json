@@ -4,17 +4,8 @@
   "club": "Lydenburg Gholf Klub",
   "country": "ZA",
   "region": "Mpumalanga",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    5,
-    4,
-    4,
-    4,
-    3,
-    4,
-    3,
-    5,
     4,
     5,
     4,
@@ -44,7 +35,8 @@
           "slopeRating": 131,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -64,7 +56,8 @@
           "slopeRating": 127,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -84,28 +77,20 @@
           "slopeRating": 122,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    5,
-    7,
-    15,
-    11,
     3,
-    13,
-    1,
-    17,
-    9,
+    4,
     8,
     6,
-    16,
-    14,
-    4,
-    12,
     2,
-    18,
-    10
+    7,
+    1,
+    9,
+    5
   ],
   "lat": -25.090031,
   "lon": 30.465833,
@@ -113,7 +98,7 @@
     "phone": "+27 87 802 8341"
   },
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (Lydenburg Gholf Klub), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (Lydenburg Gholf Klub), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://satop100courses.com/the-a-z-of-sa-golf-courses/ (scitani 414 hrist pridruzenych ke GolfRSA, 2023) (overeno 2027-01-02)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -121,5 +106,5 @@
       "note": "web klubu neuveden nebo nefunguje"
     }
   },
-  "updatedAt": "2027-01-01T12:00:00.000Z"
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

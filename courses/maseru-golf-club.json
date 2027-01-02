@@ -4,17 +4,8 @@
   "club": "Maseru Golf Club",
   "country": "LS",
   "region": "Maseru",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    4,
-    5,
-    4,
-    3,
-    4,
-    4,
-    4,
-    5,
     3,
     4,
     5,
@@ -44,7 +35,8 @@
           "slopeRating": 139,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -64,28 +56,20 @@
           "slopeRating": 126,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    17,
-    3,
-    7,
-    1,
-    11,
-    15,
     9,
-    5,
-    13,
-    18,
-    4,
-    8,
     2,
-    12,
-    16,
-    10,
-    14,
-    6
+    4,
+    1,
+    6,
+    8,
+    5,
+    3,
+    7
   ],
   "lat": -29.309786,
   "lon": 27.470834,
@@ -93,7 +77,7 @@
     "email": "maserugolfclub@gmail.com"
   },
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (MASERU GOLF CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (MASERU GOLF CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://satop100courses.com/the-a-z-of-sa-golf-courses/ (scitani 414 hrist pridruzenych ke GolfRSA, 2023) (overeno 2027-01-02)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -101,5 +85,5 @@
       "note": "web klubu neuveden nebo nefunguje"
     }
   },
-  "updatedAt": "2027-01-01T12:00:00.000Z"
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

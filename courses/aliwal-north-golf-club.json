@@ -4,17 +4,8 @@
   "club": "Aliwal North Golf Club",
   "country": "ZA",
   "region": "Eastern Cape",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    5,
-    4,
-    5,
-    4,
-    4,
-    3,
     4,
     3,
     4,
@@ -44,7 +35,8 @@
           "slopeRating": 147,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "front",
@@ -64,33 +56,25 @@
           "slopeRating": 130,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    12,
-    14,
-    2,
-    8,
-    18,
-    4,
-    10,
     6,
-    16,
-    11,
-    15,
-    1,
-    5,
-    17,
-    3,
-    9,
     7,
-    13
+    1,
+    4,
+    9,
+    2,
+    5,
+    3,
+    8
   ],
   "lat": -30.698329,
   "lon": 26.719662,
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (ALIWAL NORTH GOLF CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (ALIWAL NORTH GOLF CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://satop100courses.com/the-a-z-of-sa-golf-courses/ (scitani 414 hrist pridruzenych ke GolfRSA, 2023) (overeno 2027-01-02)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -98,5 +82,5 @@
       "note": "web klubu neuveden nebo nefunguje"
     }
   },
-  "updatedAt": "2027-01-01T12:00:00.000Z"
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

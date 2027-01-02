@@ -4,17 +4,8 @@
   "club": "Bosch Hoek Golf Club",
   "country": "ZA",
   "region": "KwaZulu-Natal",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    5,
-    4,
-    3,
-    5,
-    3,
-    4,
-    4,
     4,
     4,
     5,
@@ -44,7 +35,8 @@
           "slopeRating": 153,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -64,7 +56,8 @@
           "slopeRating": 148,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -84,28 +77,20 @@
           "slopeRating": 132,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    15,
-    17,
-    3,
-    5,
-    13,
+    8,
     9,
-    11,
-    1,
-    7,
-    14,
-    18,
-    6,
     2,
-    12,
-    10,
-    16,
-    4,
-    8
+    3,
+    7,
+    5,
+    6,
+    1,
+    4
   ],
   "lat": -29.350267,
   "lon": 30.094221,
@@ -115,6 +100,6 @@
     "email": "golf@boschhoek.co.za"
   },
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (BOSCH HOEK GOLF CLUB / BOSCH HOEK COUNTRY CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T12:00:00.000Z"
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (BOSCH HOEK GOLF CLUB / BOSCH HOEK COUNTRY CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://satop100courses.com/the-a-z-of-sa-golf-courses/ (scitani 414 hrist pridruzenych ke GolfRSA, 2023) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

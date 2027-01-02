@@ -4,17 +4,8 @@
   "club": "Heidelberg Golf Club (Cape)",
   "country": "ZA",
   "region": "Western Cape",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    3,
-    4,
-    4,
-    3,
-    4,
-    4,
-    5,
-    4,
     5,
     3,
     4,
@@ -44,7 +35,8 @@
           "slopeRating": 133,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -64,28 +56,20 @@
           "slopeRating": 125,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    5,
-    13,
-    9,
-    11,
-    15,
-    1,
-    7,
-    17,
     3,
-    4,
-    14,
-    12,
-    10,
-    18,
-    2,
+    7,
+    5,
     6,
-    16,
-    8
+    8,
+    1,
+    4,
+    9,
+    2
   ],
   "lat": -34.085805,
   "lon": 20.963641,
@@ -93,7 +77,7 @@
     "phone": "+27 28 007 0433"
   },
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (HEIDELBERG GOLF CLUB (CAPE)), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (HEIDELBERG GOLF CLUB (CAPE)), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://satop100courses.com/the-a-z-of-sa-golf-courses/ (scitani 414 hrist pridruzenych ke GolfRSA, 2023) (overeno 2027-01-02)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -101,5 +85,5 @@
       "note": "web klubu neuveden nebo nefunguje"
     }
   },
-  "updatedAt": "2027-01-01T12:00:00.000Z"
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

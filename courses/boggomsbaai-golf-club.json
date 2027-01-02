@@ -4,17 +4,8 @@
   "club": "Boggomsbaai Golf Club",
   "country": "ZA",
   "region": "Western Cape",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    5,
-    4,
-    5,
-    4,
-    3,
-    4,
-    4,
-    3,
     4,
     5,
     4,
@@ -44,7 +35,8 @@
           "slopeRating": 146,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -64,7 +56,8 @@
           "slopeRating": 127,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -76,16 +69,7 @@
     17,
     1,
     15,
-    11,
-    10,
-    6,
-    14,
-    8,
-    4,
-    18,
-    2,
-    16,
-    12
+    11
   ],
   "lat": -34.261158,
   "lon": 21.906408,
@@ -95,6 +79,6 @@
     "email": "admin@boggomsgolf.co.za"
   },
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (BOGGOMSBAAI GOLF CLUB), overeno 2027-01-01; poloha podle svazu, v OpenStreetMap neoverena, muze byt priblizna; pary a stroke index souhlasi s kartou klubu https://boggomsgolf.co.za/wp-content/uploads/2026/11/BOGGOMSBAAI-SCORECARD-2026-5_page-0002.jpg",
-  "updatedAt": "2027-01-01T12:00:00.000Z"
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (BOGGOMSBAAI GOLF CLUB), overeno 2027-01-01; poloha podle svazu, v OpenStreetMap neoverena, muze byt priblizna; pary a stroke index souhlasi s kartou klubu https://boggomsgolf.co.za/wp-content/uploads/2026/11/BOGGOMSBAAI-SCORECARD-2026-5_page-0002.jpg; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://satop100courses.com/the-a-z-of-sa-golf-courses/ (scitani 414 hrist pridruzenych ke GolfRSA, 2023) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

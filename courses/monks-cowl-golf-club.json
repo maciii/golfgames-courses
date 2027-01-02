@@ -4,17 +4,8 @@
   "club": "Monks Cowl Golf Club",
   "country": "ZA",
   "region": "KwaZulu-Natal",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    5,
-    4,
-    4,
-    3,
-    4,
-    4,
     4,
     4,
     3,
@@ -44,7 +35,8 @@
           "slopeRating": 132,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -64,49 +56,32 @@
           "slopeRating": 123,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    7,
-    17,
-    13,
-    5,
-    11,
-    1,
-    15,
-    3,
-    9,
-    6,
-    12,
-    18,
     4,
-    16,
-    2,
-    10,
+    9,
+    7,
+    3,
+    6,
+    1,
     8,
-    14
+    2,
+    5
   ],
   "women": {
     "strokeIndex": [
-      5,
-      11,
-      13,
       3,
-      15,
-      1,
-      17,
-      9,
-      7,
-      10,
       6,
-      18,
+      7,
       2,
-      14,
-      4,
-      16,
       8,
-      12
+      1,
+      9,
+      5,
+      4
     ]
   },
   "lat": -29.048159,
@@ -117,6 +92,6 @@
     "email": "admin@monkscowlgolfclub.co.za"
   },
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (MONKS COWL GOLF CLUB / MONKS COWL COUNTRY CLUB), overeno 2027-01-01; poloha podle svazu, v OpenStreetMap neoverena, muze byt priblizna",
-  "updatedAt": "2027-01-01T12:00:00.000Z"
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (MONKS COWL GOLF CLUB / MONKS COWL COUNTRY CLUB), overeno 2027-01-01; poloha podle svazu, v OpenStreetMap neoverena, muze byt priblizna; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://satop100courses.com/the-a-z-of-sa-golf-courses/ (scitani 414 hrist pridruzenych ke GolfRSA, 2023) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }
