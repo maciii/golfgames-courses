@@ -4,17 +4,8 @@
   "club": "Titahi Golf Club",
   "country": "NZ",
   "region": "Wellington",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    4,
-    4,
-    4,
-    4,
-    3,
-    4,
-    3,
-    4,
     5,
     4,
     4,
@@ -44,7 +35,8 @@
           "slopeRating": 125,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -64,7 +56,8 @@
           "slopeRating": 117,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "orange",
@@ -84,40 +77,23 @@
           "slopeRating": 98,
           "par": 74
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    3,
-    9,
-    15,
+    2,
     5,
-    14,
-    7,
-    16,
-    10,
-    1,
     8,
+    3,
+    7,
     4,
-    17,
+    9,
     6,
-    12,
-    11,
-    18,
-    13,
-    2
+    1
   ],
   "women": {
     "pars": [
-      5,
-      4,
-      4,
-      4,
-      4,
-      3,
-      4,
-      3,
-      5,
       5,
       4,
       4,
@@ -130,23 +106,14 @@
     ],
     "strokeIndex": [
       1,
-      14,
-      13,
-      3,
-      7,
-      9,
-      17,
-      10,
-      5,
-      2,
-      15,
-      16,
-      4,
       8,
-      11,
-      18,
-      12,
-      6
+      7,
+      2,
+      4,
+      5,
+      9,
+      6,
+      3
     ]
   },
   "lat": -41.099248,
@@ -156,6 +123,6 @@
     "phone": "+64 4 236 7334"
   },
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Titahi Golf Club / Titahi), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Titahi Golf Club / Titahi), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: http://www.titahigolf.kiwi.nz/course.html (klub popisuje jen 9 jamek hranych dvakrat) (overeno 2027-01-01)",
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

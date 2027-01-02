@@ -4,17 +4,8 @@
   "club": "Charteris Bay Golf Club",
   "country": "NZ",
   "region": "Canterbury",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    4,
-    3,
-    5,
-    3,
-    5,
-    4,
-    4,
-    3,
     5,
     4,
     3,
@@ -44,7 +35,8 @@
           "slopeRating": 121,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -64,49 +56,32 @@
           "slopeRating": 112,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    11,
-    1,
-    9,
-    7,
-    15,
-    13,
-    3,
-    17,
-    5,
-    12,
-    2,
-    16,
     6,
-    14,
-    10,
+    1,
+    5,
     4,
-    18,
-    8
+    8,
+    7,
+    2,
+    9,
+    3
   ],
   "women": {
     "strokeIndex": [
-      3,
-      7,
-      17,
-      5,
-      15,
-      9,
-      1,
-      13,
-      11,
       2,
-      6,
-      16,
       4,
-      18,
-      10,
+      9,
+      3,
       8,
-      12,
-      14
+      5,
+      1,
+      7,
+      6
     ]
   },
   "lat": -43.657131,
@@ -115,7 +90,7 @@
     "web": "http://www.charterisbay.co.nz"
   },
   "source": "manual",
-  "attribution": "Karta klubu (pary a indexy): http://www.charterisbay.co.nz/SiteAssets/Public/42/GetFile/CBGC-Scorecard.pdf, overeno 2027-01-01; ostatni udaje svaz; Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Charteris Bay Golf Club / Charteris Bay), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta klubu (pary a indexy): http://www.charterisbay.co.nz/SiteAssets/Public/42/GetFile/CBGC-Scorecard.pdf, overeno 2027-01-01; ostatni udaje svaz; Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Charteris Bay Golf Club / Charteris Bay), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -123,5 +98,5 @@
       "note": "bez telefonu a e-mailu"
     }
   },
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

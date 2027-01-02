@@ -4,17 +4,8 @@
   "club": "Kapiti Golf Club",
   "country": "NZ",
   "region": "Wellington",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    3,
-    4,
-    4,
-    4,
-    4,
-    4,
     4,
     3,
     4,
@@ -44,7 +35,8 @@
           "slopeRating": 111,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -64,28 +56,20 @@
           "slopeRating": 110,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    10,
-    8,
-    12,
-    16,
-    1,
-    18,
-    14,
     5,
-    3,
-    11,
-    7,
-    9,
-    15,
-    2,
-    17,
-    13,
+    4,
     6,
-    4
+    8,
+    1,
+    9,
+    7,
+    3,
+    2
   ],
   "women": {
     "pars": [
@@ -97,35 +81,17 @@
       4,
       4,
       4,
-      4,
-      4,
-      3,
-      4,
-      3,
-      5,
-      4,
-      4,
-      4,
       4
     ],
     "strokeIndex": [
-      13,
-      12,
-      8,
-      10,
-      3,
-      18,
-      16,
+      7,
+      6,
+      4,
       5,
       2,
-      14,
-      11,
-      7,
       9,
-      4,
-      17,
-      15,
-      6,
+      8,
+      3,
       1
     ]
   },
@@ -142,6 +108,6 @@
     "source": "https://www.sporty.co.nz/kgc"
   },
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Kapiti Golf Club / Kapiti), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Kapiti Golf Club / Kapiti), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.sporty.co.nz/kgc/play-join/The-Course/Overview-1 (klub: 9 jamek) a Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

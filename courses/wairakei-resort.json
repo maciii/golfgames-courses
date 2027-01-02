@@ -4,17 +4,8 @@
   "club": "Wairakei Resort",
   "country": "NZ",
   "region": "Waikato",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    5,
-    3,
-    3,
-    3,
-    4,
-    3,
-    5,
     4,
     4,
     5,
@@ -39,7 +30,8 @@
           "slopeRating": 83,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -52,28 +44,20 @@
           "slopeRating": 90,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    8,
-    2,
     4,
-    12,
-    6,
-    10,
-    16,
-    18,
-    14,
-    7,
     1,
+    2,
+    6,
     3,
-    13,
     5,
+    8,
     9,
-    11,
-    15,
-    17
+    7
   ],
   "lat": -38.627327,
   "lon": 176.085829,
@@ -82,6 +66,6 @@
     "phone": "+64 7 374 9004"
   },
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Wairakei Resort / Wairakei Resort), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Wairakei Resort / Wairakei Resort), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.wairakei.co.nz/ (klub: 9 jamek) a Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

@@ -4,17 +4,8 @@
   "club": "Takaka Golf Club",
   "country": "NZ",
   "region": "Tasman",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    4,
-    4,
-    5,
-    3,
-    5,
-    3,
     4,
     4,
     3,
@@ -39,7 +30,8 @@
           "slopeRating": 117,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -52,28 +44,20 @@
           "slopeRating": 117,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    8,
-    1,
-    18,
-    14,
-    3,
-    6,
-    10,
-    12,
-    16,
-    2,
-    5,
-    17,
-    13,
     4,
-    7,
+    1,
     9,
-    11,
-    15
+    7,
+    2,
+    3,
+    5,
+    6,
+    8
   ],
   "women": {
     "pars": [
@@ -85,36 +69,18 @@
       5,
       3,
       5,
-      3,
-      4,
-      5,
-      3,
-      4,
-      4,
-      5,
-      3,
-      5,
       3
     ],
     "strokeIndex": [
-      3,
-      11,
-      17,
-      13,
-      7,
       2,
-      5,
-      9,
-      15,
-      4,
-      12,
-      18,
-      14,
-      8,
-      1,
       6,
-      10,
-      16
+      9,
+      7,
+      4,
+      1,
+      3,
+      5,
+      8
     ]
   },
   "lat": -40.833231,
@@ -129,6 +95,6 @@
     "source": "https://www.takakagolfclub.co.nz/"
   },
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Takaka Golf Club / Takaka), overeno 2027-01-01; souhlasi s kartou klubu: https://www.takakagolfclub.co.nz/course; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Takaka Golf Club / Takaka), overeno 2027-01-01; souhlasi s kartou klubu: https://www.takakagolfclub.co.nz/course; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.takakagolfclub.co.nz/ (klub: 9 jamek) a Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

@@ -4,17 +4,8 @@
   "club": "Tokarahi Golf Club",
   "country": "NZ",
   "region": "Canterbury",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    3,
-    4,
-    4,
-    4,
-    5,
-    3,
-    4,
-    4,
     5,
     3,
     4,
@@ -39,7 +30,8 @@
           "slopeRating": 122,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -52,7 +44,8 @@
           "slopeRating": 117,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -64,28 +57,10 @@
     3,
     15,
     7,
-    13,
-    12,
-    18,
-    2,
-    10,
-    6,
-    4,
-    16,
-    8,
-    14
+    13
   ],
   "women": {
     "pars": [
-      4,
-      3,
-      5,
-      4,
-      4,
-      5,
-      3,
-      4,
-      4,
       4,
       3,
       5,
@@ -98,23 +73,14 @@
     ],
     "strokeIndex": [
       1,
-      18,
       9,
-      13,
-      7,
       5,
-      15,
-      3,
-      11,
-      2,
-      17,
-      10,
-      14,
-      8,
-      6,
-      16,
+      7,
       4,
-      12
+      3,
+      8,
+      2,
+      6
     ]
   },
   "lat": -44.937929,
@@ -128,6 +94,6 @@
     "source": "https://tokarahigolf.club/"
   },
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Tokarahi Golf Club / Tokarahi), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Tokarahi Golf Club / Tokarahi), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://tokarahigolf.club/ (klub: 9 jamek) a Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

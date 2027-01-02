@@ -4,17 +4,8 @@
   "club": "Lawrence Golf Club",
   "country": "NZ",
   "region": "Otago",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    4,
-    4,
-    5,
-    3,
-    5,
-    3,
     4,
     3,
     4,
@@ -44,7 +35,8 @@
           "slopeRating": 121,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -64,49 +56,32 @@
           "slopeRating": 112,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    11,
-    17,
+    6,
+    9,
+    3,
+    4,
+    1,
     5,
     7,
-    1,
-    9,
-    13,
-    3,
-    15,
-    12,
-    18,
-    6,
-    8,
-    14,
-    10,
     2,
-    4,
-    16
+    8
   ],
   "women": {
     "strokeIndex": [
-      11,
-      17,
-      7,
-      5,
-      1,
-      9,
-      14,
-      3,
-      13,
-      12,
-      18,
-      8,
       6,
-      15,
-      10,
-      2,
+      9,
       4,
-      16
+      3,
+      1,
+      5,
+      8,
+      2,
+      7
     ]
   },
   "lat": -45.906532,
@@ -116,6 +91,6 @@
     "phone": "+64 3 485 9628"
   },
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Lawrence Golf Club / Lawrence), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Lawrence Golf Club / Lawrence), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

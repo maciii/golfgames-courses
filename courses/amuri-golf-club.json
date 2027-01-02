@@ -4,17 +4,8 @@
   "club": "Amuri Golf Club",
   "country": "NZ",
   "region": "Canterbury",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    3,
-    4,
-    4,
-    3,
-    3,
-    5,
-    4,
-    5,
     5,
     3,
     4,
@@ -44,7 +35,8 @@
           "slopeRating": 126,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -64,49 +56,32 @@
           "slopeRating": 118,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
     1,
-    15,
-    4,
-    10,
-    11,
-    18,
-    5,
-    9,
-    14,
-    2,
-    13,
-    6,
-    7,
-    16,
-    17,
-    3,
     8,
-    12
+    2,
+    5,
+    6,
+    9,
+    3,
+    4,
+    7
   ],
   "women": {
     "strokeIndex": [
       1,
-      18,
-      6,
-      8,
-      14,
-      16,
-      4,
-      11,
       9,
-      7,
-      13,
-      5,
       3,
-      17,
-      15,
+      4,
+      7,
+      8,
       2,
-      12,
-      10
+      6,
+      5
     ]
   },
   "lat": -42.658934,
@@ -115,7 +90,7 @@
     "email": "play@amurigolfclub.co.nz"
   },
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Amuri Golf Club / Amuri), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Amuri Golf Club / Amuri), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -123,5 +98,5 @@
       "note": "web klubu neuveden nebo nefunguje"
     }
   },
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

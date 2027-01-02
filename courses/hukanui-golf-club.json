@@ -4,17 +4,8 @@
   "club": "Hukanui Golf Club",
   "country": "NZ",
   "region": "Waikato",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    5,
-    5,
-    4,
-    3,
-    4,
-    4,
-    3,
     4,
     3,
     5,
@@ -44,7 +35,8 @@
           "slopeRating": 127,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "white-short",
@@ -59,7 +51,8 @@
           "slopeRating": 113,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -72,7 +65,8 @@
           "slopeRating": 120,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "purple",
@@ -92,7 +86,8 @@
           "slopeRating": 95,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -104,37 +99,19 @@
     15,
     11,
     1,
-    17,
-    10,
-    4,
-    8,
-    14,
-    6,
-    16,
-    12,
-    2,
-    18
+    17
   ],
   "women": {
     "strokeIndex": [
-      7,
-      9,
-      5,
-      11,
-      1,
-      15,
-      13,
-      3,
-      17,
-      8,
-      12,
-      6,
-      10,
-      2,
-      18,
-      14,
       4,
-      16
+      5,
+      3,
+      6,
+      1,
+      8,
+      7,
+      2,
+      9
     ]
   },
   "lat": -37.643823,
@@ -145,6 +122,6 @@
     "email": "hukanuigolf@xtra.co.nz"
   },
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Hukanui Golf Club / Hukanui), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Hukanui Golf Club / Hukanui), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

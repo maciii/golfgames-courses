@@ -4,17 +4,8 @@
   "club": "Castlepoint Golf Club",
   "country": "NZ",
   "region": "Wellington",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    4,
-    3,
-    3,
-    3,
-    3,
-    4,
-    4,
     4,
     4,
     4,
@@ -39,7 +30,8 @@
           "slopeRating": 98,
           "par": 64
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -52,28 +44,20 @@
           "slopeRating": 102,
           "par": 64
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    3,
-    11,
-    13,
-    9,
-    15,
-    7,
-    17,
-    5,
-    1,
-    4,
-    12,
-    14,
-    8,
-    16,
-    10,
-    18,
+    2,
     6,
-    2
+    7,
+    5,
+    8,
+    4,
+    9,
+    3,
+    1
   ],
   "lat": -40.863858,
   "lon": 176.215182,
@@ -85,7 +69,7 @@
     "source": "https://castlepointgolf.co.nz/"
   },
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Castlepoint Golf Club / Castlepoint), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Castlepoint Golf Club / Castlepoint), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -93,5 +77,5 @@
       "note": "bez telefonu a e-mailu"
     }
   },
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

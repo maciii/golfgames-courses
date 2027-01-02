@@ -4,17 +4,8 @@
   "club": "Riversdale Beach Golf Club",
   "country": "NZ",
   "region": "Wellington",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     4,
     4,
     3,
@@ -39,7 +30,8 @@
           "slopeRating": 89,
           "par": 58
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -52,49 +44,32 @@
           "slopeRating": 96,
           "par": 58
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    15,
-    2,
-    11,
-    6,
-    17,
-    4,
-    16,
     7,
-    10,
-    18,
     1,
-    5,
-    13,
-    14,
+    6,
     3,
+    9,
+    2,
     8,
-    12,
-    9
+    4,
+    5
   ],
   "women": {
     "strokeIndex": [
+      4,
+      1,
+      6,
+      3,
       8,
       2,
-      10,
-      6,
-      17,
-      5,
-      18,
-      11,
       9,
-      16,
-      1,
-      4,
-      14,
-      13,
-      3,
       7,
-      15,
-      12
+      5
     ]
   },
   "lat": -41.094609,
@@ -104,6 +79,6 @@
     "email": "office@riversdalebeachgolfclub.co.nz"
   },
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Riversdale Beach Golf Club / Riversdale Beach), overeno 2027-01-01; souhlasi s kartou klubu: https://riversdalebeachgolfclub.co.nz/golf-course/; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Riversdale Beach Golf Club / Riversdale Beach), overeno 2027-01-01; souhlasi s kartou klubu: https://riversdalebeachgolfclub.co.nz/golf-course/; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://riversdalebeachgolfclub.co.nz/ (klub: 9 jamek) a Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

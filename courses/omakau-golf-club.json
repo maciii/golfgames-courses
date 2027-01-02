@@ -4,17 +4,8 @@
   "club": "Omakau Golf Club",
   "country": "NZ",
   "region": "Otago",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    4,
-    4,
-    4,
-    3,
-    4,
-    5,
     4,
     3,
     4,
@@ -44,7 +35,8 @@
           "slopeRating": 127,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -64,7 +56,8 @@
           "slopeRating": 119,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -76,16 +69,7 @@
     1,
     15,
     7,
-    9,
-    18,
-    14,
-    6,
-    12,
-    4,
-    2,
-    16,
-    8,
-    10
+    9
   ],
   "women": {
     "pars": [
@@ -97,36 +81,18 @@
       5,
       3,
       4,
-      5,
-      4,
-      3,
-      4,
-      4,
-      4,
-      5,
-      3,
-      4,
       5
     ],
     "strokeIndex": [
-      17,
-      15,
-      1,
-      3,
       9,
-      5,
-      13,
-      11,
-      7,
-      18,
-      16,
+      8,
+      1,
       2,
-      4,
-      10,
+      5,
+      3,
+      7,
       6,
-      14,
-      12,
-      8
+      4
     ]
   },
   "lat": -45.100233,
@@ -140,7 +106,7 @@
     "source": "http://omakaugolf.co.nz"
   },
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Omakau Golf Club / Omakau), overeno 2027-01-01; souhlasi s kartou klubu: https://www.omakaugolf.co.nz/our-course; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Omakau Golf Club / Omakau), overeno 2027-01-01; souhlasi s kartou klubu: https://www.omakaugolf.co.nz/our-course; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.omakaugolf.co.nz/ (klub: 9 jamek) a Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -148,5 +114,5 @@
       "note": "bez telefonu a e-mailu"
     }
   },
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

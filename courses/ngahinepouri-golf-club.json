@@ -4,17 +4,8 @@
   "club": "Ngahinepouri Golf Club",
   "country": "NZ",
   "region": "Waikato",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    4,
-    3,
-    4,
-    4,
-    4,
-    4,
-    3,
-    5,
     5,
     4,
     3,
@@ -44,7 +35,8 @@
           "slopeRating": 128,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -64,7 +56,8 @@
           "slopeRating": 125,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "purple",
@@ -84,49 +77,32 @@
           "slopeRating": 92,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    9,
-    11,
-    15,
-    7,
-    1,
-    3,
     5,
-    13,
-    17,
-    10,
-    12,
-    16,
-    2,
-    4,
     6,
     8,
-    18,
-    14
+    4,
+    1,
+    2,
+    3,
+    7,
+    9
   ],
   "women": {
     "strokeIndex": [
-      3,
-      9,
-      15,
-      5,
-      1,
-      13,
-      7,
-      17,
-      11,
-      8,
-      14,
-      16,
-      4,
-      6,
       2,
-      10,
-      18,
-      12
+      5,
+      8,
+      3,
+      1,
+      7,
+      4,
+      9,
+      6
     ]
   },
   "lat": -37.896087,
@@ -136,6 +112,6 @@
     "email": "pourigolf@xtra.co.nz"
   },
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Ngahinepouri Golf Club / Ngahinepouri), overeno 2027-01-01; souhlasi s kartou klubu: https://www.countrygolf.co.nz/uploads/1/5/0/3/15033130/scorecard_orig.jpg; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Ngahinepouri Golf Club / Ngahinepouri), overeno 2027-01-01; souhlasi s kartou klubu: https://www.countrygolf.co.nz/uploads/1/5/0/3/15033130/scorecard_orig.jpg; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.countrygolf.co.nz/ (klub: 9 jamek) a Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

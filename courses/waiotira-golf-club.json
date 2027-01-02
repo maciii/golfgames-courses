@@ -4,17 +4,8 @@
   "club": "Waiotira Golf Club",
   "country": "NZ",
   "region": "Northland",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    5,
-    4,
-    4,
-    3,
-    4,
-    4,
-    3,
-    4,
     4,
     5,
     4,
@@ -44,7 +35,8 @@
           "slopeRating": 124,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -64,7 +56,8 @@
           "slopeRating": 118,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "purple",
@@ -84,28 +77,20 @@
           "slopeRating": 86,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    4,
     3,
-    7,
-    18,
-    12,
-    16,
-    1,
-    10,
-    14,
-    5,
     2,
-    13,
+    4,
+    9,
     6,
     8,
-    15,
-    9,
-    17,
-    11
+    1,
+    5,
+    7
   ],
   "women": {
     "pars": [
@@ -117,36 +102,18 @@
       4,
       4,
       3,
-      4,
-      5,
-      5,
-      4,
-      4,
-      3,
-      4,
-      4,
-      3,
       4
     ],
     "strokeIndex": [
-      17,
-      1,
-      3,
-      13,
-      15,
-      11,
-      5,
       9,
-      7,
-      14,
+      1,
       2,
-      6,
-      4,
-      16,
-      12,
+      7,
       8,
-      18,
-      10
+      6,
+      3,
+      5,
+      4
     ]
   },
   "lat": -35.938373,
@@ -159,7 +126,7 @@
     "source": "http://www.sporty.co.nz/waiotiragolf"
   },
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Waiotira Golf Club / Waiotira), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Waiotira Golf Club / Waiotira), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.sporty.co.nz/waiotiragolf (klub: 9 jamek) a Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -167,5 +134,5 @@
       "note": "bez telefonu a e-mailu"
     }
   },
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

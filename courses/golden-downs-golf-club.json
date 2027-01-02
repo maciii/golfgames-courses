@@ -4,17 +4,8 @@
   "club": "Golden Downs Golf Club",
   "country": "NZ",
   "region": "Tasman",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    3,
-    4,
-    3,
-    4,
-    5,
-    3,
-    5,
-    4,
     5,
     3,
     4,
@@ -39,7 +30,8 @@
           "slopeRating": 116,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "white",
@@ -54,7 +46,8 @@
           "slopeRating": 113,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -67,49 +60,32 @@
           "slopeRating": 110,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    5,
-    15,
-    12,
-    10,
     3,
-    1,
-    17,
-    7,
-    11,
-    6,
-    16,
-    14,
-    18,
-    4,
-    2,
-    9,
     8,
-    13
+    7,
+    5,
+    2,
+    1,
+    9,
+    4,
+    6
   ],
   "women": {
     "strokeIndex": [
-      6,
-      16,
-      12,
-      11,
       4,
-      1,
-      15,
-      2,
       9,
       7,
-      17,
-      13,
-      18,
-      5,
-      8,
-      14,
+      6,
       3,
-      10
+      1,
+      8,
+      2,
+      5
     ]
   },
   "lat": -41.490299,
@@ -118,7 +94,7 @@
     "email": "goldendownsgc@gmail.com"
   },
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Golden Downs Golf Club / Golden Downs), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; par 5 na seste jamce ma podle svazu pres 640 m",
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Golden Downs Golf Club / Golden Downs), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; par 5 na seste jamce ma podle svazu pres 640 m; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -126,5 +102,5 @@
       "note": "web klubu neuveden nebo nefunguje"
     }
   },
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

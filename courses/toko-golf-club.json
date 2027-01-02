@@ -4,17 +4,8 @@
   "club": "Toko Golf Club",
   "country": "NZ",
   "region": "Otago",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    4,
-    4,
-    3,
-    4,
-    4,
-    4,
-    4,
     4,
     4,
     4,
@@ -44,7 +35,8 @@
           "slopeRating": 128,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -64,28 +56,20 @@
           "slopeRating": 121,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    4,
-    6,
-    17,
-    7,
-    15,
-    5,
-    1,
-    11,
-    13,
-    3,
-    8,
-    16,
-    9,
-    18,
-    10,
     2,
-    12,
-    14
+    4,
+    9,
+    5,
+    8,
+    3,
+    1,
+    6,
+    7
   ],
   "women": {
     "pars": [
@@ -97,36 +81,18 @@
       4,
       5,
       4,
-      4,
-      4,
-      4,
-      4,
-      4,
-      3,
-      4,
-      5,
-      4,
       4
     ],
     "strokeIndex": [
-      5,
-      13,
-      15,
-      1,
-      17,
-      9,
-      7,
       3,
-      11,
-      6,
-      14,
-      16,
-      2,
-      18,
-      10,
+      7,
       8,
+      1,
+      9,
+      5,
       4,
-      12
+      2,
+      6
     ]
   },
   "lat": -46.09139,
@@ -135,7 +101,7 @@
     "phone": "+64 3 417 7073"
   },
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Toko Golf Club / Toko), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Toko Golf Club / Toko), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -143,5 +109,5 @@
       "note": "web klubu neuveden nebo nefunguje"
     }
   },
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

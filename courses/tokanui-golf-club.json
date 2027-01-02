@@ -4,17 +4,8 @@
   "club": "Tokanui Golf Club",
   "country": "NZ",
   "region": "Southland",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    5,
-    4,
-    4,
-    4,
-    4,
-    4,
-    3,
     4,
     3,
     5,
@@ -39,7 +30,8 @@
           "slopeRating": 104,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow-green",
@@ -52,28 +44,20 @@
           "slopeRating": 112,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    5,
     3,
-    17,
-    13,
     2,
     9,
-    15,
-    7,
-    14,
-    10,
-    18,
-    8,
-    16,
-    4,
     6,
-    11,
     1,
-    12
+    5,
+    8,
+    4,
+    7
   ],
   "women": {
     "pars": [
@@ -85,36 +69,18 @@
       4,
       4,
       5,
-      3,
-      4,
-      3,
-      5,
-      4,
-      4,
-      4,
-      4,
-      5,
       3
     ],
     "strokeIndex": [
-      4,
-      17,
-      1,
-      9,
       3,
+      9,
+      1,
       5,
-      11,
-      13,
-      15,
-      8,
-      18,
-      12,
-      10,
+      2,
+      4,
       6,
       7,
-      2,
-      14,
-      16
+      8
     ]
   },
   "lat": -46.583117,
@@ -123,7 +89,7 @@
     "phone": "+64 3 246 8520"
   },
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Tokanui Golf Club / Tokanui), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Tokanui Golf Club / Tokanui), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -131,5 +97,5 @@
       "note": "web klubu neuveden nebo nefunguje"
     }
   },
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

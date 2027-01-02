@@ -4,17 +4,8 @@
   "club": "Totaradale Golf Club",
   "country": "NZ",
   "region": "Tasman",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    4,
-    4,
-    5,
-    3,
-    5,
-    3,
-    4,
     4,
     4,
     4,
@@ -44,7 +35,8 @@
           "slopeRating": 123,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -64,49 +56,32 @@
           "slopeRating": 116,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    3,
-    11,
-    9,
-    7,
-    15,
-    1,
-    13,
-    17,
+    2,
+    6,
     5,
     4,
-    14,
     8,
-    2,
-    16,
-    10,
-    12,
-    18,
-    6
+    1,
+    7,
+    9,
+    3
   ],
   "women": {
     "strokeIndex": [
-      7,
-      1,
-      11,
-      13,
-      3,
-      15,
-      9,
-      17,
-      5,
-      8,
-      2,
-      12,
       4,
-      10,
-      16,
-      14,
-      18,
-      6
+      1,
+      6,
+      7,
+      2,
+      8,
+      5,
+      9,
+      3
     ]
   },
   "lat": -41.394997,
@@ -117,6 +92,6 @@
     "email": "totaradalegc@gmail.com"
   },
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Totaradale Golf Club / Totaradale), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Totaradale Golf Club / Totaradale), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.totaradalegolf.co.nz (klub: 9 jamek) a Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

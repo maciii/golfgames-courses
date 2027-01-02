@@ -4,17 +4,8 @@
   "club": "Whataroa Golf Club",
   "country": "NZ",
   "region": "West Coast",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    4,
-    4,
-    3,
-    4,
-    5,
-    3,
-    5,
-    3,
     5,
     4,
     4,
@@ -39,7 +30,8 @@
           "slopeRating": 107,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -52,7 +44,8 @@
           "slopeRating": 112,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -64,43 +57,25 @@
     1,
     15,
     3,
-    9,
-    6,
-    14,
-    12,
-    18,
-    8,
-    2,
-    16,
-    4,
-    10
+    9
   ],
   "women": {
     "strokeIndex": [
-      2,
-      9,
-      15,
-      17,
-      7,
-      5,
-      13,
-      3,
-      11,
       1,
-      10,
-      16,
-      18,
+      5,
       8,
-      6,
-      14,
+      9,
       4,
-      12
+      3,
+      7,
+      2,
+      6
     ]
   },
   "lat": -43.265631,
   "lon": 170.364356,
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Whataroa Golf Club / Whataroa), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Whataroa Golf Club / Whataroa), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -108,5 +83,5 @@
       "note": "web klubu neuveden nebo nefunguje"
     }
   },
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

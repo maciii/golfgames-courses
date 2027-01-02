@@ -4,17 +4,8 @@
   "club": "Mahia Golf Club",
   "country": "NZ",
   "region": "Hawke's Bay",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    3,
-    4,
-    4,
-    4,
-    3,
-    4,
-    5,
-    4,
     5,
     3,
     4,
@@ -39,7 +30,8 @@
           "slopeRating": 122,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -52,28 +44,20 @@
           "slopeRating": 125,
           "par": 74
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    11,
-    18,
-    3,
-    5,
-    1,
-    13,
-    9,
-    15,
-    7,
-    12,
-    17,
-    4,
     6,
+    9,
     2,
-    14,
-    10,
-    16,
-    8
+    3,
+    1,
+    7,
+    5,
+    8,
+    4
   ],
   "women": {
     "pars": [
@@ -85,36 +69,18 @@
       3,
       4,
       5,
-      4,
-      5,
-      3,
-      5,
-      4,
-      4,
-      3,
-      4,
-      5,
       4
     ],
     "strokeIndex": [
-      3,
-      18,
-      13,
-      9,
-      1,
-      15,
-      7,
-      11,
-      5,
-      4,
-      17,
-      14,
-      10,
       2,
-      16,
+      9,
+      7,
+      5,
+      1,
       8,
-      12,
-      6
+      4,
+      6,
+      3
     ]
   },
   "lat": -39.063699,
@@ -129,6 +95,6 @@
     "source": "http://www.mahiagolfclub.com"
   },
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Mahia Golf Club / Mahia), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Mahia Golf Club / Mahia), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.mahiagolfclub.com/ (klub: 9 jamek) a Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

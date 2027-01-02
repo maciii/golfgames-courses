@@ -4,17 +4,8 @@
   "club": "Gladfield Country Golf Club",
   "country": "NZ",
   "region": "Otago",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    5,
-    4,
-    3,
-    3,
-    4,
-    4,
-    4,
-    4,
     4,
     5,
     4,
@@ -44,7 +35,8 @@
           "slopeRating": 117,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -64,28 +56,20 @@
           "slopeRating": 114,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    3,
-    1,
-    7,
-    14,
-    16,
-    6,
-    15,
-    10,
-    11,
-    4,
     2,
+    1,
+    4,
+    7,
     9,
-    13,
-    17,
+    3,
+    8,
     5,
-    18,
-    12,
-    8
+    6
   ],
   "lat": -45.901577,
   "lon": 170.311627,
@@ -94,7 +78,7 @@
     "email": "gladfield.golf@gmail.com"
   },
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Gladfield Country Golf Club / Gladfield), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Gladfield Country Golf Club / Gladfield), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -102,5 +86,5 @@
       "note": "web klubu neuveden nebo nefunguje"
     }
   },
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

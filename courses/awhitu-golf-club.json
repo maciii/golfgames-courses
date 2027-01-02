@@ -4,17 +4,8 @@
   "club": "Awhitu Golf Club",
   "country": "NZ",
   "region": "Auckland",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    4,
-    3,
-    4,
-    5,
-    4,
-    4,
-    4,
-    4,
     3,
     4,
     3,
@@ -44,7 +35,8 @@
           "slopeRating": 117,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -64,7 +56,8 @@
           "slopeRating": 110,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -76,16 +69,7 @@
     3,
     5,
     17,
-    9,
-    16,
-    12,
-    8,
-    14,
-    2,
-    4,
-    6,
-    18,
-    10
+    9
   ],
   "lat": -37.091131,
   "lon": 174.646722,
@@ -95,6 +79,6 @@
     "email": "awhitugolf@xtra.co.nz"
   },
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Awhitu Golf Club / Awhitu), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Awhitu Golf Club / Awhitu), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.awhitugolf.co.nz (klub: 9 jamek) a Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

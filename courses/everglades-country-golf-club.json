@@ -4,17 +4,8 @@
   "club": "Everglades Country Golf Club",
   "country": "NZ",
   "region": "Canterbury",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    4,
-    3,
-    3,
-    4,
-    3,
-    4,
-    4,
-    4,
     3,
     4,
     3,
@@ -44,7 +35,8 @@
           "slopeRating": 111,
           "par": 64
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "purple",
@@ -64,49 +56,32 @@
           "slopeRating": 97,
           "par": 64
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    3,
-    17,
-    11,
-    15,
-    13,
-    5,
-    1,
-    7,
+    2,
     9,
     6,
-    18,
-    12,
-    16,
-    14,
-    2,
-    4,
     8,
-    10
+    7,
+    3,
+    1,
+    4,
+    5
   ],
   "women": {
     "strokeIndex": [
-      15,
-      17,
-      5,
-      13,
-      3,
-      11,
-      1,
-      7,
-      9,
-      16,
-      18,
-      6,
-      14,
-      12,
-      4,
-      2,
       8,
-      10
+      9,
+      3,
+      7,
+      2,
+      6,
+      1,
+      4,
+      5
     ]
   },
   "lat": -43.448359,
@@ -116,6 +91,6 @@
     "phone": "+64 3 323 8641"
   },
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Everglades Country Golf Club / Everglades), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Everglades Country Golf Club / Everglades), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

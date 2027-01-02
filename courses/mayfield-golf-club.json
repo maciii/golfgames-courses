@@ -4,17 +4,8 @@
   "club": "Mayfield Golf Club",
   "country": "NZ",
   "region": "Canterbury",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    5,
-    4,
-    3,
-    4,
-    4,
-    5,
-    4,
     4,
     3,
     5,
@@ -39,7 +30,8 @@
           "slopeRating": 116,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -52,55 +44,38 @@
           "slopeRating": 118,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    5,
-    13,
-    16,
-    6,
-    12,
-    4,
-    1,
-    8,
-    14,
-    9,
-    17,
-    18,
-    7,
-    15,
-    2,
-    10,
     3,
-    11
+    7,
+    9,
+    4,
+    6,
+    2,
+    1,
+    5,
+    8
   ],
   "women": {
     "strokeIndex": [
-      6,
-      18,
-      7,
-      5,
-      16,
-      9,
-      11,
-      2,
-      13,
       3,
-      17,
+      9,
       4,
-      10,
-      15,
+      2,
       8,
-      12,
+      5,
+      6,
       1,
-      14
+      7
     ]
   },
   "lat": -43.816264,
   "lon": 171.439796,
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Mayfield Golf Club / Mayfield), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Mayfield Golf Club / Mayfield), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -108,5 +83,5 @@
       "note": "web klubu neuveden nebo nefunguje"
     }
   },
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

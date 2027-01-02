@@ -4,17 +4,8 @@
   "club": "Ohariu Valley Golf Club",
   "country": "NZ",
   "region": "Wellington",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    3,
-    5,
-    4,
-    3,
-    4,
-    3,
     4,
     4,
     3,
@@ -44,7 +35,8 @@
           "slopeRating": 112,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -64,28 +56,20 @@
           "slopeRating": 109,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    7,
-    3,
-    13,
-    9,
-    5,
-    1,
-    11,
-    17,
-    15,
-    8,
     4,
-    16,
-    12,
-    6,
     2,
-    10,
-    18,
-    14
+    7,
+    5,
+    3,
+    1,
+    6,
+    9,
+    8
   ],
   "lat": -41.194658,
   "lon": 174.786895,
@@ -95,6 +79,6 @@
     "email": "ohariugolf@xtra.co.nz"
   },
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Ohariu Valley Golf Club / Ohariu Valley), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Ohariu Valley Golf Club / Ohariu Valley), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: Golf New Zealand https://www.golf.co.nz/ (adresar klubu: 9 jamek) (overeno 2027-01-01)",
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }

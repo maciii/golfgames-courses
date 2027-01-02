@@ -4,17 +4,8 @@
   "club": "Redstone Golf Park",
   "country": "NZ",
   "region": "Tasman",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    5,
-    4,
-    3,
-    3,
-    4,
-    4,
-    4,
-    4,
     3,
     5,
     4,
@@ -44,7 +35,8 @@
           "slopeRating": 110,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -64,7 +56,8 @@
           "slopeRating": 109,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -76,16 +69,7 @@
     9,
     5,
     13,
-    11,
-    4,
-    16,
-    18,
-    2,
-    8,
-    10,
-    6,
-    14,
-    12
+    11
   ],
   "lat": -41.482423,
   "lon": 172.952718,
@@ -93,7 +77,7 @@
     "web": "https://www.redstonegolfpark.co.nz"
   },
   "source": "manual",
-  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Redstone Golf Park / Redstone Golf Park), overeno 2027-01-01; souhlasi s kartou klubu: http://redstonegolfpark.co.nz/images/score-card.jpg; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta svazu Golf New Zealand (DotGolf): https://www.golf.co.nz/ (Redstone Golf Park / Redstone Golf Park), overeno 2027-01-01; souhlasi s kartou klubu: http://redstonegolfpark.co.nz/images/score-card.jpg; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: http://redstonegolfpark.co.nz/images/score-card.jpg (karta klubu: jamky 10 az 18 jsou tytez pojmenovane jamky jako 1 az 9) (overeno 2027-01-01)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -101,5 +85,5 @@
       "note": "bez telefonu a e-mailu"
     }
   },
-  "updatedAt": "2027-01-01T21:00:00.000Z"
+  "updatedAt": "2027-01-02T13:00:00.000Z"
 }
