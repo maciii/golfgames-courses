@@ -6,8 +6,18 @@
   "region": "New South Wales",
   "lat": -35.44295,
   "lon": 149.78934,
-  "holeCount": 18,
-  "pars": [4, 5, 3, 5, 4, 3, 4, 3, 4, 4, 5, 3, 5, 4, 3, 4, 3, 4],
+  "holeCount": 9,
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    4,
+    3,
+    4,
+    3,
+    4
+  ],
   "tees": [
     {
       "id": "blue",
@@ -21,7 +31,8 @@
           "courseRating": 68,
           "slopeRating": 129
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -35,7 +46,8 @@
           "courseRating": 71,
           "slopeRating": 119
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "contact": {
@@ -49,6 +61,6 @@
     }
   },
   "source": "manual",
-  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/braidwood-golf-club/ (tištěný součet délek se liší od součtu jamek (blue 5453 m)); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/braidwood-golf-club/ (tištěný součet délek se liší od součtu jamek (blue 5453 m)); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.golfnsw.org.au/golf-clubs/braidwood-golf-club/ (svaz) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T14:10:00.000Z"
 }

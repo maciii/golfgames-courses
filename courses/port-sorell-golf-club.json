@@ -10,17 +10,8 @@
     "web": "https://portsorellgolfclub.com.au/",
     "phone": "+61 3 6428 6555"
   },
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    5,
-    4,
-    4,
-    3,
-    3,
-    4,
-    5,
-    3,
     4,
     5,
     4,
@@ -36,13 +27,15 @@
       "id": "white",
       "name": "White",
       "par": 70,
-      "distance": 5364
+      "distance": 5364,
+      "holeCount": 18
     },
     {
       "id": "red",
       "name": "Red",
       "par": 70,
-      "distance": 4717
+      "distance": 4717,
+      "holeCount": 18
     }
   ],
   "gaps": {
@@ -56,6 +49,6 @@
     }
   },
   "source": "manual",
-  "attribution": "karta klubu https://portsorellgolfclub.com.au/course (odpaliště mužů a žen bez barvy; pary žen má web zjevně nevyplněné); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T20:30:00.000Z"
+  "attribution": "karta klubu https://portsorellgolfclub.com.au/course (odpaliště mužů a žen bez barvy; pary žen má web zjevně nevyplněné); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://portsorellgolfclub.com.au/course/ (web klubu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T14:10:00.000Z"
 }

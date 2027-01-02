@@ -6,17 +6,8 @@
   "region": "Victoria",
   "lat": -38.06688,
   "lon": 145.1779,
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    5,
-    3,
-    5,
-    3,
-    4,
-    4,
-    3,
-    4,
     3,
     5,
     3,
@@ -32,7 +23,8 @@
       "id": "black",
       "name": "Black",
       "par": 68,
-      "distance": 4907
+      "distance": 4907,
+      "holeCount": 18
     }
   ],
   "gaps": {
@@ -50,6 +42,6 @@
     }
   },
   "source": "manual",
-  "attribution": "hřiště a provoz: přehled hřišť městského průvodce Only Melbourne https://www.onlymelbourne.com.au/melbourne-golf-courses; pary a délky: GolfingRecord https://www.golfingrecord.com/golf-scorecard/ebb20967-89d9-45d5-aba4-e595d0428d7c (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T20:30:00.000Z"
+  "attribution": "hřiště a provoz: přehled hřišť městského průvodce Only Melbourne https://www.onlymelbourne.com.au/melbourne-golf-courses; pary a délky: GolfingRecord https://www.golfingrecord.com/golf-scorecard/ebb20967-89d9-45d5-aba4-e595d0428d7c (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.onlymelbourne.com.au/melbourne-golf-courses (městský průvodce) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T14:10:00.000Z"
 }

@@ -24,17 +24,8 @@
       "reason": "not-published"
     }
   },
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    5,
-    5,
-    4,
-    3,
-    4,
-    3,
     4,
     3,
     4,
@@ -46,6 +37,6 @@
     3
   ],
   "source": "manual",
-  "attribution": "hřiště a provoz: přehled hřišť turistického webu South Burnett https://visitsouthburnett.com.au/things-to-see-and-do-in-the-south-burnett/golf-courses/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 28. 9. 2018, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z"
+  "attribution": "hřiště a provoz: přehled hřišť turistického webu South Burnett https://visitsouthburnett.com.au/things-to-see-and-do-in-the-south-burnett/golf-courses/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); pary z dat třetí strany, ne z karty klubu (údaje z 28. 9. 2018, přečteno 2. 1. 2027); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://visitsouthburnett.com.au/things-to-see-and-do-in-the-south-burnett/golf-courses/ (turistický web) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T14:10:00.000Z"
 }

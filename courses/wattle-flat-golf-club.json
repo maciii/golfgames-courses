@@ -6,20 +6,32 @@
   "region": "New South Wales",
   "lat": -33.17423,
   "lon": 149.70832,
-  "holeCount": 18,
-  "pars": [4, 3, 4, 4, 3, 3, 4, 3, 4, 4, 3, 4, 4, 3, 3, 4, 3, 4],
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4
+  ],
   "tees": [
     {
       "id": "blue",
       "name": "Blue",
       "par": 64,
-      "distance": 3741
+      "distance": 3741,
+      "holeCount": 18
     },
     {
       "id": "red",
       "name": "Red",
       "par": 64,
-      "distance": 3741
+      "distance": 3741,
+      "holeCount": 18
     }
   ],
   "gaps": {
@@ -37,6 +49,6 @@
     }
   },
   "source": "manual",
-  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/wattle-flat-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/wattle-flat-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.golfnsw.org.au/golf-clubs/wattle-flat-golf-club/ (svaz) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T14:10:00.000Z"
 }

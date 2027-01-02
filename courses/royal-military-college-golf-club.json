@@ -6,10 +6,30 @@
   "region": "Australian Capital Territory",
   "lat": -35.29735,
   "lon": 149.17121,
-  "holeCount": 18,
-  "pars": [4, 3, 4, 5, 3, 4, 3, 4, 4, 4, 3, 4, 5, 3, 4, 3, 4, 4],
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
   "women": {
-    "pars": [5, 3, 4, 5, 3, 5, 3, 4, 4, 5, 3, 4, 5, 3, 5, 3, 4, 4]
+    "pars": [
+      5,
+      3,
+      4,
+      5,
+      3,
+      5,
+      3,
+      4,
+      4
+    ]
   },
   "tees": [
     {
@@ -24,7 +44,8 @@
           "courseRating": 69,
           "slopeRating": 118
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -38,7 +59,8 @@
           "courseRating": 75,
           "slopeRating": 124
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "contact": {
@@ -52,6 +74,6 @@
     }
   },
   "source": "manual",
-  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/royal-military-college-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/royal-military-college-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.golfnsw.org.au/golf-clubs/royal-military-college-golf-club/ (svaz) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T14:10:00.000Z"
 }

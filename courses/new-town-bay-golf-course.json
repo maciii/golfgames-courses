@@ -6,17 +6,8 @@
   "region": "Tasmania",
   "lat": -42.83915,
   "lon": 147.31634,
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    4,
-    4,
-    3,
-    4,
-    3,
-    4,
-    4,
-    3,
     3,
     4,
     4,
@@ -28,31 +19,23 @@
     3
   ],
   "strokeIndex": [
-    7,
-    9,
-    11,
-    16,
-    17,
-    3,
-    6,
-    13,
-    1,
-    8,
-    10,
-    12,
-    15,
-    18,
     4,
     5,
-    14,
-    2
+    6,
+    8,
+    9,
+    2,
+    3,
+    7,
+    1
   ],
   "tees": [
     {
       "id": "blue",
       "name": "Blue",
       "par": 64,
-      "distance": 3898
+      "distance": 3898,
+      "holeCount": 18
     }
   ],
   "contact": {
@@ -67,6 +50,6 @@
     }
   },
   "source": "manual",
-  "attribution": "hřiště a provoz: web klubu https://www.newtownbaygc.com.au/; pary, stroke index a délky: GolfingRecord https://www.golfingrecord.com/golf-scorecard/d927f607-ce10-7ad8-fc08-7ba128b1ee85 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T20:30:00.000Z"
+  "attribution": "hřiště a provoz: web klubu https://www.newtownbaygc.com.au/; pary, stroke index a délky: GolfingRecord https://www.golfingrecord.com/golf-scorecard/d927f607-ce10-7ad8-fc08-7ba128b1ee85 (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.newtownbaygc.com.au/ (web klubu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T14:10:00.000Z"
 }

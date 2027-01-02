@@ -6,8 +6,18 @@
   "region": "New South Wales",
   "lat": -32.39138,
   "lon": 150.67867,
-  "holeCount": 18,
-  "pars": [5, 4, 3, 4, 3, 4, 5, 4, 4, 5, 4, 3, 4, 3, 4, 5, 4, 4],
+  "holeCount": 9,
+  "pars": [
+    5,
+    4,
+    3,
+    4,
+    3,
+    4,
+    5,
+    4,
+    4
+  ],
   "tees": [
     {
       "id": "white",
@@ -21,7 +31,8 @@
           "courseRating": 70,
           "slopeRating": 123
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -35,7 +46,8 @@
           "courseRating": 73,
           "slopeRating": 118
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "gaps": {
@@ -49,6 +61,6 @@
     }
   },
   "source": "manual",
-  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/denman-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/denman-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.golfnsw.org.au/golf-clubs/denman-golf-club/ (svaz) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T14:10:00.000Z"
 }

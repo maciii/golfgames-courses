@@ -6,21 +6,43 @@
   "region": "South Australia",
   "lat": -34.76102,
   "lon": 138.62819,
-  "holeCount": 18,
-  "pars": [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3],
-  "strokeIndex": [1, 13, 5, 15, 17, 9, 3, 11, 7, 2, 14, 6, 16, 18, 10, 4, 12, 8],
+  "holeCount": 9,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "strokeIndex": [
+    1,
+    13,
+    5,
+    15,
+    17,
+    9,
+    3,
+    11,
+    7
+  ],
   "tees": [
     {
       "id": "blue",
       "name": "Blue",
       "par": 54,
-      "distance": 2086
+      "distance": 2086,
+      "holeCount": 18
     },
     {
       "id": "white",
       "name": "White",
       "par": 54,
-      "distance": 1606
+      "distance": 1606,
+      "holeCount": 18
     }
   ],
   "contact": {
@@ -35,6 +57,6 @@
     }
   },
   "source": "manual",
-  "attribution": "karta klubu https://littleparagolf.com.au/ (odpaliště Back a Front); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "karta klubu https://littleparagolf.com.au/ (odpaliště Back a Front); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://littleparagolf.com.au/ (web hřiště) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T14:10:00.000Z"
 }

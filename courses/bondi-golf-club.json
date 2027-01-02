@@ -6,20 +6,32 @@
   "region": "New South Wales",
   "lat": -33.88721,
   "lon": 151.2845,
-  "holeCount": 18,
-  "pars": [3, 3, 3, 3, 4, 3, 3, 3, 3, 3, 3, 3, 3, 4, 3, 3, 3, 3],
+  "holeCount": 9,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3
+  ],
   "tees": [
     {
       "id": "blue",
       "name": "Blue",
       "par": 56,
-      "distance": 2685
+      "distance": 2685,
+      "holeCount": 18
     },
     {
       "id": "red",
       "name": "Red",
       "par": 56,
-      "distance": 2574
+      "distance": 2574,
+      "holeCount": 18
     }
   ],
   "contact": {
@@ -38,6 +50,6 @@
     }
   },
   "source": "manual",
-  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/bondi-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/bondi-golf-club/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.golfnsw.org.au/golf-clubs/bondi-golf-club/ (svaz) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T14:10:00.000Z"
 }

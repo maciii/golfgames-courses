@@ -6,17 +6,8 @@
   "region": "Victoria",
   "lat": -37.76053,
   "lon": 144.98365,
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    4,
-    4,
-    3,
-    4,
-    5,
-    4,
     4,
     4,
     3,
@@ -32,7 +23,8 @@
       "id": "white",
       "name": "White",
       "par": 70,
-      "distance": 5618
+      "distance": 5618,
+      "holeCount": 18
     }
   ],
   "contact": {
@@ -49,6 +41,6 @@
     }
   },
   "source": "manual",
-  "attribution": "hřiště a provoz: web klubu https://northcotegolfclub.com/; pary a délky: GolfingRecord https://www.golfingrecord.com/golf-scorecard/7d92f7da-5bb3-51c4-85bb-a75a712a9d6a (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T20:30:00.000Z"
+  "attribution": "hřiště a provoz: web klubu https://northcotegolfclub.com/; pary a délky: GolfingRecord https://www.golfingrecord.com/golf-scorecard/7d92f7da-5bb3-51c4-85bb-a75a712a9d6a (kartu vyplnili hráči, klub ji nepotvrdil); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.melbourneplaygrounds.com.au/northcote-public-golf-course (průvodce) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T14:10:00.000Z"
 }

@@ -6,8 +6,18 @@
   "region": "Western Australia",
   "lat": -31.991,
   "lon": 115.80637,
-  "holeCount": 18,
-  "pars": [4, 5, 3, 5, 5, 4, 3, 4, 4, 4, 5, 3, 5, 5, 4, 3, 4, 4],
+  "holeCount": 9,
+  "pars": [
+    4,
+    5,
+    3,
+    5,
+    5,
+    4,
+    3,
+    4,
+    4
+  ],
   "contact": {
     "web": "https://www.nedlandsgolfclub.com.au",
     "phone": "+61 8 9389 1244"
@@ -27,6 +37,6 @@
     }
   },
   "source": "manual",
-  "attribution": "pary OpenStreetMap contributors (ODbL) https://www.openstreetmap.org, pary neověřené; provoz: adresář klubů Golf WA (svaz) https://www.golfwa.org.au/get-into-golf/wa-golf-club-directory/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "pary OpenStreetMap contributors (ODbL) https://www.openstreetmap.org, pary neověřené; provoz: adresář klubů Golf WA (svaz) https://www.golfwa.org.au/get-into-golf/wa-golf-club-directory/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://planetgolf.com/courses/australia/nedlands-golf-club (průvodce Planet Golf) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T14:10:00.000Z"
 }

@@ -6,10 +6,30 @@
   "region": "New South Wales",
   "lat": -32.2375,
   "lon": 152.45694,
-  "holeCount": 18,
-  "pars": [4, 3, 3, 3, 4, 3, 3, 4, 4, 4, 3, 3, 3, 4, 3, 3, 4, 4],
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    3,
+    4,
+    4
+  ],
   "women": {
-    "pars": [5, 3, 3, 3, 4, 3, 3, 4, 5, 5, 3, 3, 3, 4, 3, 3, 4, 5]
+    "pars": [
+      5,
+      3,
+      3,
+      3,
+      4,
+      3,
+      3,
+      4,
+      5
+    ]
   },
   "tees": [
     {
@@ -24,7 +44,8 @@
           "courseRating": 59,
           "slopeRating": 101
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -38,7 +59,8 @@
           "courseRating": 60,
           "slopeRating": 101
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "gaps": {
@@ -52,6 +74,6 @@
     }
   },
   "source": "manual",
-  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/coomba-park-golf-and-country-club/; ověřeno 2027-01-01; poloha přibližná, ulice nebo střed obce podle adresy klubu, OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "karta Golf NSW (svaz) https://www.golfnsw.org.au/golf-clubs/coomba-park-golf-and-country-club/; ověřeno 2027-01-01; poloha přibližná, ulice nebo střed obce podle adresy klubu, OpenStreetMap contributors (ODbL); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.golfnsw.org.au/golf-clubs/coomba-park-golf-and-country-club/ (svaz) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T14:10:00.000Z"
 }

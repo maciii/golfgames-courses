@@ -6,7 +6,7 @@
   "region": "South Australia",
   "lat": -34.63208,
   "lon": 135.47088,
-  "holeCount": 18,
+  "holeCount": 9,
   "gaps": {
     "pars": {
       "checked": "2027-01-01",
@@ -30,6 +30,6 @@
     }
   },
   "source": "manual",
-  "attribution": "hřiště a provoz: adresář Jižní Austrálie SAcommunity https://sacommunity.org/org/196377-Coffin_Bay_Golf_Club; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T14:00:00.000Z"
+  "attribution": "hřiště a provoz: adresář Jižní Austrálie SAcommunity https://sacommunity.org/org/196377-Coffin_Bay_Golf_Club; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); pocet jamek: https://southaustralia.com/products/eyre-peninsula/attraction/coffin-bay-golf-club (turisticky web, overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T14:10:00.000Z"
 }
