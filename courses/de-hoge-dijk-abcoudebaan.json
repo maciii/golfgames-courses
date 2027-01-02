@@ -3,17 +3,8 @@
   "name": "De Hoge Dijk Abcoudebaan",
   "club": "Golfbaan De Hoge Dijk",
   "country": "NL",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    4,
-    4,
-    4,
-    3,
-    3,
-    3,
-    4,
-    3,
     3,
     4,
     4,
@@ -33,16 +24,7 @@
     13,
     17,
     1,
-    11,
-    16,
-    4,
-    8,
-    6,
-    10,
-    14,
-    18,
-    2,
-    12
+    11
   ],
   "tees": [
     {
@@ -61,7 +43,8 @@
           "courseRating": 62.5,
           "slopeRating": 103
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -79,7 +62,8 @@
           "courseRating": 59.7,
           "slopeRating": 97
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "orange",
@@ -97,12 +81,13 @@
           "courseRating": 57.8,
           "slopeRating": 89
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://dehogedijk.nl/wp-content/uploads/2025/01/210302-MULLER-OLYMPUS-SCOREKAART-ABCOUDE-HR.pdf; karta 2021, normy z tabulky klubu z 20. 9. 2023; devět jamek hraných dvakrát s vlastním indexem (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://dehogedijk.nl/wp-content/uploads/2025/01/210302-MULLER-OLYMPUS-SCOREKAART-ABCOUDE-HR.pdf; karta 2021, normy z tabulky klubu z 20. 9. 2023; devět jamek hraných dvakrát s vlastním indexem (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://dehogedijk.nl/de-baan/ (klub: 27 jamek, Abcoude je třetí devítka) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 52.28506,
   "lon": 4.95538,
   "region": "Noord-Holland",

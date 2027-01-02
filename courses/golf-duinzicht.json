@@ -3,17 +3,8 @@
   "name": "Golf Duinzicht",
   "club": "Golf Duinzicht",
   "country": "NL",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    4,
-    3,
-    3,
-    4,
-    3,
     3,
     3,
     3,
@@ -33,16 +24,7 @@
     5,
     11,
     3,
-    13,
-    18,
-    8,
-    10,
-    16,
-    2,
-    6,
-    12,
-    4,
-    14
+    13
   ],
   "tees": [
     {
@@ -61,7 +43,8 @@
           "courseRating": 58.6,
           "slopeRating": 98
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -79,12 +62,13 @@
           "courseRating": 58.1,
           "slopeRating": 97
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfduinzicht.nl/wp-content/uploads/2026/10/2026-10-24-binnenkant-scorekaart-website.jpg; karta z října 2026 včetně norem; devět jamek, druhé kolo má na jamce 11 jiná odpaliště (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfduinzicht.nl/wp-content/uploads/2026/10/2026-10-24-binnenkant-scorekaart-website.jpg; karta z října 2026 včetně norem; devět jamek, druhé kolo má na jamce 11 jiná odpaliště (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://golfduinzicht.nl/baan/ (klub: 7 jamek par 3 a 2 jamky par 4) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 52.1076176,
   "lon": 4.3362435,
   "region": "Zuid-Holland",

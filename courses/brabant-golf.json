@@ -3,17 +3,8 @@
   "name": "Brabant Golf",
   "club": "Brabant Golf",
   "country": "NL",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -36,7 +27,8 @@
           "courseRating": 51.1,
           "slopeRating": 78
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -49,7 +41,8 @@
           "courseRating": 53.5,
           "slopeRating": 77
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "gaps": {
@@ -63,8 +56,8 @@
     }
   },
   "source": "manual",
-  "attribution": "Tabulky norem klubu: https://www.brabantgolf.nl/wp-content/uploads/2022/07/Brabant-Golf-18-holes-Par3-Baan-3-pdf-724x1024.jpg; tabulka klubu z 10. 5. 2022 uvádí 18 jamek par 3; klub nepíše, zda jde o devět jamek hraných dvakrát (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Tabulky norem klubu: https://www.brabantgolf.nl/wp-content/uploads/2022/07/Brabant-Golf-18-holes-Par3-Baan-3-pdf-724x1024.jpg; tabulka klubu z 10. 5. 2022 uvádí 18 jamek par 3 (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.brabantgolf.nl/?page_id=138 (klub: „De baan omvat 9 holes“) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 51.5973747,
   "lon": 4.909556,
   "region": "Noord-Brabant",

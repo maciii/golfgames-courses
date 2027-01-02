@@ -3,17 +3,8 @@
   "name": "Prinses Wilhelmina",
   "club": "Golfclub Prinses Wilhelmina",
   "country": "NL",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    4,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     4,
     3,
@@ -33,16 +24,7 @@
     15,
     5,
     9,
-    11,
-    8,
-    14,
-    2,
-    4,
-    18,
-    16,
-    6,
-    10,
-    12
+    11
   ],
   "tees": [
     {
@@ -61,7 +43,8 @@
           "courseRating": 57,
           "slopeRating": 95
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -79,7 +62,8 @@
           "courseRating": 56.5,
           "slopeRating": 94
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "orange",
@@ -97,12 +81,13 @@
           "courseRating": 49.6,
           "slopeRating": 79
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.pwgolf.nl/bibliotheek/pdf-uploads/rh-commissie/2026-01-01-scorecard.pdf; karta 2026, normy z tabulky klubu z 2. 10. 2025, s kartou se shodují; devět jamek hraných dvakrát zčásti z jiných odpališť, klub je vede jako 18 jamek (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.pwgolf.nl/bibliotheek/pdf-uploads/rh-commissie/2026-01-01-scorecard.pdf; karta 2026, normy z tabulky klubu z 2. 10. 2025, s kartou se shodují; devět jamek hraných dvakrát zčásti z jiných odpališť, klub je vede jako 18 jamek (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.pwgolf.nl (klub: „9 holes baan“) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 52.2341,
   "lon": 6.87509,
   "region": "Overijssel",

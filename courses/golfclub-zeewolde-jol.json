@@ -3,17 +3,8 @@
   "name": "Golfclub Zeewolde – Jol (par 3/4)",
   "club": "Golfclub Zeewolde",
   "country": "NL",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    4,
-    3,
-    3,
-    3,
-    4,
-    3,
     3,
     3,
     3,
@@ -33,16 +24,7 @@
     7,
     5,
     1,
-    15,
-    18,
-    14,
-    12,
-    4,
-    10,
-    8,
-    6,
-    2,
-    16
+    15
   ],
   "tees": [
     {
@@ -57,7 +39,8 @@
           "courseRating": 54.5,
           "slopeRating": 90
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -71,12 +54,13 @@
           "courseRating": 57.2,
           "slopeRating": 97
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfclub-zeewolde.nl/assets/files/scorekaart-jol-0725-binnenzijde.pdf; devět jamek hraných dvakrát, poprvé z černých, podruhé ze zelených značek; karta z července 2025 s jednou délkou, normy z tabulky klubu z 16. 9. 2024, muži žlutá, ženy červená (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfclub-zeewolde.nl/assets/files/scorekaart-jol-0725-binnenzijde.pdf; devět jamek hraných dvakrát, poprvé z černých, podruhé ze zelených značek; karta z července 2025 s jednou délkou, normy z tabulky klubu z 16. 9. 2024, muži žlutá, ženy červená (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.golfclub-zeewolde.nl (klub: čtyři devítky, jedna z nich Jol) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 52.32081,
   "lon": 5.5093,
   "region": "Flevoland",

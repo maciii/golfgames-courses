@@ -3,17 +3,8 @@
   "name": "Golfpark De Breuninkhof",
   "club": "Hollandsche Golfclub",
   "country": "NL",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    3,
-    5,
-    4,
-    4,
-    5,
-    4,
     4,
     3,
     4,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    6,
-    12,
-    10,
-    18,
-    14,
-    8,
-    2,
-    16,
-    4,
-    7,
-    9,
-    11,
-    17,
-    13,
-    5,
     3,
-    15,
-    1
+    6,
+    5,
+    9,
+    7,
+    4,
+    1,
+    8,
+    2
   ],
   "tees": [
     {
@@ -61,7 +43,8 @@
           "courseRating": 79.4,
           "slopeRating": 151
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -79,7 +62,8 @@
           "courseRating": 74.8,
           "slopeRating": 137
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "orange",
@@ -97,12 +81,13 @@
           "courseRating": 70.7,
           "slopeRating": 123
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.hollandschegolfclub.nl/wp-content/uploads/2026/02/Breuninkhof_Scorekaart_18holes-MRT-2026-1.pdf; karta z března 2026 včetně norem; žluté jamky dávají 5961 m, karta uvádí 5960 m; stroke index platí pro žlutá a červená, oranžová mají na jamkách 1, 2, 3, 6, 7 a 9 index 8, 10, 12, 6, 4 a 2 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.hollandschegolfclub.nl/wp-content/uploads/2026/02/Breuninkhof_Scorekaart_18holes-MRT-2026-1.pdf; karta z března 2026 včetně norem; žluté jamky dávají 5961 m, karta uvádí 5960 m; stroke index platí pro žlutá a červená, oranžová mají na kartě za 18 jamek na jamkách 1, 2, 3, 6, 7 a 9 index 8, 10, 12, 6, 4 a 2 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://debreuninkhof.nl (klub: „9-holes golfbaan“, z různých odpališť i 18) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 52.19994,
   "lon": 6.11996,
   "region": "Gelderland",

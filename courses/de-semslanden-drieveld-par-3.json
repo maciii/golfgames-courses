@@ -3,17 +3,8 @@
   "name": "De Semslanden – Drieveld (par 3)",
   "club": "Golfclub De Semslanden",
   "country": "NL",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -25,24 +16,15 @@
     3
   ],
   "strokeIndex": [
-    11,
-    7,
-    5,
-    15,
-    17,
-    13,
-    3,
-    1,
-    9,
-    18,
     6,
-    8,
-    16,
-    14,
-    10,
-    2,
     4,
-    12
+    3,
+    8,
+    9,
+    7,
+    2,
+    1,
+    5
   ],
   "tees": [
     {
@@ -57,7 +39,8 @@
           "courseRating": 47,
           "slopeRating": 60
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -71,12 +54,13 @@
           "courseRating": 48.5,
           "slopeRating": 64
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://semslanden.nl/wp-content/uploads/2024/07/Par-3-scorekaarten-2021.pdf; karta 2021 s jednou délkou: jamky 1 až 9 bílý okruh, 10 až 18 žlutý okruh; normy z tabulky klubu z 18. 1. 2021, muži žlutá, ženy červená (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://semslanden.nl/wp-content/uploads/2024/07/Par-3-scorekaarten-2021.pdf; karta 2021 s jednou délkou: jamky 1 až 9 bílý okruh, 10 až 18 žlutý okruh; normy z tabulky klubu z 18. 1. 2021, muži žlutá, ženy červená (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://semslanden.nl/drieveld-par3-baan/ (klub: 9 jamek a 18 odpališť) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 52.98421,
   "lon": 6.81073,
   "region": "Drenthe",

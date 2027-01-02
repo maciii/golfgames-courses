@@ -3,17 +3,8 @@
   "name": "Zuid-Drenthe",
   "club": "Golfclub Zuid-Drenthe",
   "country": "NL",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    5,
-    4,
-    5,
-    3,
-    4,
-    3,
     4,
     3,
     4,
@@ -25,24 +16,15 @@
     3
   ],
   "strokeIndex": [
-    18,
-    14,
-    6,
-    12,
-    8,
-    4,
-    10,
-    2,
-    16,
-    17,
-    13,
-    5,
-    11,
+    9,
     7,
     3,
-    9,
+    6,
+    4,
+    2,
+    5,
     1,
-    15
+    8
   ],
   "tees": [
     {
@@ -57,7 +39,8 @@
           "courseRating": 71.2,
           "slopeRating": 131
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -75,7 +58,8 @@
           "courseRating": 74.8,
           "slopeRating": 137
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -93,7 +77,8 @@
           "courseRating": 73.3,
           "slopeRating": 135
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -111,7 +96,8 @@
           "courseRating": 71.1,
           "slopeRating": 125
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "orange",
@@ -129,12 +115,13 @@
           "courseRating": 68.2,
           "slopeRating": 114
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfclubzuiddrenthe.nl/scorekaarten/; normy z tabulky klubu z 24. 4. 2025; devět jamek, jamka 4 má ve druhém kole jiné délky (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfclubzuiddrenthe.nl/scorekaarten/; normy z tabulky klubu z 24. 4. 2025; devět jamek, jamka 4 má ve druhém kole jiné délky (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.golfclubzuiddrenthe.nl/golfbaan/ (klub: 9 jamek s 18 odpališti) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 52.680786,
   "lon": 6.941376,
   "region": "Drenthe",

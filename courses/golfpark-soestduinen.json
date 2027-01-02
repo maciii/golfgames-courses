@@ -3,17 +3,8 @@
   "name": "Golfpark Soestduinen",
   "club": "Golfpark Soestduinen",
   "country": "NL",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -25,24 +16,15 @@
     3
   ],
   "strokeIndex": [
-    2,
-    8,
-    10,
-    18,
-    12,
-    14,
-    6,
-    4,
-    16,
     1,
-    13,
-    11,
-    17,
-    9,
-    15,
-    7,
+    4,
     5,
-    3
+    9,
+    6,
+    7,
+    3,
+    2,
+    8
   ],
   "tees": [
     {
@@ -57,7 +39,8 @@
           "courseRating": 47.4,
           "slopeRating": 62
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -71,12 +54,13 @@
           "courseRating": 48.7,
           "slopeRating": 63
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfparksoestduinen.nl/wp-content/uploads/2025/07/7051-Golfpark-Soestduinen-scorekaart-2025_cPDF.pdf; karta z roku 2025 s jednou délkou pro všechny; letní norma z karty i tabulky klubu, muži žlutá, ženy červená; stejných devět greenů, druhé kolo z jiných odpališť (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfparksoestduinen.nl/wp-content/uploads/2025/07/7051-Golfpark-Soestduinen-scorekaart-2025_cPDF.pdf; karta z roku 2025 s jednou délkou pro všechny; letní norma z karty i tabulky klubu, muži žlutá, ženy červená; stejných devět greenů, druhé kolo z jiných odpališť (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.golfparksoestduinen.nl/golfbaan/ (klub: „9 holes par 3 baan“) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 52.14234,
   "lon": 5.29259,
   "region": "Utrecht",

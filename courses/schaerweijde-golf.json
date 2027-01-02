@@ -3,17 +3,8 @@
   "name": "Schaerweijde",
   "club": "Schaerweijde Golf",
   "country": "NL",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    4,
     3,
     3,
     3,
@@ -33,16 +24,7 @@
     13,
     15,
     1,
-    7,
-    10,
-    4,
-    12,
-    6,
-    18,
-    14,
-    16,
-    2,
-    8
+    7
   ],
   "tees": [
     {
@@ -61,7 +43,8 @@
           "courseRating": 57.7,
           "slopeRating": 98
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -79,12 +62,13 @@
           "courseRating": 55.8,
           "slopeRating": 90
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://schaerweijde-golf.nl/wp-content/uploads/2020/07/Scorekaart-2020-nieuwe-baan.pdf; karta z července 2020, normy z letní tabulky klubu z února 2021; devět jamek, druhé kolo z jiných odpališť (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://schaerweijde-golf.nl/wp-content/uploads/2020/07/Scorekaart-2020-nieuwe-baan.pdf; karta z července 2020, normy z letní tabulky klubu z února 2021; devět jamek, druhé kolo z jiných odpališť (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://schaerweijde-golf.nl/de-baan/ (klub: „9-holes golfbaan“) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 52.10469,
   "lon": 5.2686,
   "region": "Utrecht",

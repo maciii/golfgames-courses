@@ -3,17 +3,8 @@
   "name": "Doornse Golfclub",
   "club": "Doornse Golfclub",
   "country": "NL",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -25,24 +16,15 @@
     3
   ],
   "strokeIndex": [
-    6,
-    8,
-    12,
-    4,
-    16,
-    18,
-    2,
-    14,
-    10,
-    5,
-    7,
-    11,
     3,
-    15,
-    17,
+    4,
+    6,
+    2,
+    8,
+    9,
     1,
-    13,
-    9
+    7,
+    5
   ],
   "tees": [
     {
@@ -61,12 +43,13 @@
           "courseRating": 50.7,
           "slopeRating": 80
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.doornsegolfclub.nl/assets/files/2021-11-scorecard-score-zijde.1920x1920.jpg; karta z listopadu 2021 včetně norem; jedno odpaliště bez barvy, devět jamek hraných dvakrát s vlastním indexem (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.doornsegolfclub.nl/assets/files/2021-11-scorecard-score-zijde.1920x1920.jpg; karta z listopadu 2021 včetně norem; jedno odpaliště bez barvy, devět jamek hraných dvakrát s vlastním indexem (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.doornsegolfclub.nl/club/algemeen/ (klub: „9 holes par 3 baan“) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 52.04167,
   "lon": 5.32831,
   "region": "Utrecht",

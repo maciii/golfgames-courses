@@ -3,17 +3,8 @@
   "name": "Levant Golf",
   "club": "Levant Golf",
   "country": "NL",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    5,
-    3,
-    4,
-    5,
-    4,
-    3,
-    4,
     4,
     4,
     5,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    11,
-    7,
-    3,
-    17,
-    9,
-    1,
-    15,
-    13,
-    5,
-    12,
-    8,
-    2,
-    18,
-    10,
+    6,
     4,
-    14,
-    16,
-    6
+    2,
+    9,
+    5,
+    1,
+    8,
+    7,
+    3
   ],
   "tees": [
     {
@@ -61,7 +43,8 @@
           "courseRating": 77.4,
           "slopeRating": 139
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -79,7 +62,8 @@
           "courseRating": 74.5,
           "slopeRating": 136
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -97,7 +81,8 @@
           "courseRating": 73.1,
           "slopeRating": 134
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "orange",
@@ -115,12 +100,13 @@
           "courseRating": 69.2,
           "slopeRating": 119
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.levant.nl/wp-content/uploads/2026/04/Levant-Golf_Scorekaart_18-holes.pdf; dříve De Schoot; karta 2026 včetně norem; devět jamek hraných dvakrát zčásti z jiných odpališť, klub je vede jako 18 jamek; podle karty je červená na jamkách 8 a 11 delší než modrá a oranžová na jamce 17 delší než červená (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.levant.nl/wp-content/uploads/2026/04/Levant-Golf_Scorekaart_18-holes.pdf; dříve De Schoot; karta 2026 včetně norem; devět jamek hraných dvakrát zčásti z jiných odpališť; podle karty je červená na jamkách 8 a 11 delší než modrá a oranžová na jamce 17 delší než červená (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.levant.nl/golfbaan (klub: „9-holes golfbaan“) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 51.58735,
   "lon": 5.43764,
   "region": "Noord-Brabant",

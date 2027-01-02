@@ -3,17 +3,8 @@
   "name": "Albatross",
   "club": "Golfvereniging Albatross",
   "country": "NL",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    3,
-    4,
-    4,
-    5,
-    4,
-    4,
     4,
     3,
     4,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    9,
-    17,
-    15,
-    13,
     5,
-    3,
-    11,
-    7,
-    1,
-    10,
-    18,
-    16,
-    14,
-    4,
-    2,
-    12,
+    9,
     8,
-    6
+    7,
+    3,
+    2,
+    6,
+    4,
+    1
   ],
   "tees": [
     {
@@ -61,7 +43,8 @@
           "courseRating": 75.1,
           "slopeRating": 147
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -79,7 +62,8 @@
           "courseRating": 72.2,
           "slopeRating": 128
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "orange",
@@ -97,12 +81,13 @@
           "courseRating": 70.4,
           "slopeRating": 111
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.albatrossgolf.nl/content/images/20220210172311_468_Scorekaart.jpg; karta 2022, normy z tabulky klubu z 15. 9. 2022; devět jamek hraných dvakrát s vlastním indexem (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.albatrossgolf.nl/content/images/20220210172311_468_Scorekaart.jpg; karta 2022, normy z tabulky klubu z 15. 9. 2022; devět jamek hraných dvakrát s vlastním indexem (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.albatrossgolf.nl (klub: „9-holes parkbaan“) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 51.61886,
   "lon": 4.69821,
   "region": "Noord-Brabant",

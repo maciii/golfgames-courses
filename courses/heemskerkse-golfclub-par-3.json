@@ -3,17 +3,8 @@
   "name": "Heemskerkse Golfclub – Weidelus (par 3)",
   "club": "Heemskerkse Golfclub",
   "country": "NL",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -25,24 +16,15 @@
     3
   ],
   "strokeIndex": [
-    15,
-    3,
-    5,
-    1,
-    9,
-    17,
-    7,
-    11,
-    13,
-    6,
-    2,
-    14,
     8,
-    10,
-    18,
-    12,
+    2,
+    3,
+    1,
+    5,
+    9,
     4,
-    16
+    6,
+    7
   ],
   "tees": [
     {
@@ -57,7 +39,8 @@
           "courseRating": 50.5,
           "slopeRating": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -71,12 +54,13 @@
           "courseRating": 52.7,
           "slopeRating": 76
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Údaje jamek na webu klubu: https://www.heemskerksegolfclub.nl/banen/baaninformatie-par3/; devět jamek se dvěma parcoursy: jamky 1 až 9 parcours A (žlutý, sudé dny), 10 až 18 parcours B (bílý, liché dny); normy A+B z tabulky klubu z 8. 2. 2021, muži žlutá, ženy červená (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Údaje jamek na webu klubu: https://www.heemskerksegolfclub.nl/banen/baaninformatie-par3/; devět jamek se dvěma parcoursy: jamky 1 až 9 parcours A (žlutý, sudé dny), 10 až 18 parcours B (bílý, liché dny); normy A+B z tabulky klubu z 8. 2. 2021, muži žlutá, ženy červená (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.heemskerksegolfclub.nl/banen/baaninformatie-par3/ (klub: „9 holes Par 3 baan“) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 52.49201,
   "lon": 4.71034,
   "region": "Noord-Holland",
