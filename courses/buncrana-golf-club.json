@@ -3,17 +3,8 @@
   "name": "Buncrana Golf Club",
   "club": "Buncrana Golf Club",
   "country": "IE",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    3,
-    4,
-    5,
-    3,
-    4,
-    4,
-    3,
     4,
     3,
     3,
@@ -25,24 +16,15 @@
     3
   ],
   "strokeIndex": [
-    11,
-    13,
-    5,
-    9,
-    4,
-    15,
-    7,
-    1,
-    17,
-    12,
-    14,
     6,
-    10,
+    7,
     3,
-    16,
-    8,
+    5,
     2,
-    18
+    8,
+    4,
+    1,
+    9
   ],
   "tees": [
     {
@@ -63,7 +45,8 @@
           "slopeRating": 115,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -83,7 +66,8 @@
           "slopeRating": 112,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
@@ -96,41 +80,23 @@
       3,
       4,
       5,
-      3,
-      4,
-      3,
-      4,
-      4,
-      5,
-      3,
-      4,
-      5,
       3
     ],
     "strokeIndex": [
-      11,
-      13,
-      7,
-      9,
-      3,
-      15,
-      5,
-      1,
-      17,
-      12,
-      14,
-      8,
-      10,
-      4,
-      16,
       6,
+      7,
+      4,
+      5,
       2,
-      18
+      8,
+      3,
+      1,
+      9
     ]
   },
   "source": "manual",
-  "attribution": "Karta a normy: Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30317, trat Buncrana); karta na webu klubu neni nebo ji nejde precist; delky prepocteny z yardu (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T02:00:00.000Z",
+  "attribution": "Karta a normy: Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30317, trat Buncrana); karta na webu klubu neni nebo ji nejde precist; delky prepocteny z yardu (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://buncranagolfclub.ie (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 55.1252712,
   "lon": -7.458289,
   "region": "Donegal",
