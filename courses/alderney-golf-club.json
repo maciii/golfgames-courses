@@ -3,17 +3,8 @@
   "name": "Alderney Golf Club",
   "club": "Alderney Golf Club",
   "country": "GG",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    3,
-    4,
-    3,
-    4,
-    3,
-    4,
     4,
     3,
     4,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    5,
-    7,
-    13,
-    11,
-    9,
-    17,
     3,
-    15,
-    1,
-    8,
     4,
-    16,
-    18,
-    12,
-    10,
+    7,
+    6,
+    5,
+    9,
     2,
-    14,
-    6
+    8,
+    1
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 113,
           "par": 64
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -73,7 +56,8 @@
           "slopeRating": 107,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
@@ -86,41 +70,23 @@
       3,
       4,
       3,
-      5,
-      4,
-      3,
-      4,
-      3,
-      5,
-      3,
-      4,
-      3,
       5
     ],
     "strokeIndex": [
-      3,
-      13,
-      7,
-      11,
-      9,
-      17,
-      1,
-      15,
-      5,
       2,
-      14,
-      16,
-      18,
-      12,
-      10,
+      7,
       4,
+      6,
+      5,
+      9,
+      1,
       8,
-      6
+      3
     ]
   },
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=100018, trat Alderney; klub na https://www.alderneygolfclub.com/hole-by-hole uvadi delky odlisne o 1 az 4 %, normy ne; druhych devet jamek ma vlastni delky nebo pary (overeno 2027-01-01); delky prepocteny z yardu; poloha podle rejstriku England Golf, zkontrolovana v OpenStreetMap 2027-01-01",
-  "updatedAt": "2027-01-01T12:00:00.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=100018, trat Alderney; klub na https://www.alderneygolfclub.com/hole-by-hole uvadi delky odlisne o 1 az 4 %, normy ne; druhych devet jamek ma vlastni delky nebo pary (overeno 2027-01-01); delky prepocteny z yardu; poloha podle rejstriku England Golf, zkontrolovana v OpenStreetMap 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.visitalderney.com/see-do/sports/golf/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 49.71785,
   "lon": -2.18703,
   "region": "Alderney",

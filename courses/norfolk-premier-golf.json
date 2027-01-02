@@ -3,17 +3,8 @@
   "name": "Norfolk Premier Golf",
   "club": "Norfolk Premier Golf",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    4,
-    3,
-    4,
-    4,
-    5,
-    3,
     4,
     3,
     4,
@@ -25,24 +16,15 @@
     3
   ],
   "strokeIndex": [
-    15,
-    5,
-    17,
-    1,
-    7,
-    9,
-    13,
-    3,
-    11,
-    14,
-    6,
-    16,
     8,
-    2,
-    12,
-    18,
+    3,
+    9,
+    1,
     4,
-    10
+    5,
+    7,
+    2,
+    6
   ],
   "tees": [
     {
@@ -63,7 +45,8 @@
           "slopeRating": 107,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "orange-silver",
@@ -83,12 +66,13 @@
           "slopeRating": 105,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=102127, trat Norfolk Premier Golf; karta klubu (obrazek) ma stejne delky i normy; prvni devitka Gold nebo Orange, druha Silver; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=102127, trat Norfolk Premier Golf; karta klubu (obrazek) ma stejne delky i normy; prvni devitka Gold nebo Orange, druha Silver; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.activeplacespower.com/ (rejstrik Sport England, 9 jamek; Contains Data © Sport England, CC BY 4.0) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 52.630121,
   "lon": 1.440311,
   "region": "Norfolk",

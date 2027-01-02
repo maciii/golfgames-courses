@@ -3,17 +3,8 @@
   "name": "St Pierre Park Golf Club",
   "club": "St Pierre Park Golf Club",
   "country": "GG",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -26,23 +17,14 @@
   ],
   "strokeIndex": [
     1,
-    7,
-    5,
-    11,
-    13,
-    17,
-    15,
-    9,
-    2,
-    3,
-    8,
     4,
-    12,
-    14,
-    18,
-    16,
-    10,
-    6
+    3,
+    6,
+    7,
+    9,
+    8,
+    5,
+    2
   ],
   "tees": [
     {
@@ -63,12 +45,13 @@
           "slopeRating": 87,
           "par": 54
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=101602, trat St Pierre Park; karta klubu na webu nenalezena; druhych devet jamek ma vlastni delky nebo pary (overeno 2027-01-01); delky prepocteny z yardu; poloha podle rejstriku England Golf, zkontrolovana v OpenStreetMap 2027-01-01",
-  "updatedAt": "2027-01-01T12:00:00.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=101602, trat St Pierre Park; karta klubu na webu nenalezena; druhych devet jamek ma vlastni delky nebo pary (overeno 2027-01-01); delky prepocteny z yardu; poloha podle rejstriku England Golf, zkontrolovana v OpenStreetMap 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.golfshake.com/course/view/16241/St_Pierre_Park_Golf_Club.html (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 49.45924,
   "lon": -2.56304,
   "region": "St Peter Port",

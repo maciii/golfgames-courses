@@ -3,17 +3,8 @@
   "name": "Green Haworth Golf Club",
   "club": "Green Haworth Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    3,
-    4,
-    3,
-    5,
-    4,
-    4,
     4,
     3,
     4,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    12,
-    18,
-    3,
-    17,
-    1,
-    11,
-    8,
     6,
-    14,
-    13,
-    15,
-    4,
-    16,
-    2,
-    10,
     9,
-    7,
-    5
+    2,
+    8,
+    1,
+    5,
+    4,
+    3,
+    7
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 115,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -73,7 +56,8 @@
           "slopeRating": 112,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -88,7 +72,8 @@
           "slopeRating": 119,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
@@ -101,41 +86,23 @@
       3,
       5,
       4,
-      4,
-      4,
-      3,
-      5,
-      3,
-      5,
-      3,
-      5,
-      4,
       4
     ],
     "strokeIndex": [
-      7,
-      18,
-      5,
-      16,
-      3,
-      9,
-      1,
-      11,
-      13,
-      8,
-      17,
-      6,
-      15,
       4,
-      10,
+      9,
+      3,
+      8,
       2,
-      12,
-      14
+      5,
+      1,
+      6,
+      7
     ]
   },
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=100723, trat Green Haworth; karta klubu (obrazek) se v delkach lisi, soucty devitek do 1,5 %; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=100723, trat Green Haworth; karta klubu (obrazek) se v delkach lisi, soucty devitek do 1,5 %; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.activeplacespower.com/ (rejstrik Sport England, 9 jamek; Contains Data © Sport England, CC BY 4.0) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 53.730296,
   "lon": -2.366403,
   "region": "Lancashire",

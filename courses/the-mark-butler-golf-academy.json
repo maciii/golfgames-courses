@@ -3,17 +3,8 @@
   "name": "The Mark Butler Golf Academy",
   "club": "The Mark Butler Golf Academy",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    4,
-    3,
-    4,
-    4,
-    5,
-    5,
     4,
     4,
     3,
@@ -25,24 +16,15 @@
     5
   ],
   "strokeIndex": [
-    6,
-    10,
-    16,
-    2,
-    18,
-    14,
-    12,
-    8,
-    4,
+    3,
     5,
-    9,
-    15,
+    8,
     1,
-    17,
-    13,
-    11,
+    9,
     7,
-    3
+    6,
+    4,
+    2
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 117,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -73,7 +56,8 @@
           "slopeRating": 105,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -93,12 +77,13 @@
           "slopeRating": 115,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=101498, trat Sedgley; web klubu se nepodarilo nacist; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=101498, trat Sedgley; web klubu se nepodarilo nacist; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.activeplacespower.com/ (rejstrik Sport England, 9 jamek; Contains Data © Sport England, CC BY 4.0) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 52.530741,
   "lon": -2.136623,
   "region": "West Midlands",

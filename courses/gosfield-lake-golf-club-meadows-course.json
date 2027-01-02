@@ -3,17 +3,8 @@
   "name": "Gosfield Lake Golf Club - Meadows Course",
   "club": "Gosfield Lake Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    4,
-    3,
-    4,
-    4,
-    4,
-    3,
     4,
     3,
     4,
@@ -33,16 +24,7 @@
     9,
     11,
     7,
-    13,
-    6,
-    16,
-    2,
-    18,
-    4,
-    10,
-    12,
-    8,
-    14
+    13
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 110,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "ladies",
@@ -71,12 +54,13 @@
           "slopeRating": 113,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=100703, trat Gosfield Lake-Meadows; hriste je v rejstriku svazu, karta klubu proti svazu neoverena; druhych devet jamek ma vlastni delky nebo pary (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T16:57:08.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=100703, trat Gosfield Lake-Meadows; hriste je v rejstriku svazu, karta klubu proti svazu neoverena; druhych devet jamek ma vlastni delky nebo pary (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.gosfieldlakegolf.club/lakes-course (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 51.941657,
   "lon": 0.571202,
   "region": "Essex",

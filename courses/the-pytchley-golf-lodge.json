@@ -3,17 +3,8 @@
   "name": "The Pytchley Golf Lodge",
   "club": "The Pytchley Golf Lodge",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    5,
-    4,
-    3,
-    4,
-    3,
-    4,
-    3,
     4,
     4,
     5,
@@ -33,16 +24,7 @@
     1,
     11,
     3,
-    15,
-    8,
-    10,
-    6,
-    14,
-    18,
-    2,
-    12,
-    4,
-    16
+    15
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 109,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "whites-yellows",
@@ -73,7 +56,8 @@
           "slopeRating": 106,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -88,7 +72,8 @@
           "slopeRating": 103,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellows-reds",
@@ -101,7 +86,8 @@
           "slopeRating": 108,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -116,12 +102,13 @@
           "slopeRating": 105,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.pytchleygolflodgekettering.co.uk/the-course/course-tour/hole-1/ (delky odpalist Red, Whites, Whites/Yellows, Yellow, Yellows/Reds souhlasi po jamkach); prepis, pohlavi a normy podle England Golf, https://www.englandgolf.org/club-detail?clubId=101330, trat The Pytchley Golf Lodge; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplnena odpaliste a normy s obema devitkami stejnymi podle England Golf (2026-12-31)",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.pytchleygolflodgekettering.co.uk/the-course/course-tour/hole-1/ (delky odpalist Red, Whites, Whites/Yellows, Yellow, Yellows/Reds souhlasi po jamkach); prepis, pohlavi a normy podle England Golf, https://www.englandgolf.org/club-detail?clubId=101330, trat The Pytchley Golf Lodge; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplnena odpaliste a normy s obema devitkami stejnymi podle England Golf (2026-12-31); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.pytchleygolflodgekettering.co.uk/the-course/course-overview/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 52.371608,
   "lon": -0.726283,
   "region": "Northamptonshire",

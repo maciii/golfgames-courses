@@ -3,17 +3,8 @@
   "name": "The Wiltshire Hotel, Golf & Leisure Resort - Garden Course",
   "club": "The Wiltshire Hotel, Golf & Leisure Resort",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    4,
-    5,
-    4,
-    4,
-    3,
-    5,
     4,
     3,
     4,
@@ -25,24 +16,15 @@
     5
   ],
   "strokeIndex": [
-    5,
-    13,
-    7,
-    15,
-    1,
     3,
-    11,
-    17,
-    9,
+    7,
     4,
-    14,
-    6,
-    16,
     8,
+    1,
     2,
-    12,
-    18,
-    10
+    6,
+    9,
+    5
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 121,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red-pink",
@@ -78,34 +61,26 @@
           "slopeRating": 120,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
     "strokeIndex": [
-      9,
-      13,
       5,
-      15,
-      1,
-      3,
-      11,
-      17,
       7,
-      10,
-      14,
-      6,
-      16,
+      3,
+      8,
+      1,
       2,
-      4,
-      12,
-      18,
-      8
+      6,
+      9,
+      4
     ]
   },
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=101720, trat The Wiltshire Hotel, Golf & Leisure Resort-The Garden; hriste je v rejstriku svazu, karta klubu proti svazu neoverena; druhych devet jamek ma vlastni delky nebo pary (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T12:00:00.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=101720, trat The Wiltshire Hotel, Golf & Leisure Resort-The Garden; hriste je v rejstriku svazu, karta klubu proti svazu neoverena; druhych devet jamek ma vlastni delky nebo pary (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://the-wiltshire.co.uk/golf/course-and-facilities/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 51.523367,
   "lon": -1.931198,
   "region": "Wiltshire",

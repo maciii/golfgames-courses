@@ -3,17 +3,8 @@
   "name": "Mundesley Golf Club",
   "club": "Mundesley Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    4,
-    4,
-    3,
-    5,
-    4,
-    3,
-    4,
-    4,
     3,
     4,
     4,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    10,
-    6,
-    4,
-    14,
-    8,
-    18,
-    16,
-    2,
-    12,
-    11,
-    3,
-    9,
-    7,
-    13,
-    17,
-    1,
     5,
-    15
+    3,
+    2,
+    7,
+    4,
+    9,
+    8,
+    1,
+    6
   ],
   "tees": [
     {
@@ -63,7 +45,8 @@
           "slopeRating": 124,
           "par": 74
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "white",
@@ -83,7 +66,8 @@
           "slopeRating": 123,
           "par": 74
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -103,7 +87,8 @@
           "slopeRating": 120,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
@@ -116,41 +101,23 @@
       4,
       3,
       5,
-      4,
-      3,
-      4,
-      5,
-      4,
-      5,
-      4,
-      3,
-      5,
       4
     ],
     "strokeIndex": [
-      10,
-      4,
-      6,
-      18,
+      5,
       2,
-      14,
-      16,
-      12,
-      8,
-      7,
       3,
       9,
-      17,
       1,
-      15,
-      5,
-      13,
-      11
+      7,
+      8,
+      6,
+      4
     ]
   },
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=101164, trat Mundesley; karta klubu ma prohozene jamky 7 a 16, jinak stejne delky; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=101164, trat Mundesley; karta klubu ma prohozene jamky 7 a 16, jinak stejne delky; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.mundesleygolfclub.com/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 52.87683,
   "lon": 1.419491,
   "region": "Norfolk",

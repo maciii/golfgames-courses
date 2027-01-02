@@ -3,17 +3,8 @@
   "name": "Grange Fell Golf Club",
   "club": "Grange Fell Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    4,
-    4,
-    3,
-    4,
-    4,
-    5,
-    3,
     4,
     4,
     4,
@@ -33,16 +24,7 @@
     1,
     7,
     3,
-    11,
-    18,
-    6,
-    16,
-    10,
-    14,
-    2,
-    8,
-    4,
-    12
+    11
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 122,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -73,7 +56,8 @@
           "slopeRating": 112,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -93,7 +77,8 @@
           "slopeRating": 119,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "green",
@@ -113,34 +98,26 @@
           "slopeRating": 95,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
     "strokeIndex": [
-      17,
-      5,
-      15,
       9,
-      13,
-      7,
       3,
-      1,
-      11,
-      18,
-      6,
-      16,
-      10,
-      14,
       8,
+      5,
+      7,
       4,
       2,
-      12
+      1,
+      6
     ]
   },
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=100708, trat Grange Fell; na webu klubu je karta jen slovnim popisem; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplnena odpaliste a normy s obema devitkami stejnymi podle England Golf (2026-12-31)",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=100708, trat Grange Fell; na webu klubu je karta jen slovnim popisem; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplnena odpaliste a normy s obema devitkami stejnymi podle England Golf (2026-12-31); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.grangefellgolfclub.co.uk/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 54.195953,
   "lon": -2.932187,
   "region": "Cumbria",

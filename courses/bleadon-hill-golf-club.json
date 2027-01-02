@@ -3,17 +3,8 @@
   "name": "Bleadon Hill Golf Club",
   "club": "Bleadon Hill Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    4,
-    4,
-    4,
-    4,
-    5,
-    3,
-    5,
-    3,
     3,
     4,
     4,
@@ -33,16 +24,7 @@
     1,
     17,
     3,
-    13,
-    12,
-    8,
-    16,
-    6,
-    10,
-    2,
-    18,
-    4,
-    14
+    13
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 104,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -73,12 +56,13 @@
           "slopeRating": 104,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=102088, trat Bleadon Hill; karta s delkami jamek na prectenych strankach webu klubu neni; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=102088, trat Bleadon Hill; karta s delkami jamek na prectenych strankach webu klubu neni; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.bleadonhillgolfcourse.co.uk/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 51.316482,
   "lon": -2.943085,
   "region": "Somerset",

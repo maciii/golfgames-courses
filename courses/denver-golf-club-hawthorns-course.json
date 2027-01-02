@@ -3,17 +3,8 @@
   "name": "Denver Golf Club - Hawthorns Course",
   "club": "Denver Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    4,
-    3,
-    4,
-    4,
-    4,
-    3,
-    5,
     4,
     4,
     4,
@@ -25,24 +16,15 @@
     5
   ],
   "strokeIndex": [
-    11,
-    7,
-    5,
-    17,
-    1,
-    15,
-    13,
+    6,
+    4,
     3,
     9,
-    12,
-    4,
-    14,
-    18,
-    2,
-    16,
-    6,
+    1,
     8,
-    10
+    7,
+    2,
+    5
   ],
   "tees": [
     {
@@ -63,7 +45,8 @@
           "slopeRating": 113,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -83,7 +66,8 @@
           "slopeRating": 114,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -103,12 +87,13 @@
           "slopeRating": 112,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=102057, trat Denver; karta klubu https://www.denvergolfclub.co.uk/facilities/hawthorns-course/ ma stejne pary, delky se lisi na nekolika jamkach, celkem do 1,5 %; druhych devet jamek ma vlastni delky nebo pary (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T12:00:00.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=102057, trat Denver; karta klubu https://www.denvergolfclub.co.uk/facilities/hawthorns-course/ ma stejne pary, delky se lisi na nekolika jamkach, celkem do 1,5 %; druhych devet jamek ma vlastni delky nebo pary (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.denvergolfclub.co.uk/facilities/hawthorns-course/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 52.58902,
   "lon": 0.36416,
   "region": "Norfolk",

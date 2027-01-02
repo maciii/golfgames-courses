@@ -3,17 +3,8 @@
   "name": "David Lloyd Club Hampton",
   "club": "David Lloyd Club Hampton",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    5,
-    3,
-    5,
-    4,
-    3,
-    4,
     4,
     4,
     3,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    9,
-    1,
-    13,
-    3,
-    15,
-    7,
-    11,
     5,
-    17,
-    10,
+    1,
+    7,
     2,
-    12,
-    4,
-    14,
     8,
-    16,
+    4,
     6,
-    18
+    3,
+    9
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 125,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -73,7 +56,8 @@
           "slopeRating": 130,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -93,12 +77,13 @@
           "slopeRating": 126,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=100040, trat David Lloyd Club Hampton; karta s delkami jamek na prectenych strankach webu klubu neni; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplnena odpaliste a normy s obema devitkami stejnymi podle England Golf (2026-12-31)",
-  "updatedAt": "2027-01-01T16:57:08.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=100040, trat David Lloyd Club Hampton; karta s delkami jamek na prectenych strankach webu klubu neni; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplnena odpaliste a normy s obema devitkami stejnymi podle England Golf (2026-12-31); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.activeplacespower.com/ (rejstrik Sport England, 9 jamek; Contains Data © Sport England, CC BY 4.0) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 51.437079,
   "lon": -0.365665,
   "region": "Greater London",

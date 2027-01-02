@@ -3,17 +3,8 @@
   "name": "Dartmouth Hotel, Golf and Spa - Dartmouth Course",
   "club": "Dartmouth Hotel, Golf and Spa",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    4,
-    4,
-    5,
-    3,
-    3,
-    5,
-    3,
-    3,
     3,
     4,
     4,
@@ -25,24 +16,15 @@
     3
   ],
   "strokeIndex": [
-    10,
-    8,
-    6,
-    4,
-    18,
-    16,
-    2,
-    14,
-    12,
-    9,
-    7,
     5,
+    4,
     3,
-    17,
-    15,
+    2,
+    9,
+    8,
     1,
-    13,
-    11
+    7,
+    6
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 119,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red-blue",
@@ -78,34 +61,26 @@
           "slopeRating": 121,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
     "strokeIndex": [
-      8,
-      16,
-      10,
-      2,
-      18,
-      12,
       4,
-      14,
-      6,
-      7,
-      15,
-      9,
+      8,
+      5,
       1,
-      17,
-      11,
-      3,
-      13,
-      5
+      9,
+      6,
+      2,
+      7,
+      3
     ]
   },
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=100489, trat Dartmouth-Dartmouth Course; hriste je v rejstriku svazu, karta klubu proti svazu neoverena; druhych devet jamek ma vlastni delky nebo pary (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T12:00:00.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=100489, trat Dartmouth-Dartmouth Course; hriste je v rejstriku svazu, karta klubu proti svazu neoverena; druhych devet jamek ma vlastni delky nebo pary (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://thedartmouthhotel.co.uk/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 50.363312,
   "lon": -3.662213,
   "region": "Devon",

@@ -3,17 +3,8 @@
   "name": "St Audrys Golf Club",
   "club": "St Audrys Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    4,
-    3,
-    3,
-    3,
-    3,
-    3,
     4,
     4,
     3,
@@ -33,16 +24,7 @@
     7,
     17,
     3,
-    15,
-    12,
-    2,
-    6,
-    14,
-    10,
-    8,
-    18,
-    4,
-    16
+    15
   ],
   "tees": [
     {
@@ -63,7 +45,8 @@
           "slopeRating": 101,
           "par": 60
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -83,7 +66,8 @@
           "slopeRating": 101,
           "par": 62
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
@@ -96,41 +80,23 @@
       3,
       3,
       3,
-      3,
-      4,
-      5,
-      3,
-      4,
-      3,
-      3,
-      3,
-      3,
       3
     ],
     "strokeIndex": [
-      7,
+      4,
       1,
+      5,
+      2,
+      6,
+      7,
       9,
       3,
-      11,
-      13,
-      17,
-      5,
-      15,
-      8,
-      2,
-      10,
-      4,
-      12,
-      14,
-      18,
-      6,
-      16
+      8
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.staudrysgc.co.uk/course-details (delky odpalist Red, Red ., White souhlasi po jamkach); prepis, pohlavi a normy podle England Golf, https://www.englandgolf.org/club-detail?clubId=101586, trat St Audrys; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.staudrysgc.co.uk/course-details (delky odpalist Red, Red ., White souhlasi po jamkach); prepis, pohlavi a normy podle England Golf, https://www.englandgolf.org/club-detail?clubId=101586, trat St Audrys; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.staudrysgc.co.uk/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 52.115954,
   "lon": 1.338981,
   "region": "Suffolk",

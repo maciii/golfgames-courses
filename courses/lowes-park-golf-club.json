@@ -3,17 +3,8 @@
   "name": "Lowes Park Golf Club",
   "club": "Lowes Park Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    4,
-    5,
-    4,
-    4,
-    3,
-    3,
-    4,
     4,
     4,
     4,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    10,
-    13,
-    18,
-    8,
-    2,
-    4,
-    16,
-    14,
     5,
-    15,
     6,
-    17,
     9,
+    4,
     1,
-    3,
-    12,
+    2,
+    8,
     7,
-    11
+    3
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 125,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -78,7 +61,8 @@
           "slopeRating": 137,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -98,7 +82,8 @@
           "slopeRating": 134,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -118,7 +103,8 @@
           "slopeRating": 133,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
@@ -131,41 +117,23 @@
       4,
       3,
       3,
-      4,
-      4,
-      4,
-      4,
-      5,
-      5,
-      4,
-      3,
-      3,
       4
     ],
     "strokeIndex": [
-      10,
-      13,
-      18,
+      5,
+      6,
+      9,
+      1,
+      4,
       2,
       8,
-      4,
-      16,
-      14,
-      5,
-      15,
-      6,
-      17,
-      1,
-      9,
-      3,
-      12,
       7,
-      11
+      3
     ]
   },
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=101055, trat Lowes Park; web klubu uvadi delky jamek bez jmen odpalist; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=101055, trat Lowes Park; web klubu uvadi delky jamek bez jmen odpalist; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://lowespark.golf/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 53.612627,
   "lon": -2.282703,
   "region": "Greater Manchester",

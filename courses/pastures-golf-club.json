@@ -3,17 +3,8 @@
   "name": "Pastures Golf Club",
   "club": "Pastures Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    3,
-    4,
-    4,
-    3,
-    3,
-    4,
-    4,
     4,
     3,
     3,
@@ -33,16 +24,7 @@
     5,
     15,
     7,
-    1,
-    10,
-    18,
-    12,
-    14,
-    4,
-    6,
-    16,
-    8,
-    2
+    1
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 114,
           "par": 64
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -73,7 +56,8 @@
           "slopeRating": 110,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -88,7 +72,8 @@
           "slopeRating": 113,
           "par": 64
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
@@ -101,41 +86,23 @@
       4,
       3,
       4,
-      5,
-      4,
-      3,
-      3,
-      4,
-      4,
-      4,
-      3,
-      4,
       5
     ],
     "strokeIndex": [
-      10,
-      16,
-      8,
-      14,
-      2,
-      18,
-      6,
-      4,
-      12,
-      9,
-      15,
       5,
-      13,
-      1,
-      17,
+      8,
+      4,
       7,
+      1,
+      9,
       3,
-      11
+      2,
+      6
     ]
   },
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=101270, trat Pastures; karta a certifikat klubu https://pasturesgolfclub.co.uk/documents/scorecard.pdf maji stejne normy, pary i indexy, delky se lisi do 0,5 %; druhych devet jamek ma vlastni delky nebo pary (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T12:00:00.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=101270, trat Pastures; karta a certifikat klubu https://pasturesgolfclub.co.uk/documents/scorecard.pdf maji stejne normy, pary i indexy, delky se lisi do 0,5 %; druhych devet jamek ma vlastni delky nebo pary (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.activeplacespower.com/ (rejstrik Sport England, 9 jamek; Contains Data © Sport England, CC BY 4.0) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 52.89611,
   "lon": -1.55277,
   "region": "Derbyshire",

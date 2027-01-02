@@ -3,17 +3,8 @@
   "name": "Kirton Holme Golf Club",
   "club": "Kirton Holme Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    4,
-    4,
-    3,
-    5,
-    4,
-    4,
     4,
     4,
     3,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    18,
-    2,
-    16,
-    10,
-    12,
-    8,
-    4,
-    14,
-    6,
-    17,
-    1,
-    15,
     9,
-    11,
+    1,
+    8,
+    5,
+    6,
+    4,
+    2,
     7,
-    3,
-    13,
-    5
+    3
   ],
   "tees": [
     {
@@ -63,7 +45,8 @@
           "slopeRating": 137,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -83,7 +66,8 @@
           "slopeRating": 137,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -98,12 +82,13 @@
           "slopeRating": 121,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.kirtonholmegolfclub.co.uk/score-card (delky odpalist Red, White, Yellow souhlasi po jamkach); prepis, pohlavi a normy podle England Golf, https://www.englandgolf.org/club-detail?clubId=100963, trat Kirton Holme; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T16:57:08.000Z",
+  "attribution": "Scorekarta klubu: https://www.kirtonholmegolfclub.co.uk/score-card (delky odpalist Red, White, Yellow souhlasi po jamkach); prepis, pohlavi a normy podle England Golf, https://www.englandgolf.org/club-detail?clubId=100963, trat Kirton Holme; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://kirtonholmegolfclub.co.uk/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 52.958832,
   "lon": -0.116732,
   "region": "Lincolnshire",

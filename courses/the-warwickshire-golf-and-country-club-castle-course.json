@@ -3,17 +3,8 @@
   "name": "The Warwickshire Golf & Country Club - Castle Course",
   "club": "The Warwickshire Golf & Country Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -33,16 +24,7 @@
     7,
     5,
     17,
-    13,
-    10,
-    16,
-    2,
-    12,
-    4,
-    8,
-    6,
-    18,
-    14
+    13
   ],
   "tees": [
     {
@@ -63,7 +45,8 @@
           "slopeRating": 73,
           "par": 54
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "castle",
@@ -83,7 +66,8 @@
           "slopeRating": 72,
           "par": 54
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -103,12 +87,13 @@
           "slopeRating": 71,
           "par": 54
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=101719, trat The Warwickshire Golf & Country Club - The Castle; hriste je v rejstriku svazu, karta klubu proti svazu neoverena; druhych devet jamek ma vlastni delky nebo pary (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T12:00:00.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=101719, trat The Warwickshire Golf & Country Club - The Castle; hriste je v rejstriku svazu, karta klubu proti svazu neoverena; druhych devet jamek ma vlastni delky nebo pary (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.theclubcompany.com/the-warwickshire/golf (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 52.313198,
   "lon": -1.58644,
   "region": "Warwickshire",

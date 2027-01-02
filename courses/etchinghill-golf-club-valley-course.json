@@ -3,17 +3,8 @@
   "name": "Etchinghill Golf Club - Valley Course",
   "club": "Etchinghill Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    5,
-    4,
-    4,
-    3,
-    5,
-    4,
     4,
     4,
     3,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    8,
-    14,
-    16,
-    2,
-    12,
-    6,
-    18,
     4,
-    10,
-    9,
-    13,
-    15,
-    1,
-    3,
     7,
-    17,
-    5,
-    11
+    8,
+    1,
+    6,
+    3,
+    9,
+    2,
+    5
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 111,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -73,12 +56,13 @@
           "slopeRating": 109,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=100603, trat Etchinghill-The Valley; hriste je v rejstriku svazu, karta klubu proti svazu neoverena; druhych devet jamek ma vlastni delky nebo pary (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T12:00:00.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=100603, trat Etchinghill-The Valley; hriste je v rejstriku svazu, karta klubu proti svazu neoverena; druhych devet jamek ma vlastni delky nebo pary (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.etchinghillgolf.co.uk/golf/our-courses/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 51.118553,
   "lon": 1.095154,
   "region": "Kent",

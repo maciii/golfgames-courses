@@ -3,17 +3,8 @@
   "name": "Princes Risborough Golf Club",
   "club": "Princes Risborough Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    4,
-    4,
-    4,
-    4,
-    3,
-    4,
     4,
     4,
     3,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    13,
-    5,
-    15,
-    17,
-    1,
-    9,
-    3,
-    11,
     7,
-    14,
-    6,
-    16,
-    18,
-    2,
-    10,
-    4,
+    3,
     8,
-    12
+    9,
+    1,
+    5,
+    2,
+    6,
+    4
   ],
   "tees": [
     {
@@ -63,7 +45,8 @@
           "slopeRating": 132,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "silver",
@@ -83,7 +66,8 @@
           "slopeRating": 131,
           "par": 69
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "gold",
@@ -103,7 +87,8 @@
           "slopeRating": 132,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "bronze",
@@ -123,7 +108,8 @@
           "slopeRating": 127,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "green",
@@ -143,34 +129,26 @@
           "slopeRating": 130,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
     "strokeIndex": [
-      9,
-      3,
-      15,
-      13,
-      11,
       5,
-      1,
-      17,
-      7,
-      8,
-      4,
-      16,
-      14,
-      10,
       2,
+      8,
+      7,
       6,
-      18,
-      12
+      3,
+      1,
+      9,
+      4
     ]
   },
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=101320, trat Princes Risborough; web klubu roboty odmita, karta klubu proto neni overena; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha Contains Data © Sport England (CC BY 4.0) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=101320, trat Princes Risborough; web klubu roboty odmita, karta klubu proto neni overena; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha Contains Data © Sport England (CC BY 4.0) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.activeplacespower.com/ (rejstrik Sport England, 9 jamek; Contains Data © Sport England, CC BY 4.0) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 51.70043,
   "lon": -0.8465026,
   "region": "Buckinghamshire",

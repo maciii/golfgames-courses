@@ -3,17 +3,8 @@
   "name": "Parley Court Golf Club",
   "club": "Parley Court Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    5,
-    4,
-    3,
-    4,
-    3,
-    4,
     4,
     3,
     4,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    9,
-    7,
-    15,
-    1,
-    17,
     5,
-    3,
-    13,
-    11,
     4,
     8,
-    18,
+    1,
+    9,
+    3,
     2,
-    16,
-    12,
-    6,
-    14,
-    10
+    7,
+    6
   ],
   "tees": [
     {
@@ -63,7 +45,8 @@
           "slopeRating": 113,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "purple",
@@ -83,7 +66,8 @@
           "slopeRating": 107,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -103,12 +87,13 @@
           "slopeRating": 103,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=101269, trat Parley Court; karta s delkami jamek na prectenych strankach webu klubu neni; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=101269, trat Parley Court; karta s delkami jamek na prectenych strankach webu klubu neni; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.parleygolf.co.uk/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 50.773371,
   "lon": -1.849236,
   "region": "Dorset",

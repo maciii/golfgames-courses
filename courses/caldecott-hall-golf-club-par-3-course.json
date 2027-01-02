@@ -6,17 +6,8 @@
   "region": "Norfolk",
   "lat": 52.55428,
   "lon": 1.647614,
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -28,8 +19,8 @@
     3
   ],
   "source": "manual",
-  "attribution": "Existence, poloha a pocet jamek: Sport England, Active Places, https://www.activeplacespower.com/, Contains Data © Sport England (CC BY 4.0), stav v provozu, kontrola 2026-01-26 (overeno 2027-01-01); pary z dat třetí strany, ne z karty klubu (údaje z 1. 12. 2011, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Existence, poloha a pocet jamek: Sport England, Active Places, https://www.activeplacespower.com/, Contains Data © Sport England (CC BY 4.0), stav v provozu, kontrola 2026-01-26 (overeno 2027-01-01); pary z dat třetí strany, ne z karty klubu (údaje z 1. 12. 2011, přečteno 2. 1. 2027); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.caldecotthall-countryclub.co.uk/full-course/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "contact": {
     "web": "https://www.caldecotthall-countryclub.co.uk",
     "phone": "+44 1493 802116"

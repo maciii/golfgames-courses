@@ -3,17 +3,8 @@
   "name": "Abbey Moor Golf Club",
   "club": "Abbey Moor Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    4,
-    3,
-    4,
-    4,
-    3,
-    5,
     4,
     4,
     3,
@@ -25,24 +16,15 @@
     5
   ],
   "strokeIndex": [
-    9,
-    17,
-    3,
-    1,
-    15,
-    7,
     5,
-    13,
-    11,
-    12,
-    6,
-    10,
-    8,
-    18,
+    9,
     2,
-    14,
-    16,
-    4
+    1,
+    8,
+    4,
+    3,
+    7,
+    6
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 116,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -73,7 +56,8 @@
           "slopeRating": 110,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -88,34 +72,26 @@
           "slopeRating": 115,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
     "strokeIndex": [
-      11,
-      3,
-      9,
-      7,
-      17,
-      1,
-      13,
-      15,
-      5,
       6,
-      14,
-      10,
       2,
-      18,
+      5,
+      4,
+      9,
+      1,
+      7,
       8,
-      16,
-      12,
-      4
+      3
     ]
   },
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=100002, trat Abbey Moor; web klubu roboty odmita, karta klubu proto neni overena; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=100002, trat Abbey Moor; web klubu roboty odmita, karta klubu proto neni overena; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.activeplacespower.com/ (rejstrik Sport England, 9 jamek; Contains Data © Sport England, CC BY 4.0) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 51.379111,
   "lon": -0.499714,
   "region": "Surrey",

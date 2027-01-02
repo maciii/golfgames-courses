@@ -3,17 +3,8 @@
   "name": "Burslem Golf Club",
   "club": "Burslem Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    4,
-    3,
-    4,
-    4,
-    4,
-    3,
     4,
     4,
     3,
@@ -25,24 +16,15 @@
     3
   ],
   "strokeIndex": [
-    9,
-    1,
-    13,
-    14,
-    10,
-    17,
-    4,
-    8,
-    2,
-    7,
-    6,
-    15,
-    18,
-    12,
-    16,
     5,
-    11,
-    3
+    1,
+    7,
+    8,
+    6,
+    9,
+    3,
+    4,
+    2
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 113,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -73,7 +56,8 @@
           "slopeRating": 108,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -93,7 +77,8 @@
           "slopeRating": 117,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -113,7 +98,8 @@
           "slopeRating": 113,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
@@ -126,41 +112,23 @@
       4,
       4,
       4,
-      3,
-      4,
-      5,
-      3,
-      4,
-      3,
-      4,
-      4,
-      4,
       3
     ],
     "strokeIndex": [
-      8,
-      3,
-      16,
-      12,
-      14,
-      6,
-      1,
-      10,
       5,
-      9,
-      4,
-      17,
-      13,
-      15,
-      7,
       2,
-      11,
-      18
+      9,
+      7,
+      8,
+      4,
+      1,
+      6,
+      3
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.burslemgolfclub.co.uk/scorecard (delky odpalist Blue, Red, White, Yellow souhlasi po jamkach); prepis, pohlavi a normy podle England Golf, https://www.englandgolf.org/club-detail?clubId=100302, trat Burslem; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.burslemgolfclub.co.uk/scorecard (delky odpalist Blue, Red, White, Yellow souhlasi po jamkach); prepis, pohlavi a normy podle England Golf, https://www.englandgolf.org/club-detail?clubId=100302, trat Burslem; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.burslemgolfclub.co.uk/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 53.062588,
   "lon": -2.186179,
   "region": "Staffordshire",

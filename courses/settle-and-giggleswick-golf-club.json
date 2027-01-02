@@ -3,17 +3,8 @@
   "name": "Settle & Giggleswick Golf Club",
   "club": "Settle & Giggleswick Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    4,
-    4,
-    4,
-    4,
-    4,
-    4,
-    3,
-    5,
     3,
     4,
     4,
@@ -33,16 +24,7 @@
     5,
     3,
     17,
-    9,
-    14,
-    2,
-    8,
-    16,
-    12,
-    6,
-    4,
-    18,
-    10
+    9
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 129,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -73,7 +56,8 @@
           "slopeRating": 129,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -88,7 +72,8 @@
           "slopeRating": 133,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
@@ -101,41 +86,23 @@
       4,
       4,
       3,
-      5,
-      3,
-      5,
-      4,
-      4,
-      4,
-      4,
-      4,
-      3,
       5
     ],
     "strokeIndex": [
-      13,
-      11,
       7,
-      3,
-      15,
-      1,
-      5,
-      17,
-      9,
-      14,
-      12,
-      8,
-      4,
-      16,
-      2,
       6,
-      18,
-      10
+      4,
+      2,
+      8,
+      1,
+      3,
+      9,
+      5
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://settlegolfclub.co.uk/hole-by-hole/ (delky odpalist Red, White souhlasi po jamkach); prepis, pohlavi a normy podle England Golf, https://www.englandgolf.org/club-detail?clubId=101505, trat Settle & Giggleswick; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T16:57:08.000Z",
+  "attribution": "Scorekarta klubu: https://settlegolfclub.co.uk/hole-by-hole/ (delky odpalist Red, White souhlasi po jamkach); prepis, pohlavi a normy podle England Golf, https://www.englandgolf.org/club-detail?clubId=101505, trat Settle & Giggleswick; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://settlegolfclub.co.uk/hole-by-hole/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 54.080072,
   "lon": -2.299014,
   "region": "North Yorkshire",

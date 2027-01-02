@@ -3,17 +3,8 @@
   "name": "Bovey Tracey Golf Centre",
   "club": "Bovey Tracey Golf Centre",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    5,
-    4,
-    5,
-    3,
-    4,
-    4,
-    3,
     4,
     3,
     5,
@@ -25,24 +16,15 @@
     3
   ],
   "strokeIndex": [
-    16,
-    12,
-    4,
-    18,
-    6,
     8,
+    6,
     2,
-    10,
-    14,
-    15,
-    11,
-    3,
-    17,
-    5,
-    7,
-    1,
     9,
-    13
+    3,
+    4,
+    1,
+    5,
+    7
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 115,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red-yellow",
@@ -71,34 +54,26 @@
           "slopeRating": 120,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
     "strokeIndex": [
-      12,
-      18,
       6,
-      14,
-      4,
-      10,
-      2,
-      8,
-      16,
-      11,
-      17,
-      5,
-      13,
-      3,
       9,
-      1,
+      3,
       7,
-      15
+      2,
+      5,
+      1,
+      4,
+      8
     ]
   },
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=100203, trat Bovey Tracey Golf Centre; karta s delkami jamek na prectenych strankach webu klubu neni; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=100203, trat Bovey Tracey Golf Centre; karta s delkami jamek na prectenych strankach webu klubu neni; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://boveytraceygolf.co.uk/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 50.602156,
   "lon": -3.687063,
   "region": "Devon",

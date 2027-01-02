@@ -3,17 +3,8 @@
   "name": "Woodford Golf Club",
   "club": "Woodford Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    4,
-    4,
-    5,
-    4,
-    4,
-    3,
     4,
     4,
     3,
@@ -25,24 +16,15 @@
     3
   ],
   "strokeIndex": [
-    16,
-    10,
-    12,
     8,
-    4,
-    6,
-    18,
-    2,
-    14,
-    1,
-    11,
-    13,
-    9,
     5,
-    7,
-    17,
+    6,
+    4,
+    2,
     3,
-    15
+    9,
+    1,
+    7
   ],
   "tees": [
     {
@@ -63,7 +45,8 @@
           "slopeRating": 129,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -83,7 +66,8 @@
           "slopeRating": 122,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -103,34 +87,26 @@
           "slopeRating": 120,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
     "strokeIndex": [
-      17,
-      15,
-      11,
-      5,
-      7,
-      1,
-      13,
-      3,
       9,
-      2,
-      6,
-      14,
-      4,
       8,
-      10,
-      12,
-      16,
-      18
+      6,
+      3,
+      4,
+      1,
+      7,
+      2,
+      5
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.woodfordgolf.co.uk/course-details (delky odpalist Red, White, Yellow souhlasi po jamkach); prepis, pohlavi a normy podle England Golf, https://www.englandgolf.org/club-detail?clubId=101948, trat Woodford; Yellow: zeny maji vlastni delku 5035 m; Red: zeny maji vlastni delku 4783 m; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.woodfordgolf.co.uk/course-details (delky odpalist Red, White, Yellow souhlasi po jamkach); prepis, pohlavi a normy podle England Golf, https://www.englandgolf.org/club-detail?clubId=101948, trat Woodford; Yellow: zeny maji vlastni delku 5035 m; Red: zeny maji vlastni delku 4783 m; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.activeplacespower.com/ (rejstrik Sport England, 9 jamek; Contains Data © Sport England, CC BY 4.0) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 51.616555,
   "lon": 0.017146,
   "region": "Greater London",

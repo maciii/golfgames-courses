@@ -3,17 +3,8 @@
   "name": "Stonelees Golf Centre",
   "club": "Stonelees Golf Centre",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    4,
-    3,
-    5,
-    5,
-    4,
-    3,
-    4,
     4,
     4,
     4,
@@ -33,16 +24,7 @@
     3,
     7,
     13,
-    9,
-    16,
-    6,
-    12,
-    18,
-    2,
-    4,
-    8,
-    14,
-    10
+    9
   ],
   "tees": [
     {
@@ -63,7 +45,8 @@
           "slopeRating": 141,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "competition",
@@ -78,7 +61,8 @@
           "slopeRating": 125,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -98,7 +82,8 @@
           "slopeRating": 132,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "competition-ladies",
@@ -113,7 +98,8 @@
           "slopeRating": 131,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -133,12 +119,13 @@
           "slopeRating": 127,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=101635, trat Stonelees Golf Centre; karta s delkami jamek na prectenych strankach webu klubu neni; Competition: zeny hraji z jine delky, proto samostatne odpaliste Competition Ladies; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=101635, trat Stonelees Golf Centre; karta s delkami jamek na prectenych strankach webu klubu neni; Competition: zeny hraji z jine delky, proto samostatne odpaliste Competition Ladies; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.activeplacespower.com/ (rejstrik Sport England, 9 jamek; Contains Data © Sport England, CC BY 4.0) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 51.31987,
   "lon": 1.353568,
   "region": "Kent",

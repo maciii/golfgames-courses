@@ -3,17 +3,8 @@
   "name": "Holtye Golf Club",
   "club": "Holtye Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    3,
-    4,
-    4,
-    4,
-    3,
-    4,
     4,
     3,
     4,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    15,
-    17,
-    1,
-    10,
-    11,
-    5,
-    3,
-    14,
-    7,
-    18,
-    12,
-    2,
     8,
-    16,
-    4,
     9,
-    13,
-    6
+    1,
+    5,
+    6,
+    3,
+    2,
+    7,
+    4
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 121,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -73,7 +56,8 @@
           "slopeRating": 119,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "green",
@@ -86,7 +70,8 @@
           "slopeRating": 128,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -106,7 +91,8 @@
           "slopeRating": 125,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -126,7 +112,8 @@
           "slopeRating": 100,
           "par": 64
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
@@ -139,41 +126,23 @@
       4,
       4,
       3,
-      4,
-      4,
-      3,
-      5,
-      3,
-      4,
-      4,
-      4,
-      3,
       4
     ],
     "strokeIndex": [
-      13,
-      15,
-      3,
-      10,
-      11,
-      1,
+      7,
       8,
-      17,
+      2,
+      5,
       6,
-      14,
-      18,
+      1,
       4,
       9,
-      12,
-      2,
-      7,
-      16,
-      5
+      3
     ]
   },
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=100864, trat Holtye; web klubu roboty odmita, karta klubu proto neni overena; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplnena odpaliste a normy s obema devitkami stejnymi podle England Golf (2026-12-31)",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=100864, trat Holtye; web klubu roboty odmita, karta klubu proto neni overena; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplnena odpaliste a normy s obema devitkami stejnymi podle England Golf (2026-12-31); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.activeplacespower.com/ (rejstrik Sport England, 9 jamek; Contains Data © Sport England, CC BY 4.0) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 51.135296,
   "lon": 0.081067,
   "region": "East Sussex",

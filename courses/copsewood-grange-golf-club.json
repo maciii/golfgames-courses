@@ -3,17 +3,8 @@
   "name": "Copsewood Grange Golf Club",
   "club": "Copsewood Grange Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    5,
-    4,
-    4,
-    5,
-    4,
-    4,
-    4,
-    3,
     3,
     5,
     4,
@@ -33,16 +24,7 @@
     9,
     1,
     3,
-    13,
-    12,
-    8,
-    16,
-    18,
-    6,
-    10,
-    2,
-    4,
-    14
+    13
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 122,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "par-70",
@@ -73,7 +56,8 @@
           "slopeRating": 120,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -88,7 +72,8 @@
           "slopeRating": 111,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -103,34 +88,26 @@
           "slopeRating": 120,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
     "strokeIndex": [
-      9,
       5,
-      11,
-      15,
       3,
-      13,
-      1,
-      7,
-      17,
-      10,
       6,
-      12,
-      16,
-      4,
-      14,
-      2,
       8,
-      18
+      2,
+      7,
+      1,
+      4,
+      9
     ]
   },
   "source": "manual",
-  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=100443, trat Copsewood Grange; karta s delkami jamek na prectenych strankach webu klubu neni; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplnena odpaliste a normy s obema devitkami stejnymi podle England Golf (2026-12-31)",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta a normy: England Golf, https://www.englandgolf.org/club-detail?clubId=100443, trat Copsewood Grange; karta s delkami jamek na prectenych strankach webu klubu neni; devet jamek hranych dvakrat, karta vede 18 jamek s vlastnimi delkami nebo pary druheho kola (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplnena odpaliste a normy s obema devitkami stejnymi podle England Golf (2026-12-31); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.activeplacespower.com/ (rejstrik Sport England, 9 jamek; Contains Data © Sport England, CC BY 4.0) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "lat": 52.400431,
   "lon": -1.459302,
   "region": "West Midlands",
