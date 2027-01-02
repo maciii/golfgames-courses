@@ -3,17 +3,8 @@
   "name": "Campo Carlo Magno",
   "club": "Golf Club Campo Carlo Magno",
   "country": "IT",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    5,
-    4,
-    4,
-    3,
-    5,
-    3,
     4,
     3,
     4,
@@ -25,24 +16,15 @@
     3
   ],
   "strokeIndex": [
-    17,
-    11,
-    14,
-    1,
-    3,
-    10,
-    7,
-    6,
-    15,
-    18,
-    12,
-    13,
-    2,
-    4,
     9,
-    8,
+    6,
+    7,
+    1,
+    2,
     5,
-    16
+    4,
+    3,
+    8
   ],
   "tees": [
     {
@@ -57,7 +39,8 @@
           "courseRating": 69.4,
           "slopeRating": 130
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "green",
@@ -70,7 +53,8 @@
           "courseRating": 66.9,
           "slopeRating": 124
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -84,7 +68,8 @@
           "courseRating": 72.9,
           "slopeRating": 136
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "orange",
@@ -97,12 +82,13 @@
           "courseRating": 69.7,
           "slopeRating": 129
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=10 (varianta PRO AM PROFESS, overeno 2026-12-31); devet jamek hranych dvakrat, druhy okruh ma vlastni stroke index; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T21:30:00.000Z",
+  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=10 (varianta PRO AM PROFESS, overeno 2026-12-31); devet jamek hranych dvakrat, druhy okruh ma vlastni stroke index, zapsany je prvni; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.golfcampiglio.it (klub: campo a 9 buche) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 46.243,
   "lon": 10.843,
   "region": "Trentino-Alto Adige",

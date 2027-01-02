@@ -3,17 +3,8 @@
   "name": "Tesino La Farfalla",
   "club": "Tesino Golf Club La Farfalla",
   "country": "IT",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    4,
-    4,
-    5,
-    3,
-    4,
-    4,
-    3,
     4,
     4,
     4,
@@ -25,24 +16,15 @@
     3
   ],
   "strokeIndex": [
-    3,
-    11,
-    12,
-    7,
-    5,
-    14,
-    17,
-    1,
-    16,
-    6,
-    10,
-    9,
-    8,
-    4,
-    18,
-    13,
     2,
-    15
+    5,
+    6,
+    4,
+    3,
+    7,
+    9,
+    1,
+    8
   ],
   "tees": [
     {
@@ -57,7 +39,8 @@
           "courseRating": 70.2,
           "slopeRating": 129
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "green",
@@ -71,7 +54,8 @@
           "courseRating": 67.6,
           "slopeRating": 119
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -85,7 +69,8 @@
           "courseRating": 71.4,
           "slopeRating": 129
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "orange",
@@ -98,17 +83,18 @@
           "courseRating": 68.2,
           "slopeRating": 117
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=226 (varianta 18 Buche, overeno 2026-12-31); hriste ma devet jamek, zapsana je klubova karta na 18 jamek; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T21:30:00.000Z",
+  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=226 (varianta 18 Buche, overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.tesinogolf.it/campo (klub: campo a 9 buche) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 46.06387,
   "lon": 11.60548,
   "region": "Trentino-Alto Adige",
   "contact": {
-    "web": "https://www.tesinogolf.com",
+    "web": "https://www.tesinogolf.it",
     "phone": "+39 350 533 2726",
     "email": "segreteria@tesinogolf.it"
   }

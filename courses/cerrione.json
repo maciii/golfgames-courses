@@ -3,17 +3,8 @@
   "name": "Cerrione",
   "club": "Golf Club Cerrione",
   "country": "IT",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    5,
-    4,
-    5,
-    4,
-    3,
-    4,
-    4,
-    3,
     4,
     5,
     4,
@@ -33,16 +24,7 @@
     7,
     11,
     9,
-    15,
-    2,
-    4,
-    14,
-    6,
-    18,
-    8,
-    12,
-    10,
-    16
+    15
   ],
   "tees": [
     {
@@ -57,7 +39,8 @@
           "courseRating": 69.3,
           "slopeRating": 132
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -71,7 +54,8 @@
           "courseRating": 68.6,
           "slopeRating": 121
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "green",
@@ -85,7 +69,8 @@
           "courseRating": 66.0,
           "slopeRating": 114
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -99,7 +84,8 @@
           "courseRating": 72.4,
           "slopeRating": 125
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -113,7 +99,8 @@
           "courseRating": 71.4,
           "slopeRating": 123
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "orange",
@@ -127,12 +114,13 @@
           "courseRating": 68.9,
           "slopeRating": 117
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=734 (varianta Golf Cerrione, overeno 2026-12-31); hriste ma devet jamek, zapsana je klubova karta na 18 jamek; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T21:30:00.000Z",
+  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=734 (varianta Golf Cerrione, overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.golfclubcerrione.com (klub: percorso a 9 buche) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 45.47039,
   "lon": 8.06261,
   "region": "Piemonte",

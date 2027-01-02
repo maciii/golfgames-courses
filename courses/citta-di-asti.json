@@ -3,17 +3,8 @@
   "name": "Città di Asti",
   "club": "Golf Club Città di Asti",
   "country": "IT",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    3,
-    3,
-    4,
-    4,
-    3,
-    4,
-    3,
-    4,
     5,
     3,
     3,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    3,
-    7,
-    13,
-    11,
-    1,
-    15,
-    9,
-    17,
-    5,
+    2,
     4,
-    8,
-    14,
-    12,
+    7,
     6,
-    16,
-    10,
-    18,
-    2
+    1,
+    8,
+    5,
+    9,
+    3
   ],
   "tees": [
     {
@@ -57,7 +39,8 @@
           "courseRating": 64.7,
           "slopeRating": 111
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "green",
@@ -70,7 +53,8 @@
           "courseRating": 62.5,
           "slopeRating": 105
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -84,7 +68,8 @@
           "courseRating": 65.3,
           "slopeRating": 103
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "orange",
@@ -97,12 +82,13 @@
           "courseRating": 65.3,
           "slopeRating": 103
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=336 (varianta Asti, overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T21:30:00.000Z",
+  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=336 (varianta Asti, overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.federgolfpiemonte.it/golf-club (seznam FIG Piemonte: 9 buche) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 44.88035,
   "lon": 8.20029,
   "region": "Piemonte",

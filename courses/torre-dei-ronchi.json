@@ -3,17 +3,8 @@
   "name": "Torre dei Ronchi",
   "club": "Golf Club Torre dei Ronchi",
   "country": "IT",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    4,
-    3,
-    5,
-    4,
-    3,
-    5,
-    4,
     4,
     4,
     4,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    4,
-    13,
-    16,
-    17,
-    1,
-    9,
-    10,
-    7,
     3,
+    7,
     8,
-    14,
-    15,
-    18,
-    2,
+    9,
+    1,
+    5,
     6,
-    12,
-    11,
-    5
+    4,
+    2
   ],
   "tees": [
     {
@@ -56,7 +38,9 @@
           "courseRating": 71.2,
           "slopeRating": 125
         }
-      }
+      },
+      "par": 72,
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -70,7 +54,8 @@
           "courseRating": 71.1,
           "slopeRating": 123
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "green",
@@ -84,7 +69,8 @@
           "courseRating": 67.3,
           "slopeRating": 114
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -97,7 +83,9 @@
           "courseRating": 74.0,
           "slopeRating": 131
         }
-      }
+      },
+      "par": 72,
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -111,7 +99,8 @@
           "courseRating": 73.3,
           "slopeRating": 128
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "orange",
@@ -125,12 +114,13 @@
           "courseRating": 69.7,
           "slopeRating": 121
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=435 (varianta PERCORSO 1, overeno 2026-12-31); devet jamek hranych dvakrat, druhy okruh ma vlastni stroke index; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy (blue, white) z verejne tabulky italske federace FIG https://areariservata.federgolf.it/SlopeAndCourseRating/Index (trat 18 Buche, 2027-01-01)",
-  "updatedAt": "2027-01-01T11:43:00.000Z",
+  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=435 (varianta PERCORSO 1, overeno 2026-12-31); devet jamek hranych dvakrat, druhy okruh ma vlastni stroke index, zapsany je prvni; poloha OpenStreetMap contributors (ODbL) 2026-12-31; normy (blue, white) z verejne tabulky italske federace FIG https://areariservata.federgolf.it/SlopeAndCourseRating/Index (trat 18 Buche, 2027-01-01); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.federgolfpiemonte.it/golf-club (seznam FIG Piemonte: 9 buche) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 44.4399,
   "lon": 7.5819,
   "region": "Piemonte",

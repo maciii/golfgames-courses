@@ -3,17 +3,8 @@
   "name": "Marco Simone Resort",
   "club": "Marco Simone Golf & Country Club",
   "country": "IT",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    3,
-    4,
-    3,
-    3,
-    4,
-    3,
-    4,
-    3,
     5,
     3,
     4,
@@ -25,40 +16,35 @@
     3
   ],
   "strokeIndex": [
-    2,
-    16,
-    4,
-    14,
-    6,
-    18,
-    12,
-    8,
-    10,
     1,
-    15,
-    3,
-    13,
-    5,
-    17,
-    11,
+    8,
+    2,
     7,
-    9
+    3,
+    9,
+    6,
+    4,
+    5
   ],
   "tees": [
     {
       "id": "yellow",
       "name": "Yellow",
-      "distance": 4176
+      "distance": 4176,
+      "par": 64,
+      "holeCount": 18
     },
     {
       "id": "red",
       "name": "Red",
-      "distance": 3785
+      "distance": 3785,
+      "par": 64,
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=621 (varianta RESORT 18 BUCHE, overeno 2026-12-31); chybi normy, v systemu nejsou; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T21:30:00.000Z",
+  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=621 (varianta RESORT 18 BUCHE, overeno 2026-12-31); chybi normy, v systemu nejsou; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.italia.it/en/lazio/rome/marco-simone-golf-club (9 executive holes) a https://en.wikipedia.org/wiki/Marco_Simone_Golf_and_Country_Club (9-hole Resort Course) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 41.96334,
   "lon": 12.63561,
   "region": "Lazio",

@@ -3,17 +3,8 @@
   "name": "Monteveglio",
   "club": "Golf Club Monteveglio",
   "country": "IT",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    4,
-    3,
-    3,
-    4,
-    3,
-    3,
-    4,
     4,
     4,
     4,
@@ -33,22 +24,15 @@
     1,
     17,
     13,
-    5,
-    16,
-    10,
-    8,
-    12,
-    4,
-    2,
-    18,
-    14,
-    6
+    5
   ],
   "tees": [
     {
       "id": "white",
       "name": "White",
-      "distance": 4186
+      "distance": 4186,
+      "par": 64,
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -62,7 +46,8 @@
           "courseRating": 63.4,
           "slopeRating": 114
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "green",
@@ -76,12 +61,15 @@
           "courseRating": 60.6,
           "slopeRating": 108
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
       "name": "Blue",
-      "distance": 3732
+      "distance": 3732,
+      "par": 64,
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -95,7 +83,8 @@
           "courseRating": 63.6,
           "slopeRating": 108
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "orange",
@@ -108,12 +97,13 @@
           "courseRating": 63.6,
           "slopeRating": 108
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=832 (varianta 18 Buche, overeno 2026-12-31); hriste ma devet jamek, zapsana je klubova karta na 18 jamek; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T21:30:00.000Z",
+  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=832 (varianta 18 Buche, overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.golfclubmonteveglio.it/wordpress/percorso/ (klub: percorso 9 buche) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 44.4451,
   "lon": 11.09235,
   "region": "Emilia-Romagna",

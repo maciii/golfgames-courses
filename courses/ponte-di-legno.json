@@ -3,17 +3,8 @@
   "name": "Ponte di Legno",
   "club": "Golf Club Ponte di Legno",
   "country": "IT",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    3,
-    4,
-    4,
-    4,
-    5,
-    4,
     4,
     4,
     3,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    11,
-    2,
-    15,
-    18,
-    9,
-    14,
-    7,
     6,
-    3,
-    12,
     1,
-    16,
-    17,
-    10,
-    13,
     8,
+    9,
     5,
-    4
+    7,
+    4,
+    3,
+    2
   ],
   "tees": [
     {
@@ -57,7 +39,8 @@
           "courseRating": 68.2,
           "slopeRating": 130
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "green",
@@ -71,7 +54,8 @@
           "courseRating": 65.3,
           "slopeRating": 123
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -85,7 +69,8 @@
           "courseRating": 70.3,
           "slopeRating": 140
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "orange",
@@ -99,12 +84,13 @@
           "courseRating": 68.3,
           "slopeRating": 136
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=64 (varianta GARA, overeno 2026-12-31); hriste ma devet jamek, zapsana je klubova karta na 18 jamek; poloha je misto Valbione, kde podle webu klubu hriste lezi, presny obrys v OpenStreetMap neni; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T21:30:00.000Z",
+  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=64 (varianta GARA, overeno 2026-12-31); poloha je misto Valbione, kde podle webu klubu hriste lezi, presny obrys v OpenStreetMap neni; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.golfpontedilegno.it (klub: 9 buche) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 46.24833,
   "lon": 10.50738,
   "region": "Lombardia",

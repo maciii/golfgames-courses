@@ -3,17 +3,8 @@
   "name": "Salice Terme",
   "club": "Golf & Country Salice Terme",
   "country": "IT",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    3,
-    5,
-    3,
-    4,
-    4,
-    4,
-    3,
-    4,
     5,
     3,
     5,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    15,
-    7,
-    5,
-    17,
-    9,
-    1,
-    3,
-    13,
-    11,
-    18,
-    10,
-    2,
-    16,
     8,
-    6,
     4,
-    14,
-    12
+    3,
+    9,
+    5,
+    1,
+    2,
+    7,
+    6
   ],
   "tees": [
     {
@@ -57,7 +39,8 @@
           "courseRating": 68.2,
           "slopeRating": 121
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "green",
@@ -71,7 +54,8 @@
           "courseRating": 64.9,
           "slopeRating": 113
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -85,7 +69,8 @@
           "courseRating": 69.8,
           "slopeRating": 124
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "orange",
@@ -99,12 +84,13 @@
           "courseRating": 65.8,
           "slopeRating": 116
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=672 (varianta Salice T, overeno 2026-12-31); hriste ma devet jamek, zapsana je klubova karta na 18 jamek; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T21:30:00.000Z",
+  "attribution": "Karta klubu v systemu GesGolf: https://www.gesgolf.it/GolfOnline/Clubs/percorsi.aspx?circolo_id=672 (varianta Salice T, overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.federgolflombardia.it/portfolio-item/salice-terme-golf-e-country/ (FIG Lombardia: 9 jamek) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 44.92414,
   "lon": 9.02597,
   "region": "Lombardia",
