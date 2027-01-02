@@ -6,8 +6,18 @@
   "region": "Chungcheongbuk-do",
   "lat": 36.73394,
   "lon": 127.42804,
-  "holeCount": 18,
-  "par": 72,
+  "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4
+  ],
   "tees": [
     {
       "id": "back",
@@ -21,7 +31,8 @@
           "slopeRating": 147
         }
       },
-      "par": 72
+      "par": 72,
+      "holeCount": 18
     },
     {
       "id": "regular",
@@ -35,7 +46,8 @@
           "slopeRating": 138
         }
       },
-      "par": 72
+      "par": 72,
+      "holeCount": 18
     },
     {
       "id": "front",
@@ -49,7 +61,8 @@
           "slopeRating": 125
         }
       },
-      "par": 72
+      "par": 72,
+      "holeCount": 18
     },
     {
       "id": "lady",
@@ -63,23 +76,21 @@
           "slopeRating": 127
         }
       },
-      "par": 72
+      "par": 72,
+      "holeCount": 18
     }
   ],
   "contact": {
     "web": "http://www.ochangedincc.com/"
   },
   "source": "manual",
-  "attribution": "normy a delky (prepocet z yardu) databaze KGA https://www.kgagolf.or.kr/web/handicap/calculator (2027-01-01); celkovy par 72 podle databaze KGA, kde byva vychozi hodnotou; mistni nazev: 오창 에딘버러; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
+  "attribution": "pary a pocet jamek (9 jamek, par 36): web klubu http://www.ochangedincc.com/Course/CourseInfo, http://www.ochangedincc.com/Club/Greeting (overeno 2027-01-02); normy a delky (prepocet z yardu) databaze KGA https://www.kgagolf.or.kr/web/handicap/calculator (2027-01-01); normy, par a delky odpalist plati za 18 jamek, dve kola; mistni nazev: 오창 에딘버러; poloha OpenStreetMap contributors (ODbL), stred obrysu 2027-01-01",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
+      "checked": "2027-01-02",
+      "reason": "unclear",
+      "note": "klub uvadi index 3 u dvou jamek a 9 chybi"
     }
   },
-  "updatedAt": "2027-01-01T00:00:00.000Z"
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }
