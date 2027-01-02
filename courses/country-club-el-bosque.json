@@ -4,12 +4,23 @@
   "club": "Country Club El Bosque",
   "country": "AR",
   "region": "Buenos Aires",
-  "holeCount": 18,
+  "holeCount": 9,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
   "lat": -34.2621764,
   "lon": -58.9088558,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL); okruh má 9 jamek, zdroj: https://argolfreview.com.ar/canchas/country-club-el-bosque, všechny jamky par 3 (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:07:00.000Z",
   "contact": {
     "phone": "+54 3489 44 7888"
   },
@@ -18,10 +29,6 @@
     "source": "GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/"
   },
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

@@ -4,17 +4,8 @@
   "club": "A.TI.PE.CAS. Golf",
   "country": "AR",
   "region": "Córdoba",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    4,
-    3,
-    4,
-    3,
-    3,
     3,
     3,
     3,
@@ -34,16 +25,7 @@
     15,
     7,
     1,
-    17,
-    10,
-    12,
-    4,
-    14,
-    6,
-    16,
-    8,
-    2,
-    18
+    17
   ],
   "tees": [
     {
@@ -58,14 +40,15 @@
           "courseRating": 56.8,
           "slopeRating": 84
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "lat": -33.3894291,
   "lon": -64.7469772,
   "source": "manual",
-  "attribution": "Karta a normy córdobského svazu (data svazu AAG, potvrzena 28. 12. 2026): https://fedegolfcba.com.ar/club/a-ti-pe-cas-golf/; délky převedeny z yardů; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "attribution": "Karta a normy córdobského svazu (data svazu AAG, potvrzena 28. 12. 2026): https://fedegolfcba.com.ar/club/a-ti-pe-cas-golf/; délky převedeny z yardů; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://cordobaturismo.gov.ar/experiencias/atipecas-golf/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:07:00.000Z",
   "contact": {
     "email": "atipecasgolf@hotmail.com",
     "phone": "+54 3582 42 1600"

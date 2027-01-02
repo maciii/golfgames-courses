@@ -4,17 +4,14 @@
   "club": "Barrancas Golf",
   "country": "AR",
   "region": "Córdoba",
+  "holeCount": 9,
   "lat": -32.172982,
   "lon": -64.2246544,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); okruh má 9 jamek, zdroj: https://cordobaturismo.gov.ar/cosas_para_hacer/golf/ (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:07:00.000Z",
   "gaps": {
     "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "holeCount": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },

@@ -4,17 +4,8 @@
   "club": "Patagonia Virgin Frutillar",
   "country": "CL",
   "region": "Los Lagos",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    5,
-    4,
-    4,
-    3,
-    4,
-    5,
     4,
     4,
     3,
@@ -26,31 +17,23 @@
     5
   ],
   "strokeIndex": [
-    11,
-    1,
-    13,
-    9,
-    17,
-    7,
-    15,
-    3,
-    5,
-    14,
-    4,
-    12,
-    10,
-    16,
     6,
-    18,
+    1,
+    7,
+    5,
+    9,
+    4,
+    8,
     2,
-    8
+    3
   ],
   "tees": [
     {
       "id": "black",
       "name": "Black",
       "par": 72,
-      "distance": 6521
+      "distance": 6521,
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -64,7 +47,8 @@
           "courseRating": 72.5,
           "slopeRating": 136
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "white",
@@ -78,7 +62,8 @@
           "courseRating": 69.1,
           "slopeRating": 120
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -92,14 +77,15 @@
           "courseRating": 70.5,
           "slopeRating": 123
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "lat": -41.1632946,
   "lon": -73.010745,
   "source": "manual",
-  "attribution": "Karta na webu klubu: https://www.golfpatagonia.com/; normy chilského svazu: https://chilegolf.cl/sitio/clubes/view/Patagonia-Virgin-Frutillar/id:582c9e6a-f0dc-4b9c-a6bd-581bc83f612a; délky převedeny z yardů; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Karta na webu klubu: https://www.golfpatagonia.com/; normy chilského svazu: https://chilegolf.cl/sitio/clubes/view/Patagonia-Virgin-Frutillar/id:582c9e6a-f0dc-4b9c-a6bd-581bc83f612a; délky převedeny z yardů; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://chilegolf.cl/sitio/clubes/view/Patagonia-Virgin-Frutillar/id:582c9e6a-f0dc-4b9c-a6bd-581bc83f612a (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:07:00.000Z",
   "contact": {
     "web": "https://www.golfpatagonia.com/",
     "phone": "+56 65 2420 764",

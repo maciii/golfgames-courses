@@ -4,12 +4,12 @@
   "club": "San Pedro Golf Club",
   "country": "AR",
   "region": "Buenos Aires",
-  "holeCount": 18,
+  "holeCount": 9,
   "lat": -33.7621292,
   "lon": -59.7076201,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); počet jamek GolfStats, CC BY 4.0: https://golfstats.com.ar/el-golf-argentino/; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); okruh má 9 jamek, zdroj: https://fgsl.org.ar/bienvenido-san-pedro-golf-club-la-institucion-sampedrina-se-suma-a-nuestra-federacion/ (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:07:00.000Z",
   "gaps": {
     "pars": {
       "checked": "2027-01-01",

@@ -4,17 +4,8 @@
   "club": "Club Atlético Unión de Alicia",
   "country": "AR",
   "region": "Córdoba",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -26,24 +17,15 @@
     3
   ],
   "strokeIndex": [
-    17,
-    10,
-    3,
-    6,
-    13,
-    2,
-    15,
-    7,
-    11,
-    18,
     9,
-    4,
     5,
-    14,
+    2,
+    3,
+    7,
     1,
-    16,
     8,
-    12
+    4,
+    6
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "courseRating": 50,
           "slopeRating": 74
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -72,14 +55,15 @@
           "courseRating": 51.8,
           "slopeRating": 73
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "lat": -31.9468708,
   "lon": -62.4655664,
   "source": "manual",
-  "attribution": "Karta a normy córdobského svazu (data svazu AAG, potvrzena 28. 12. 2026): https://fedegolfcba.com.ar/club/club-atletico-union-alicia/; délky převedeny z yardů; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Karta a normy córdobského svazu (data svazu AAG, potvrzena 28. 12. 2026): https://fedegolfcba.com.ar/club/club-atletico-union-alicia/; délky převedeny z yardů; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://cordobaturismo.gov.ar/experiencias/club-atletico-union/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:07:00.000Z",
   "contact": {
     "phone": "+54 3533 496657"
   }

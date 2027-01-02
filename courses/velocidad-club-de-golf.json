@@ -4,17 +4,8 @@
   "club": "Velocidad Club de Golf",
   "country": "AR",
   "region": "Córdoba",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    5,
-    3,
-    4,
-    4,
-    4,
-    5,
-    3,
-    4,
     4,
     5,
     3,
@@ -26,24 +17,15 @@
     4
   ],
   "strokeIndex": [
-    2,
-    15,
-    5,
-    3,
-    11,
-    17,
-    7,
-    9,
-    13,
     1,
-    16,
-    6,
-    4,
-    12,
-    18,
     8,
-    10,
-    14
+    3,
+    2,
+    6,
+    9,
+    4,
+    5,
+    7
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "courseRating": 69.4,
           "slopeRating": 121
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -72,14 +55,15 @@
           "courseRating": 72.3,
           "slopeRating": 126
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "lat": -33.9094894,
   "lon": -64.4059832,
   "source": "manual",
-  "attribution": "Karta a normy córdobského svazu (data svazu AAG, potvrzena 28. 12. 2026): https://fedegolfcba.com.ar/club/velocidad-club-de-golf/; barvy odpališť uvádí svaz sloučené; délky převedeny z yardů; kontakt web klubu: https://www.clubvelocidad.com.ar/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "attribution": "Karta a normy córdobského svazu (data svazu AAG, potvrzena 28. 12. 2026): https://fedegolfcba.com.ar/club/velocidad-club-de-golf/; barvy odpališť uvádí svaz sloučené; délky převedeny z yardů; kontakt web klubu: https://www.clubvelocidad.com.ar/; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://cordobaturismo.gov.ar/cosas_para_hacer/golf/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:07:00.000Z",
   "contact": {
     "phone": "+54 3583 420500",
     "email": "clubvelocidad.golf@gmail.com",

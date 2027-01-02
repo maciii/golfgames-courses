@@ -4,17 +4,8 @@
   "club": "La Cascada Golf Club",
   "country": "AR",
   "region": "Córdoba",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    5,
-    4,
-    4,
-    4,
-    3,
-    5,
     4,
     4,
     3,
@@ -26,24 +17,15 @@
     5
   ],
   "strokeIndex": [
-    5,
-    1,
-    11,
-    7,
     3,
-    17,
-    15,
-    9,
-    13,
-    18,
-    4,
-    16,
+    1,
     6,
+    4,
     2,
-    10,
+    9,
     8,
-    14,
-    12
+    5,
+    7
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "courseRating": 74,
           "slopeRating": 136
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -72,7 +55,8 @@
           "courseRating": 72.7,
           "slopeRating": 139
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "white",
@@ -86,7 +70,8 @@
           "courseRating": 70.2,
           "slopeRating": 140
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -104,14 +89,15 @@
           "courseRating": 73.1,
           "slopeRating": 129
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "lat": -31.468033,
   "lon": -64.2646893,
   "source": "manual",
-  "attribution": "Karta a normy córdobského svazu (data svazu AAG, potvrzena 28. 12. 2026): https://fedegolfcba.com.ar/club/la-cascada-golf-club/; délky převedeny z yardů; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "attribution": "Karta a normy córdobského svazu (data svazu AAG, potvrzena 28. 12. 2026): https://fedegolfcba.com.ar/club/la-cascada-golf-club/; délky převedeny z yardů; telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://cordobaturismo.gov.ar/cosas_para_hacer/golf/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:07:00.000Z",
   "contact": {
     "email": "lacascadagolf@gmail.com",
     "phone": "+54 351 471 0022"

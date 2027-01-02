@@ -4,20 +4,21 @@
   "club": "Altos de Belgrano",
   "country": "AR",
   "region": "Córdoba",
+  "holeCount": 6,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
   "lat": -31.9680843,
   "lon": -64.5386501,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); okruh má 6 jamek, zdroj: https://cordobaturismo.gov.ar/experiencias/altos-de-belgrano/, všechny jamky par 3 (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:07:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "holeCount": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "not-published"

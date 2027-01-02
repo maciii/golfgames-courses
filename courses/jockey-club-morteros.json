@@ -4,20 +4,17 @@
   "club": "Jockey Club Morteros",
   "country": "AR",
   "region": "Córdoba",
+  "holeCount": 9,
   "lat": -30.7167369,
   "lon": -61.9862271,
   "source": "manual",
-  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-02T00:00:00.000Z",
+  "attribution": "Hřiště doloženo: adresář argentinského svazu AAG (https://www.aag.org.ar/canchas/directorio-de-canchas/); telefon adresář AAG; ověřeno 2027-01-02; poloha OpenStreetMap contributors (ODbL); okruh má 9 jamek, zdroj: https://cordobaturismo.gov.ar/cosas_para_hacer/golf/ (ověřeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:07:00.000Z",
   "contact": {
     "phone": "+54 3562 42 4480"
   },
   "gaps": {
     "pars": {
-      "checked": "2027-01-01",
-      "reason": "not-published"
-    },
-    "holeCount": {
       "checked": "2027-01-01",
       "reason": "not-published"
     },

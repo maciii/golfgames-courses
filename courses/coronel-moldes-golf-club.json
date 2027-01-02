@@ -4,17 +4,8 @@
   "club": "Coronel Moldes Golf Club",
   "country": "AR",
   "region": "Córdoba",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    5,
-    4,
-    3,
-    4,
-    4,
-    3,
-    4,
     4,
     4,
     5,
@@ -26,24 +17,15 @@
     4
   ],
   "strokeIndex": [
-    5,
-    13,
     3,
-    9,
-    15,
-    11,
     7,
-    17,
-    1,
     2,
-    12,
-    4,
+    5,
     8,
-    14,
     6,
-    16,
-    18,
-    10
+    4,
+    9,
+    1
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "courseRating": 68.1,
           "slopeRating": 126
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -72,14 +55,15 @@
           "courseRating": 68.9,
           "slopeRating": 121
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "lat": -33.6207787,
   "lon": -64.6178034,
   "source": "manual",
-  "attribution": "Karta a normy córdobského svazu (data svazu AAG, potvrzena 28. 12. 2026): https://fedegolfcba.com.ar/club/coronel-moldes-golf-club/; délky převedeny z yardů; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Karta a normy córdobského svazu (data svazu AAG, potvrzena 28. 12. 2026): https://fedegolfcba.com.ar/club/coronel-moldes-golf-club/; délky převedeny z yardů; ověřeno 2027-01-01; poloha OpenStreetMap contributors (ODbL); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://cordobaturismo.gov.ar/experiencias/coronel-moldes-golf-club/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:07:00.000Z",
   "contact": {
     "phone": "+54 358 2407865",
     "email": "cmoldesgolf@gmail.com"
