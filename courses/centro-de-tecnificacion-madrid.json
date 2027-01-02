@@ -3,17 +3,8 @@
   "name": "Centro de Tecnificación de Golf de Madrid",
   "club": "Real Federación de Golf de Madrid",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -33,16 +24,7 @@
     15,
     9,
     13,
-    17,
-    4,
-    2,
-    8,
-    12,
-    6,
-    16,
-    10,
-    14,
-    18
+    17
   ],
   "tees": [
     {
@@ -57,7 +39,8 @@
           "courseRating": 49.8,
           "slopeRating": 60
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -71,7 +54,8 @@
           "courseRating": 51.6,
           "slopeRating": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "green",
@@ -89,12 +73,13 @@
           "courseRating": 51.4,
           "slopeRating": 67
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Delky a stroke index podle RFEG https://rfegolf.es/club/escuela-de-la-real-federacion-de-golf-de-madrid; normy shodne s tabulkou na webu klubu platnou od 30. 10. 2024 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Delky a stroke index podle RFEG https://rfegolf.es/club/escuela-de-la-real-federacion-de-golf-de-madrid; normy shodne s tabulkou na webu klubu platnou od 30. 10. 2024 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://media.rfegolf.es/ArticulosDocumentos/Comit%C3%A9%20Campos%20y%20H%C3%A1ndicap/2023/2023%20Gu%C3%ADa%20de%20Campos%20RFEG.pdf (pruvodce federace RFEG 2023, seznam hrist podle regionu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 40.46707,
   "lon": -3.75231,
   "region": "Madrid",

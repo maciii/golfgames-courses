@@ -3,17 +3,8 @@
   "name": "Masía de las Estrellas",
   "club": "Club de Golf Masía de las Estrellas",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -25,24 +16,15 @@
     3
   ],
   "strokeIndex": [
-    10,
-    12,
-    14,
-    18,
-    16,
-    4,
-    6,
-    2,
-    8,
-    9,
-    11,
-    13,
-    17,
-    15,
-    3,
     5,
+    6,
+    7,
+    9,
+    8,
+    2,
+    3,
     1,
-    7
+    4
   ],
   "tees": [
     {
@@ -61,12 +43,13 @@
           "courseRating": 51.5,
           "slopeRating": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu Tarjeta-Recorrido.png (pary, stroke index a delky); jamka 9 a normy podle RFEG https://rfegolf.es/club/club-de-golf-masia-de-las-estrellas; jamka 9 ma na karte klubu 119 m, v registru 85 m, k ni se vztahuji normy; registr ma i delsi rozestaveni Cesped, 1524 m, muzi 50,4/66, zeny 52,2/73; plocha v OpenStreetMap je bez nazvu (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu Tarjeta-Recorrido.png (pary, stroke index a delky); jamka 9 a normy podle RFEG https://rfegolf.es/club/club-de-golf-masia-de-las-estrellas; jamka 9 ma na karte klubu 119 m, v registru 85 m, k ni se vztahuji normy; registr ma i delsi rozestaveni Cesped, 1524 m, muzi 50,4/66, zeny 52,2/73; plocha v OpenStreetMap je bez nazvu (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://media.rfegolf.es/ArticulosDocumentos/Comit%C3%A9%20Campos%20y%20H%C3%A1ndicap/2023/2023%20Gu%C3%ADa%20de%20Campos%20RFEG.pdf (pruvodce federace RFEG 2023, seznam hrist podle regionu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 39.41252,
   "lon": -0.42047,
   "region": "Comunitat Valenciana",

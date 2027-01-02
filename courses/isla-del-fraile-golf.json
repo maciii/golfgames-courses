@@ -3,17 +3,8 @@
   "name": "Águilas Golf Isla del Fraile",
   "club": "Club de Golf Isla del Fraile",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -25,24 +16,15 @@
     3
   ],
   "strokeIndex": [
-    14,
-    8,
-    12,
-    16,
-    4,
-    10,
-    18,
-    2,
-    6,
-    13,
     7,
-    11,
-    15,
-    3,
+    4,
+    6,
+    8,
+    2,
+    5,
     9,
-    17,
     1,
-    5
+    3
   ],
   "tees": [
     {
@@ -61,12 +43,13 @@
           "courseRating": 51.5,
           "slopeRating": 66
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu Tarjeta-de-Golf-Aguilas-Isla-del-Fraile.png (listopad 2026) i s normami, normy shodne s RFEG https://rfegolf.es/club/club-de-golf-isla-del-fraile; registr ma starsi delky (1435 m) (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu Tarjeta-de-Golf-Aguilas-Isla-del-Fraile.png (listopad 2026) i s normami, normy shodne s RFEG https://rfegolf.es/club/club-de-golf-isla-del-fraile; registr ma starsi delky (1435 m) (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://aguilas.golf/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 37.41851,
   "lon": -1.55319,
   "region": "Murcia",

@@ -3,17 +3,8 @@
   "name": "La Loma Golf",
   "club": "La Loma Golf",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -33,16 +24,7 @@
     11,
     13,
     7,
-    5,
-    10,
-    16,
-    18,
-    2,
-    4,
-    12,
-    14,
-    8,
-    6
+    5
   ],
   "tees": [
     {
@@ -61,12 +43,13 @@
           "courseRating": 51.3,
           "slopeRating": 64
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/la-loma-golf; na webu klubu karta po jamkach neni (overeno 2026-12-31); poloha z webu klubu 2027-01-01",
-  "updatedAt": "2027-01-01T21:45:00.000Z",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/la-loma-golf; na webu klubu karta po jamkach neni (overeno 2026-12-31); poloha z webu klubu 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://lalomagolf.es/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "region": "Andalucía",
   "contact": {
     "web": "https://lalomagolf.es/",

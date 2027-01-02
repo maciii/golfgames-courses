@@ -3,17 +3,8 @@
   "name": "Pitch & Putt Mas Nou",
   "club": "Club Golf d'Aro",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -33,28 +24,20 @@
     13,
     15,
     1,
-    7,
-    4,
-    6,
-    18,
-    12,
-    10,
-    14,
-    16,
-    2,
-    8
+    7
   ],
   "tees": [
     {
       "id": "green",
       "name": "Green",
       "par": 54,
-      "distance": 1588
+      "distance": 1588,
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu https://golfdaro.com/executive-course/el-recorrido/; devět greenů s osmnácti odpališti; normu klub ani federace RFEG neuvádí, barvu odpaliště karta neuvádí (ověřeno 2027-01-01); poloha je střed celého areálu OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T21:30:00.000Z",
+  "attribution": "Scorekarta klubu https://golfdaro.com/executive-course/el-recorrido/; devět greenů s osmnácti odpališti; normu klub ani federace RFEG neuvádí, barvu odpaliště karta neuvádí (ověřeno 2027-01-01); poloha je střed celého areálu OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://golfdaro.com/executive-course/el-recorrido/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 41.83401,
   "lon": 3.01844,
   "region": "Cataluña",

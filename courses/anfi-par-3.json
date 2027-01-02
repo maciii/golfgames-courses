@@ -3,17 +3,8 @@
   "name": "Anfi Golf by Lopesan – Par 3 Course",
   "club": "Anfi",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -25,24 +16,15 @@
     3
   ],
   "strokeIndex": [
-    8,
-    4,
-    16,
-    2,
-    18,
     5,
-    6,
-    12,
+    2,
+    8,
+    1,
     9,
     3,
-    14,
-    10,
-    13,
-    17,
-    15,
+    4,
     7,
-    11,
-    1
+    6
   ],
   "tees": [
     {
@@ -61,12 +43,13 @@
           "courseRating": 52.7,
           "slopeRating": 77
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta a tabulka norem klubu z https://anfi.com/en/par-3-course/; devět greenů s osmnácti odpališti; registr federace RFEG uvádí mírně jiné normy, muži 50,7/59, ženy 52,5/70 (ověřeno 2027-01-01); poloha je střed celého areálu OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T21:30:00.000Z",
+  "attribution": "Scorekarta a tabulka norem klubu z https://anfi.com/en/par-3-course/; devět greenů s osmnácti odpališti; registr federace RFEG uvádí mírně jiné normy, muži 50,7/59, ženy 52,5/70 (ověřeno 2027-01-01); poloha je střed celého areálu OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://anfi.com/en/par-3-course/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "history": {
     "architect": "Von Hagge, Smelek & Baril",
     "source": "https://anfi.com/en/par-3-course/"

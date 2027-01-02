@@ -3,17 +3,8 @@
   "name": "Ciudad de Melilla",
   "club": "Club Campo de Golf Ciudad de Melilla",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    4,
-    4,
-    4,
-    4,
-    3,
-    3,
-    4,
-    3,
     5,
     4,
     4,
@@ -26,23 +17,14 @@
   ],
   "strokeIndex": [
     1,
-    9,
-    17,
-    13,
-    14,
-    8,
-    12,
-    3,
     5,
-    2,
-    10,
-    18,
-    15,
-    16,
-    6,
-    11,
+    9,
+    7,
+    8,
     4,
-    7
+    6,
+    2,
+    3
   ],
   "tees": [
     {
@@ -57,7 +39,8 @@
           "courseRating": 64.2,
           "slopeRating": 115
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -75,12 +58,13 @@
           "courseRating": 65.9,
           "slopeRating": 114
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/club-campo-de-golf-ciudad-de-melilla; klub nema vlastni web; devet jamek hranych dvakrat, ulozeno jako 18 kvuli stroke indexu; registr ma i variantu B+B s jinymi odpalisti (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/club-campo-de-golf-ciudad-de-melilla; klub nema vlastni web; devet jamek hranych dvakrat; registr ma i variantu B+B s jinymi odpalisti (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://media.rfegolf.es/ArticulosDocumentos/Comit%C3%A9%20Campos%20y%20H%C3%A1ndicap/2023/2023%20Gu%C3%ADa%20de%20Campos%20RFEG.pdf (pruvodce federace RFEG 2023, seznam hrist podle regionu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 35.28945,
   "lon": -2.9639,
   "contact": {

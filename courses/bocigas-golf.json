@@ -3,17 +3,8 @@
   "name": "Bocigas Golf",
   "club": "Bocigas Club de Golf",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    4,
-    4,
-    4,
-    3,
-    5,
-    3,
-    3,
-    3,
     3,
     4,
     4,
@@ -25,23 +16,14 @@
     3
   ],
   "strokeIndex": [
-    18,
-    8,
-    4,
-    10,
-    16,
-    2,
-    6,
-    12,
-    14,
-    15,
     9,
-    3,
-    11,
-    13,
-    1,
-    17,
+    4,
+    2,
     5,
+    8,
+    1,
+    3,
+    6,
     7
   ],
   "tees": [
@@ -61,7 +43,8 @@
           "courseRating": 66.5,
           "slopeRating": 115
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -79,12 +62,13 @@
           "courseRating": 61.5,
           "slopeRating": 110
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Prvni devitka podle webu klubu https://www.clubgolfbocigas.es/campo, shodna s RFEG; druha devitka a normy z RFEG https://rfegolf.es/club/bocigas-club-de-golf; druha devitka opakuje pary prvni, zrejme devet jamek z jinych odpalist; odpaliste red ma u muzu jiny stroke index: 17 6 4 10 15 2 12 8 13 16 9 3 11 14 1 18 7 5; stroke index zen se lisi podle odpaliste, neulozen; devet jamek, druha devitka z jinych odpalist (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2027-01-01, plocha beze jména u obce",
-  "updatedAt": "2027-01-01T21:45:00.000Z",
+  "attribution": "Prvni devitka podle webu klubu https://www.clubgolfbocigas.es/campo, shodna s RFEG; druha devitka a normy z RFEG https://rfegolf.es/club/bocigas-club-de-golf; odpaliste red ma u muzu jiny stroke index: 17 6 4 10 15 2 12 8 13 16 9 3 11 14 1 18 7 5; stroke index zen se lisi podle odpaliste, neulozen; devet jamek, druha devitka z jinych odpalist (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2027-01-01, plocha beze jména u obce; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://media.rfegolf.es/ArticulosDocumentos/Comit%C3%A9%20Campos%20y%20H%C3%A1ndicap/2023/2023%20Gu%C3%ADa%20de%20Campos%20RFEG.pdf (pruvodce federace RFEG 2023, seznam hrist podle regionu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "region": "Castilla y León",
   "contact": {
     "web": "https://www.clubgolfbocigas.es/",

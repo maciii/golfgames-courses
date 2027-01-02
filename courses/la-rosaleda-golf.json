@@ -3,17 +3,8 @@
   "name": "Campo de Golf La Rosaleda",
   "club": "Campo de Golf La Rosaleda",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -25,24 +16,15 @@
     3
   ],
   "strokeIndex": [
-    11,
     7,
-    12,
-    1,
-    9,
-    5,
-    6,
-    10,
-    14,
-    15,
-    8,
     4,
+    8,
+    1,
+    5,
     2,
-    13,
-    18,
-    16,
     3,
-    17
+    6,
+    9
   ],
   "tees": [
     {
@@ -61,12 +43,13 @@
           "courseRating": 50.1,
           "slopeRating": 65
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/golf-la-rosaleda-s-l; na webu klubu karta po jamkach neni (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/golf-la-rosaleda-s-l; na webu klubu karta po jamkach neni (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://media.rfegolf.es/ArticulosDocumentos/Comit%C3%A9%20Campos%20y%20H%C3%A1ndicap/2023/2023%20Gu%C3%ADa%20de%20Campos%20RFEG.pdf (pruvodce federace RFEG 2023, seznam hrist podle regionu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 28.40891,
   "lon": -16.52569,
   "region": "Canarias",

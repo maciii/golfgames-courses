@@ -3,17 +3,8 @@
   "name": "Isla Dos Aguas",
   "club": "Campo Municipal de Golf Isla Dos Aguas",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    3,
-    4,
-    4,
-    3,
-    3,
-    4,
     4,
     4,
     3,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    13,
-    3,
     7,
-    17,
-    11,
     2,
-    5,
-    15,
-    9,
-    14,
     4,
-    8,
-    18,
-    12,
-    1,
+    9,
     6,
-    16,
-    10
+    1,
+    3,
+    8,
+    5
   ],
   "tees": [
     {
@@ -61,7 +43,8 @@
           "courseRating": 63.8,
           "slopeRating": 116
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -79,12 +62,13 @@
           "courseRating": 62.3,
           "slopeRating": 110
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/c-municipal-de-golf-isla-dos-aguas; web klubu nenalezen; druha devitka opakuje pary prvni, zrejme devet jamek z jinych odpalist (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/c-municipal-de-golf-isla-dos-aguas; web klubu nenalezen (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://turismo.aytopalencia.es/en/node/3234 (mesto Palencia) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 41.999688,
   "lon": -4.5350638,
   "region": "Castilla y León",

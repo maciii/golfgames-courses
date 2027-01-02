@@ -3,17 +3,8 @@
   "name": "Derio Golf",
   "club": "Agrupación Deportiva Golf de Derio",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -25,23 +16,14 @@
     3
   ],
   "strokeIndex": [
-    4,
-    8,
-    10,
-    14,
-    16,
-    18,
-    6,
-    12,
     2,
-    3,
-    7,
-    9,
-    13,
-    15,
-    17,
+    4,
     5,
-    11,
+    7,
+    8,
+    9,
+    3,
+    6,
     1
   ],
   "tees": [
@@ -61,12 +43,13 @@
           "courseRating": 52.6,
           "slopeRating": 62
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/agrupacion-deportiva-golf-de-derio; na webu klubu karta po jamkach neni (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/agrupacion-deportiva-golf-de-derio; na webu klubu karta po jamkach neni (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.golfderio.com/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 43.29636,
   "lon": -2.87341,
   "region": "País Vasco",

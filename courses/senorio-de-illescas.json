@@ -3,17 +3,8 @@
   "name": "Señorío de Illescas",
   "club": "Club de Golf Señorío de Illescas",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    3,
-    4,
-    4,
-    3,
-    4,
-    4,
     4,
     3,
     4,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    2,
-    16,
-    15,
-    18,
-    6,
-    10,
-    11,
+    1,
     8,
-    3,
-    4,
-    12,
-    14,
-    17,
     7,
     9,
-    13,
+    3,
     5,
-    1
+    6,
+    4,
+    2
   ],
   "tees": [
     {
@@ -61,7 +43,8 @@
           "courseRating": 65.5,
           "slopeRating": 117
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -79,12 +62,13 @@
           "courseRating": 62.7,
           "slopeRating": 105
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/club-de-golf-senorio-de-illescas; na webu klubu karta neni; druha devitka opakuje pary prvni, zrejme devet jamek z jinych odpalist (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/club-de-golf-senorio-de-illescas; na webu klubu karta neni (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://senoriodeillescasgolf.com/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 40.1526532,
   "lon": -3.8449251,
   "region": "Castilla-La Mancha",

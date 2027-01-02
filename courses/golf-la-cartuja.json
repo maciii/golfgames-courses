@@ -3,17 +3,8 @@
   "name": "La Cartuja",
   "club": "Escuela Pública de Golf La Cartuja",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    3,
-    3,
-    3,
-    3,
-    4,
-    3,
-    3,
     4,
     3,
     3,
@@ -25,24 +16,15 @@
     3
   ],
   "strokeIndex": [
-    3,
-    5,
-    13,
-    12,
-    10,
-    15,
     2,
-    11,
-    9,
-    4,
-    14,
-    7,
+    3,
     8,
-    17,
-    18,
+    7,
+    5,
+    9,
     1,
-    16,
-    6
+    6,
+    4
   ],
   "tees": [
     {
@@ -61,7 +43,8 @@
           "courseRating": 57.1,
           "slopeRating": 74
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -79,12 +62,13 @@
           "courseRating": 55.4,
           "slopeRating": 74
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/escuela-publica-la-cartuja; na webu klubu karta neni; druha devitka opakuje pary prvni, zrejme devet jamek z jinych odpalist (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/escuela-publica-la-cartuja; na webu klubu karta neni (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://media.rfegolf.es/ArticulosDocumentos/Comit%C3%A9%20Campos%20y%20H%C3%A1ndicap/2023/2023%20Gu%C3%ADa%20de%20Campos%20RFEG.pdf (pruvodce federace RFEG 2023, seznam hrist podle regionu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 37.4235654,
   "lon": -6.0008865,
   "region": "Andalucía",

@@ -3,17 +3,8 @@
   "name": "Golf Bierzo",
   "club": "Club de Golf Bierzo",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    5,
-    4,
-    5,
-    4,
-    3,
-    4,
-    4,
     4,
     3,
     5,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    15,
-    18,
     8,
-    13,
-    7,
-    5,
     9,
-    2,
+    5,
+    7,
     4,
-    14,
-    17,
-    11,
-    12,
-    10,
     3,
-    16,
+    6,
     1,
-    6
+    2
   ],
   "tees": [
     {
@@ -61,7 +43,8 @@
           "courseRating": 77.6,
           "slopeRating": 148
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -79,12 +62,13 @@
           "courseRating": 72.2,
           "slopeRating": 134
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfbierzo.es/hoyo-1-10-246; devet jamek hranych dvakrat, na druhe kolo jina odpaliste; soucty a normy CR/SR klub na webu neuvadi; normy podle RFEG https://rfegolf.es/club/club-de-golf-el-bierzo (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfbierzo.es/hoyo-1-10-246; devet jamek hranych dvakrat, na druhe kolo jina odpaliste; soucty a normy CR/SR klub na webu neuvadi; normy podle RFEG https://rfegolf.es/club/club-de-golf-el-bierzo (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://media.rfegolf.es/ArticulosDocumentos/Comit%C3%A9%20Campos%20y%20H%C3%A1ndicap/2023/2023%20Gu%C3%ADa%20de%20Campos%20RFEG.pdf (pruvodce federace RFEG 2023, seznam hrist podle regionu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "region": "Castilla y León",
   "lat": 42.58989,
   "lon": -6.53933,

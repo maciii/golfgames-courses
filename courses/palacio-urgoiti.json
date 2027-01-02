@@ -3,17 +3,8 @@
   "name": "Palacio Urgoiti",
   "club": "Club de Golf Palacio de Urgoiti",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -25,24 +16,15 @@
     3
   ],
   "strokeIndex": [
-    5,
-    12,
-    10,
-    4,
-    16,
-    18,
-    2,
-    14,
-    13,
-    6,
-    11,
-    9,
     3,
-    15,
-    17,
+    5,
+    4,
+    2,
+    8,
+    9,
     1,
     7,
-    8
+    6
   ],
   "tees": [
     {
@@ -61,12 +43,13 @@
           "courseRating": 51.1,
           "slopeRating": 67
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/club-de-golf-palacio-de-urgoiti; na webu klubu karta po jamkach neni; v registru oznaceno jako provizorni trasa (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/club-de-golf-palacio-de-urgoiti; na webu klubu karta po jamkach neni; v registru oznaceno jako provizorni trasa (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://media.rfegolf.es/ArticulosDocumentos/Comit%C3%A9%20Campos%20y%20H%C3%A1ndicap/2023/2023%20Gu%C3%ADa%20de%20Campos%20RFEG.pdf (pruvodce federace RFEG 2023, seznam hrist podle regionu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 43.322,
   "lon": -2.86637,
   "region": "País Vasco",

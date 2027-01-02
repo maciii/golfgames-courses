@@ -3,17 +3,8 @@
   "name": "Villarias Golf",
   "club": "Club de Golf Villarias",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    5,
-    4,
-    3,
-    4,
-    5,
-    4,
     4,
     4,
     3,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    10,
-    14,
-    18,
-    11,
-    6,
     5,
-    15,
-    3,
-    8,
-    2,
-    17,
-    9,
-    12,
-    4,
-    13,
-    16,
     7,
-    1
+    9,
+    6,
+    3,
+    2,
+    8,
+    1,
+    4
   ],
   "tees": [
     {
@@ -61,7 +43,8 @@
           "courseRating": 75.9,
           "slopeRating": 133
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -79,12 +62,13 @@
           "courseRating": 72,
           "slopeRating": 129
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/club-de-golf-villarias; na webu klubu jen pary a priblizne delky bez stroke indexu; druha devitka opakuje pary prvni, zrejme devet jamek z jinych odpalist; odpaliste red ma u muzu jiny stroke index: 11 17 5 9 3 13 15 7 1 12 18 6 10 4 14 16 8 2; stroke index zen se lisi podle odpaliste, neulozen (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/club-de-golf-villarias; na webu klubu jen pary a priblizne delky bez stroke indexu; odpaliste red ma u muzu jiny stroke index: 11 17 5 9 3 13 15 7 1 12 18 6 10 4 14 16 8 2; stroke index zen se lisi podle odpaliste, neulozen (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.villariasgolf.com/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 42.9204656,
   "lon": -3.5327442,
   "region": "Castilla y León",

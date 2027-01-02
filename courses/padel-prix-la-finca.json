@@ -3,17 +3,8 @@
   "name": "Padel Prix La Finca – Pitch & Putt",
   "club": "Padel Prix Ourense",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -25,35 +16,27 @@
     3
   ],
   "strokeIndex": [
-    17,
-    3,
-    16,
-    1,
-    14,
-    12,
-    10,
-    5,
     9,
-    18,
-    4,
-    15,
     2,
-    13,
-    11,
     8,
+    1,
+    7,
     6,
-    7
+    5,
+    3,
+    4
   ],
   "tees": [
     {
       "id": "standard",
       "name": "Standard",
       "par": 54,
-      "distance": 890
+      "distance": 890,
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta http://pitchandputtgalicia.com/wp-content/uploads/2017/04/tarjeta-juego-padel-prix-pitch.pdf ze stránky hřiště u galicijské asociace pitch and putt ASGAPP https://pitchandputtgalicia.com/montealegre-pp/; barvu odpališť karta neuvádí; devět jamek, každá se dvěma odpališti (ověřeno 2027-01-02); poloha je střed celého areálu OpenStreetMap contributors (ODbL) 2027-01-02",
+  "attribution": "Scorekarta http://pitchandputtgalicia.com/wp-content/uploads/2017/04/tarjeta-juego-padel-prix-pitch.pdf ze stránky hřiště u galicijské asociace pitch and putt ASGAPP https://pitchandputtgalicia.com/montealegre-pp/; barvu odpališť karta neuvádí; devět jamek, každá se dvěma odpališti (ověřeno 2027-01-02); poloha je střed celého areálu OpenStreetMap contributors (ODbL) 2027-01-02; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://pitchandputtgalicia.com/montealegre-pp/ (overeno 2027-01-02)",
   "updatedAt": "2027-01-02T06:30:00.000Z",
   "lat": 42.28623,
   "lon": -7.82345,

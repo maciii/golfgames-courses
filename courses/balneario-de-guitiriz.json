@@ -3,17 +3,8 @@
   "name": "Balneario de Guitiriz",
   "club": "Golf Balneario de Guitiriz",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    5,
-    4,
-    3,
-    4,
-    4,
-    3,
-    4,
-    5,
     4,
     5,
     4,
@@ -33,16 +24,7 @@
     11,
     5,
     3,
-    13,
-    18,
-    16,
-    2,
-    8,
-    10,
-    12,
-    6,
-    4,
-    14
+    13
   ],
   "tees": [
     {
@@ -61,7 +43,8 @@
           "courseRating": 78.6,
           "slopeRating": 136
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -79,7 +62,8 @@
           "courseRating": 76,
           "slopeRating": 130
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "orange",
@@ -91,7 +75,8 @@
           "courseRating": 69.1,
           "slopeRating": 123
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -109,7 +94,8 @@
           "courseRating": 74.2,
           "slopeRating": 125
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -127,12 +113,13 @@
           "courseRating": 69.6,
           "slopeRating": 120
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/golf-balneario-de-guitiriz; na webu klubu jen cast udaju; druha devitka opakuje pary prvni, zrejme devet jamek z jinych odpalist; odpaliste orange ma u muzu jiny stroke index: 15 5 1 13 7 17 11 3 9 16 6 2 14 8 18 12 4 10 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/golf-balneario-de-guitiriz; na webu klubu jen cast udaju; odpaliste orange ma u muzu jiny stroke index: 15 5 1 13 7 17 11 3 9 16 6 2 14 8 18 12 4 10 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://rfegolf.es/club/golf-balneario-de-guitiriz (karta federace ma obe kola po jamkach stejne dlouha) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 43.1722753,
   "lon": -7.8827376,
   "region": "Galicia",

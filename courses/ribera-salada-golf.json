@@ -3,17 +3,8 @@
   "name": "Ribera Salada",
   "club": "Club de Golf Ribera Salada",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    5,
-    4,
-    4,
-    3,
-    4,
-    3,
-    4,
-    5,
     4,
     5,
     4,
@@ -26,23 +17,14 @@
   ],
   "strokeIndex": [
     1,
-    18,
-    6,
-    4,
-    13,
-    12,
-    10,
-    7,
-    15,
-    2,
-    17,
-    5,
-    3,
-    14,
-    11,
     9,
-    8,
-    16
+    3,
+    2,
+    7,
+    6,
+    5,
+    4,
+    8
   ],
   "tees": [
     {
@@ -61,7 +43,8 @@
           "courseRating": 76,
           "slopeRating": 139
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -79,12 +62,13 @@
           "courseRating": 72,
           "slopeRating": 128
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/club-de-golf-ribera-salada; web klubu nenalezen; druha devitka opakuje pary prvni, zrejme devet jamek z jinych odpalist (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/club-de-golf-ribera-salada; web klubu nenalezen (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://media.rfegolf.es/ArticulosDocumentos/Comit%C3%A9%20Campos%20y%20H%C3%A1ndicap/2023/2023%20Gu%C3%ADa%20de%20Campos%20RFEG.pdf (pruvodce federace RFEG 2023, seznam hrist podle regionu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 42.0341482,
   "lon": 1.4192585,
   "region": "Cataluña",

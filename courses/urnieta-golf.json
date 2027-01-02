@@ -3,17 +3,8 @@
   "name": "Urnieta Pitch & Putt",
   "club": "Urnieta L Golf",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -33,16 +24,7 @@
     7,
     5,
     4,
-    1,
-    17,
-    15,
-    10,
-    11,
-    18,
-    16,
-    13,
-    14,
-    12
+    1
   ],
   "tees": [
     {
@@ -61,12 +43,13 @@
           "courseRating": 52,
           "slopeRating": 63
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu pp1.jpg (2019); normy podle RFEG https://rfegolf.es/club/urnieta-l-golf-andebeko; registr ma stejnou celkovou delku, jednotlive jamky se lisi o jednotky metru (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu pp1.jpg (2019); normy podle RFEG https://rfegolf.es/club/urnieta-l-golf-andebeko; registr ma stejnou celkovou delku, jednotlive jamky se lisi o jednotky metru (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://media.rfegolf.es/ArticulosDocumentos/Comit%C3%A9%20Campos%20y%20H%C3%A1ndicap/2023/2023%20Gu%C3%ADa%20de%20Campos%20RFEG.pdf (pruvodce federace RFEG 2023, seznam hrist podle regionu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 43.23136,
   "lon": -1.98557,
   "region": "País Vasco",

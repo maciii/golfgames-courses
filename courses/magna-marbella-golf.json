@@ -3,17 +3,8 @@
   "name": "Magna Marbella Golf",
   "club": "Magna Marbella Golf",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    4,
-    3,
     3,
     3,
     3,
@@ -33,16 +24,7 @@
     11,
     7,
     5,
-    3,
-    16,
-    2,
-    18,
-    14,
-    10,
-    12,
-    8,
-    6,
-    4
+    3
   ],
   "tees": [
     {
@@ -57,7 +39,8 @@
           "courseRating": 55.8,
           "slopeRating": 74
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -75,12 +58,13 @@
           "courseRating": 56.6,
           "slopeRating": 82
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/magna-marbella-golf; web klubu se nepodarilo precist, karta proto z registru federace; druha devitka opakuje pary prvni, zrejme devet jamek z jinych odpalist; registr vede i pitch and putt 1812 m (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/magna-marbella-golf; web klubu se nepodarilo precist, karta proto z registru federace; registr vede i pitch and putt 1812 m (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://media.rfegolf.es/ArticulosDocumentos/Comit%C3%A9%20Campos%20y%20H%C3%A1ndicap/2023/2023%20Gu%C3%ADa%20de%20Campos%20RFEG.pdf (pruvodce federace RFEG 2023, seznam hrist podle regionu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 36.50588,
   "lon": -4.97852,
   "region": "Andalucía",

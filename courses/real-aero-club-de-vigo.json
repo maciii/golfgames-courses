@@ -3,17 +3,8 @@
   "name": "Real Aero Club de Vigo",
   "club": "Real Aero Club de Vigo",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    3,
-    4,
-    4,
-    4,
-    4,
-    4,
-    4,
-    3,
     5,
     3,
     4,
@@ -33,37 +24,19 @@
     5,
     13,
     17,
-    11,
-    4,
-    8,
-    10,
-    16,
-    2,
-    6,
-    14,
-    18,
-    12
+    11
   ],
   "women": {
     "strokeIndex": [
-      3,
-      11,
-      15,
-      9,
-      1,
-      7,
-      13,
-      17,
-      5,
-      4,
       2,
       6,
-      18,
       8,
-      12,
-      10,
-      16,
-      14
+      5,
+      1,
+      4,
+      7,
+      9,
+      3
     ]
   },
   "tees": [
@@ -79,7 +52,8 @@
           "courseRating": 67.4,
           "slopeRating": 120
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -93,12 +67,13 @@
           "courseRating": 63.4,
           "slopeRating": 112
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://racvigo.com/wp-content/uploads/2024/11/tarjeta_juego-1.jpg; devet greenu, druhy okruh z jinych odpalist; normu zlutych beru jako panskou, cervenych jako damskou podle karty (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://racvigo.com/wp-content/uploads/2024/11/tarjeta_juego-1.jpg; devet greenu, druhy okruh z jinych odpalist; normu zlutych beru jako panskou, cervenych jako damskou podle karty (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://media.rfegolf.es/ArticulosDocumentos/Comit%C3%A9%20Campos%20y%20H%C3%A1ndicap/2023/2023%20Gu%C3%ADa%20de%20Campos%20RFEG.pdf (pruvodce federace RFEG 2023, seznam hrist podle regionu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 42.2318,
   "lon": -8.6301,
   "region": "Galicia",

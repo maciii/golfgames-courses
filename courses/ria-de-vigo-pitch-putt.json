@@ -3,17 +3,8 @@
   "name": "Ría de Vigo – Pitch & Putt",
   "club": "Ría de Vigo Golf",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -25,24 +16,15 @@
     3
   ],
   "strokeIndex": [
-    6,
-    8,
-    4,
-    13,
-    18,
-    14,
-    1,
-    11,
-    17,
-    2,
-    9,
-    5,
-    16,
-    12,
-    7,
     3,
-    10,
-    15
+    4,
+    2,
+    6,
+    9,
+    7,
+    1,
+    5,
+    8
   ],
   "tees": [
     {
@@ -61,12 +43,13 @@
           "courseRating": 49.4,
           "slopeRating": 56
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Norma klubu z 22. 9. 2023 https://riadevigogolf.com/wp-content/uploads/2024/01/GC55-2-RIA-DE-VIGO-PP-COMPLETA.pdf; stroke index a délky klub neuvádí, jsou z registru federace RFEG https://rfegolf.es/club/club-de-golf-ria-de-vigo; devět greenů, druhé kolo z jiných odpališť, proto uloženo jako 18 jamek (ověřeno 2027-01-01); poloha je střed celého areálu OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T21:30:00.000Z",
+  "attribution": "Norma klubu z 22. 9. 2023 https://riadevigogolf.com/wp-content/uploads/2024/01/GC55-2-RIA-DE-VIGO-PP-COMPLETA.pdf; stroke index a délky klub neuvádí, jsou z registru federace RFEG https://rfegolf.es/club/club-de-golf-ria-de-vigo; devět greenů, druhé kolo z jiných odpališť (ověřeno 2027-01-01); poloha je střed celého areálu OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://pitchandputtgalicia.com/ria-de-vigo-pp/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 42.30256,
   "lon": -8.68437,
   "region": "Galicia",

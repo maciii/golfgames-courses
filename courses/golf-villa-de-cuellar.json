@@ -3,17 +3,8 @@
   "name": "Villa de Cuéllar",
   "club": "Club de Golf Villa de Cuéllar",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    5,
-    3,
-    4,
-    4,
-    4,
-    3,
-    4,
-    5,
     4,
     5,
     3,
@@ -25,24 +16,15 @@
     5
   ],
   "strokeIndex": [
-    18,
+    9,
+    2,
     4,
     7,
-    13,
-    9,
-    12,
-    16,
-    2,
     5,
-    17,
-    3,
+    6,
     8,
-    14,
-    10,
-    11,
-    15,
     1,
-    6
+    3
   ],
   "tees": [
     {
@@ -57,7 +39,8 @@
           "courseRating": 70.8,
           "slopeRating": 131
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -75,12 +58,13 @@
           "courseRating": 72.2,
           "slopeRating": 130
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/club-de-golf-villa-de-cuellar; na webu klubu jen cast udaju, uplna karta ne; druha devitka opakuje pary prvni, zrejme devet jamek z jinych odpalist (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/club-de-golf-villa-de-cuellar; na webu klubu jen cast udaju, uplna karta ne (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: http://www.golfcuellar.es/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 41.38034,
   "lon": -4.26225,
   "region": "Castilla y León",

@@ -3,17 +3,8 @@
   "name": "Las Ranillas Golf",
   "club": "Las Ranillas Golf",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -25,24 +16,15 @@
     3
   ],
   "strokeIndex": [
-    13,
-    18,
-    5,
-    2,
-    11,
-    4,
-    15,
-    8,
-    9,
-    14,
-    17,
-    6,
-    1,
-    12,
-    3,
-    16,
     7,
-    10
+    9,
+    3,
+    1,
+    6,
+    2,
+    8,
+    4,
+    5
   ],
   "tees": [
     {
@@ -57,7 +39,8 @@
           "courseRating": 52.4,
           "slopeRating": 62
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -71,7 +54,8 @@
           "courseRating": 54.1,
           "slopeRating": 73
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "green",
@@ -89,12 +73,13 @@
           "courseRating": 53.8,
           "slopeRating": 73
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/las-ranillas-golf; web klubu nenalezen; odpaliste green ma u muzu jiny stroke index: 9 17 3 11 13 1 15 5 7 10 18 4 12 14 2 16 6 8 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/las-ranillas-golf; web klubu nenalezen; odpaliste green ma u muzu jiny stroke index: 9 17 3 11 13 1 15 5 7 10 18 4 12 14 2 16 6 8 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://media.rfegolf.es/ArticulosDocumentos/Comit%C3%A9%20Campos%20y%20H%C3%A1ndicap/2023/2023%20Gu%C3%ADa%20de%20Campos%20RFEG.pdf (pruvodce federace RFEG 2023, seznam hrist podle regionu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 41.67492,
   "lon": -0.90346,
   "region": "Aragón",

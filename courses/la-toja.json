@@ -3,17 +3,8 @@
   "name": "La Toja",
   "club": "Real Club de Golf La Toja",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    5,
-    4,
-    3,
-    4,
-    5,
-    3,
-    4,
     4,
     4,
     5,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    11,
-    9,
-    3,
-    1,
-    16,
     6,
-    7,
-    17,
-    14,
-    12,
-    10,
-    4,
-    2,
-    15,
     5,
+    2,
+    1,
     8,
-    18,
-    13
+    3,
+    4,
+    9,
+    7
   ],
   "tees": [
     {
@@ -61,7 +43,8 @@
           "courseRating": 78.2,
           "slopeRating": 139
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -79,7 +62,8 @@
           "courseRating": 76.8,
           "slopeRating": 137
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -97,12 +81,13 @@
           "courseRating": 73.4,
           "slopeRating": 128
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.latojagolf.com/wp-content/uploads/2023/04/latoja-tarjeta-2022.pdf; devet greenu, druhy okruh z jinych odpalist; normy z tabulek RFEG od 01/05/2022, zluta je tam barras 56 a cervena barras 51 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.latojagolf.com/wp-content/uploads/2023/04/latoja-tarjeta-2022.pdf; devet greenu, druhy okruh z jinych odpalist; normy z tabulek RFEG od 01/05/2022, zluta je tam barras 56 a cervena barras 51 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://media.rfegolf.es/ArticulosDocumentos/Comit%C3%A9%20Campos%20y%20H%C3%A1ndicap/2023/2023%20Gu%C3%ADa%20de%20Campos%20RFEG.pdf (pruvodce federace RFEG 2023, seznam hrist podle regionu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 42.4959,
   "lon": -8.8458,
   "region": "Galicia",

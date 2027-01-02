@@ -3,17 +3,8 @@
   "name": "Mudela",
   "club": "Club de Golf Mudela",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    4,
-    5,
-    4,
-    4,
-    5,
-    3,
-    3,
     4,
     4,
     4,
@@ -33,16 +24,7 @@
     7,
     5,
     13,
-    15,
-    18,
-    4,
-    10,
-    12,
-    2,
-    8,
-    6,
-    14,
-    16
+    15
   ],
   "tees": [
     {
@@ -57,7 +39,8 @@
           "courseRating": 69.6,
           "slopeRating": 122
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -75,12 +58,13 @@
           "courseRating": 70.4,
           "slopeRating": 124
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/club-de-golf-mudela; web klubu nenalezen; druha devitka opakuje pary prvni, zrejme devet jamek z jinych odpalist (overeno 2026-12-31)",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/club-de-golf-mudela; web klubu nenalezen (overeno 2026-12-31); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://fedgolfclm.com/clubes-federacion-castilla-la-mancha/ (svaz Castilla-La Mancha) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "region": "Castilla-La Mancha",
   "contact": {
     "phone": "+34 604 89 14 08",

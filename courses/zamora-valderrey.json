@@ -3,17 +3,8 @@
   "name": "Golf Valderrey",
   "club": "Club de Golf Zamora Valderrey",
   "country": "ES",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    5,
-    4,
-    4,
-    3,
-    5,
-    4,
-    4,
-    4,
     3,
     5,
     4,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    18,
-    7,
-    4,
-    16,
-    10,
-    11,
-    1,
-    14,
-    5,
-    17,
-    8,
-    2,
-    15,
     9,
-    12,
-    3,
-    13,
-    6
+    4,
+    2,
+    8,
+    5,
+    6,
+    1,
+    7,
+    3
   ],
   "tees": [
     {
@@ -61,7 +43,8 @@
           "courseRating": 76.7,
           "slopeRating": 141
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -79,7 +62,8 @@
           "courseRating": 73.7,
           "slopeRating": 134
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -97,12 +81,13 @@
           "courseRating": 71.1,
           "slopeRating": 129
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/club-de-golf-zamora-valderrey; klub na webu zverejnuje jen normy pro devet jamek; druha devitka opakuje pary prvni, zrejme devet jamek z jinych odpalist (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta a normy ze spanelske federace RFEG: https://rfegolf.es/club/club-de-golf-zamora-valderrey; klub na webu zverejnuje jen normy pro devet jamek (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.golfvalderrey.com/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 41.528898,
   "lon": -5.7736129,
   "region": "Castilla y León",
