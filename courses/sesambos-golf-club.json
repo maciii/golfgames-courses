@@ -4,17 +4,8 @@
   "club": "Sesambos Golf Club",
   "country": "ZA",
   "region": "Limpopo",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    4,
-    5,
-    3,
-    4,
-    4,
-    5,
     4,
     4,
     3,
@@ -44,7 +35,8 @@
           "slopeRating": 139,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "white",
@@ -64,7 +56,8 @@
           "slopeRating": 135,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -84,7 +77,8 @@
           "slopeRating": 130,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -104,33 +98,25 @@
           "slopeRating": 125,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    11,
-    3,
-    15,
-    5,
-    9,
-    13,
-    1,
-    17,
-    7,
-    12,
     6,
-    8,
     2,
-    14,
-    18,
-    4,
-    16,
-    10
+    8,
+    3,
+    5,
+    7,
+    1,
+    9,
+    4
   ],
   "lat": -22.787157,
   "lon": 28.123124,
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (Sesambos Golf Club), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (Sesambos Golf Club), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://satop100courses.com/the-a-z-of-sa-golf-courses/ (scitani 414 hrist pridruzenych ke GolfRSA, 2023) (overeno 2027-01-02)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -138,5 +124,5 @@
       "note": "web klubu neuveden nebo nefunguje"
     }
   },
-  "updatedAt": "2027-01-01T12:00:00.000Z"
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

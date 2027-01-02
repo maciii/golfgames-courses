@@ -4,17 +4,8 @@
   "club": "Bredasdorp Golf Club",
   "country": "ZA",
   "region": "Western Cape",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    5,
-    4,
-    4,
-    3,
-    5,
-    4,
-    4,
     4,
     3,
     5,
@@ -44,7 +35,8 @@
           "slopeRating": 136,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -64,28 +56,20 @@
           "slopeRating": 127,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    7,
-    17,
-    5,
-    1,
-    13,
-    11,
-    3,
-    9,
-    15,
-    6,
-    10,
-    14,
-    2,
-    8,
-    18,
     4,
-    16,
-    12
+    9,
+    3,
+    1,
+    7,
+    6,
+    2,
+    5,
+    8
   ],
   "lat": -34.544119,
   "lon": 20.053569,
@@ -95,6 +79,6 @@
     "email": "info@bredasdorpgolfclub.co.za"
   },
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (BREDASDORP GOLF CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T12:00:00.000Z"
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (BREDASDORP GOLF CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://satop100courses.com/the-a-z-of-sa-golf-courses/ (scitani 414 hrist pridruzenych ke GolfRSA, 2023) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

@@ -4,17 +4,8 @@
   "club": "Cathcart Golf Club",
   "country": "ZA",
   "region": "Eastern Cape",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    5,
-    3,
-    4,
-    4,
-    4,
-    4,
-    5,
-    3,
     4,
     5,
     3,
@@ -44,7 +35,8 @@
           "slopeRating": 133,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -64,55 +56,38 @@
           "slopeRating": 117,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    17,
-    3,
-    5,
-    7,
-    1,
-    13,
-    11,
-    15,
     9,
-    12,
-    8,
-    14,
-    10,
-    4,
-    6,
     2,
-    16,
-    18
+    3,
+    4,
+    1,
+    7,
+    6,
+    8,
+    5
   ],
   "women": {
     "strokeIndex": [
-      17,
-      1,
-      11,
-      5,
-      3,
-      7,
-      15,
       9,
-      13,
-      10,
-      2,
-      14,
+      1,
       6,
+      3,
+      2,
       4,
       8,
-      12,
-      16,
-      18
+      5,
+      7
     ]
   },
   "lat": -32.288257,
   "lon": 27.145985,
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (CATHCART GOLF CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (CATHCART GOLF CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://satop100courses.com/the-a-z-of-sa-golf-courses/ (scitani 414 hrist pridruzenych ke GolfRSA, 2023) (overeno 2027-01-02)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -120,5 +95,5 @@
       "note": "web klubu neuveden nebo nefunguje"
     }
   },
-  "updatedAt": "2027-01-01T12:00:00.000Z"
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

@@ -4,17 +4,8 @@
   "club": "Carolina Golf Club",
   "country": "ZA",
   "region": "Mpumalanga",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    5,
-    3,
-    4,
-    4,
-    4,
-    4,
-    4,
-    3,
     5,
     5,
     3,
@@ -44,7 +35,8 @@
           "slopeRating": 141,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "front",
@@ -64,33 +56,25 @@
           "slopeRating": 129,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    13,
-    15,
-    3,
     7,
-    9,
-    1,
-    17,
-    5,
-    6,
-    14,
-    16,
-    10,
-    12,
     8,
     2,
-    18,
-    4,
-    11
+    5,
+    6,
+    1,
+    9,
+    3,
+    4
   ],
   "lat": -26.070902,
   "lon": 30.103081,
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (CAROLINA GOLF CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (CAROLINA GOLF CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://satop100courses.com/the-a-z-of-sa-golf-courses/ (scitani 414 hrist pridruzenych ke GolfRSA, 2023) (overeno 2027-01-02)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -98,5 +82,5 @@
       "note": "web klubu neuveden nebo nefunguje"
     }
   },
-  "updatedAt": "2027-01-01T12:00:00.000Z"
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

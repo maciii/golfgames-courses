@@ -4,17 +4,8 @@
   "club": "Dewetsdorp Golf Club",
   "country": "ZA",
   "region": "Free State",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    5,
-    4,
-    5,
-    4,
-    3,
-    4,
-    4,
-    3,
     4,
     5,
     4,
@@ -44,7 +35,8 @@
           "slopeRating": 137,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -64,7 +56,8 @@
           "slopeRating": 125,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -76,21 +69,12 @@
     17,
     11,
     1,
-    15,
-    10,
-    14,
-    6,
-    8,
-    4,
-    18,
-    12,
-    2,
-    16
+    15
   ],
   "lat": -29.570837,
   "lon": 26.666648,
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (DEWETSDORP GOLF CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (DEWETSDORP GOLF CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://satop100courses.com/the-a-z-of-sa-golf-courses/ (scitani 414 hrist pridruzenych ke GolfRSA, 2023) (overeno 2027-01-02)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -98,5 +82,5 @@
       "note": "web klubu neuveden nebo nefunguje"
     }
   },
-  "updatedAt": "2027-01-01T12:00:00.000Z"
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

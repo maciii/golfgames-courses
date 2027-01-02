@@ -4,17 +4,8 @@
   "club": "Hex Valley Golf Club",
   "country": "ZA",
   "region": "Western Cape",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    4,
-    3,
-    5,
-    3,
-    5,
-    4,
     4,
     3,
     4,
@@ -44,7 +35,8 @@
           "slopeRating": 127,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -64,28 +56,20 @@
           "slopeRating": 119,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    2,
-    16,
-    3,
-    7,
-    17,
-    11,
-    14,
-    9,
-    5,
     1,
-    15,
-    4,
-    6,
-    13,
     8,
-    18,
-    10,
-    12
+    2,
+    4,
+    9,
+    6,
+    7,
+    5,
+    3
   ],
   "lat": -33.482833,
   "lon": 19.656467,
@@ -95,6 +79,6 @@
     "email": "info@hexgolf.co.za"
   },
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (HEX VALLEY GOLF CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T12:00:00.000Z"
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (HEX VALLEY GOLF CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://satop100courses.com/the-a-z-of-sa-golf-courses/ (scitani 414 hrist pridruzenych ke GolfRSA, 2023) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

@@ -4,17 +4,8 @@
   "club": "Fynbos Golf & Country Estate",
   "country": "ZA",
   "region": "Eastern Cape",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    5,
-    3,
-    5,
-    4,
-    4,
-    3,
-    4,
     4,
     4,
     5,
@@ -44,7 +35,8 @@
           "slopeRating": 145,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -64,7 +56,8 @@
           "slopeRating": 132,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -84,28 +77,20 @@
           "slopeRating": 119,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    10,
-    14,
-    2,
-    8,
-    18,
-    4,
-    12,
-    16,
-    6,
-    13,
-    11,
-    3,
-    9,
-    17,
-    1,
     5,
-    15,
-    7
+    7,
+    1,
+    4,
+    9,
+    2,
+    6,
+    8,
+    3
   ],
   "lat": -34.0703,
   "lon": 24.2327,
@@ -113,7 +98,7 @@
     "phone": "+27 42 285 0321"
   },
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (Fynbos Golf Club (Pty) Ltd / FYNBOS GOLF & COUNTRY ESTATE), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (Fynbos Golf Club (Pty) Ltd / FYNBOS GOLF & COUNTRY ESTATE), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://satop100courses.com/the-a-z-of-sa-golf-courses/ (scitani 414 hrist pridruzenych ke GolfRSA, 2023) (overeno 2027-01-02)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -121,5 +106,5 @@
       "note": "web klubu neuveden nebo nefunguje"
     }
   },
-  "updatedAt": "2027-01-01T12:00:00.000Z"
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

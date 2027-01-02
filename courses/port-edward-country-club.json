@@ -4,17 +4,8 @@
   "club": "Port Edward Country Club",
   "country": "ZA",
   "region": "KwaZulu-Natal",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    4,
-    4,
-    3,
-    5,
-    3,
-    4,
-    5,
     4,
     4,
     4,
@@ -44,7 +35,8 @@
           "slopeRating": 133,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -64,28 +56,20 @@
           "slopeRating": 129,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    15,
-    9,
-    1,
-    7,
-    5,
-    11,
-    13,
-    17,
-    3,
-    14,
-    6,
-    2,
-    12,
     8,
-    10,
-    16,
-    18,
-    4
+    5,
+    1,
+    4,
+    3,
+    6,
+    7,
+    9,
+    2
   ],
   "lat": -31.053968,
   "lon": 30.218291,
@@ -95,6 +79,6 @@
     "email": "admin@portedwardgolfclub.co.za"
   },
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (PORT EDWARD COUNTRY CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T12:00:00.000Z"
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (PORT EDWARD COUNTRY CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://satop100courses.com/the-a-z-of-sa-golf-courses/ (scitani 414 hrist pridruzenych ke GolfRSA, 2023) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

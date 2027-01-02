@@ -4,17 +4,8 @@
   "club": "Walmer Golf Club",
   "country": "ZA",
   "region": "Eastern Cape",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    4,
-    3,
-    4,
-    3,
-    5,
-    5,
-    4,
     4,
     4,
     4,
@@ -44,7 +35,8 @@
           "slopeRating": 127,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -64,28 +56,20 @@
           "slopeRating": 120,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
-    5,
-    7,
-    15,
-    11,
     3,
-    13,
-    9,
-    17,
-    1,
-    12,
     4,
-    14,
-    10,
-    2,
-    18,
     8,
-    16,
-    6
+    6,
+    2,
+    7,
+    5,
+    9,
+    1
   ],
   "lat": -33.973869,
   "lon": 25.573401,
@@ -95,6 +79,6 @@
     "email": "golf@walmergolfestate.co.za"
   },
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (WALMER GOLF CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T12:00:00.000Z"
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (WALMER GOLF CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://satop100courses.com/the-a-z-of-sa-golf-courses/ (scitani 414 hrist pridruzenych ke GolfRSA, 2023) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

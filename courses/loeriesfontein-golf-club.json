@@ -4,17 +4,8 @@
   "club": "Loeriesfontein Golf Club",
   "country": "ZA",
   "region": "Northern Cape",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    5,
-    4,
-    4,
-    4,
-    3,
-    4,
     4,
     3,
     4,
@@ -44,7 +35,8 @@
           "slopeRating": 135,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -56,16 +48,7 @@
     5,
     3,
     13,
-    9,
-    12,
-    18,
-    2,
-    8,
-    16,
-    6,
-    4,
-    14,
-    10
+    9
   ],
   "lat": -30.973265,
   "lon": 19.450771,
@@ -73,7 +56,7 @@
     "phone": "+27 27 662 1107"
   },
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (LOERIESFONTEIN GOLF CLUB), overeno 2027-01-01; poloha podle svazu, v OpenStreetMap neoverena, muze byt priblizna",
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (LOERIESFONTEIN GOLF CLUB), overeno 2027-01-01; poloha podle svazu, v OpenStreetMap neoverena, muze byt priblizna; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://satop100courses.com/the-a-z-of-sa-golf-courses/ (scitani 414 hrist pridruzenych ke GolfRSA, 2023) (overeno 2027-01-02)",
   "gaps": {
     "contact": {
       "checked": "2027-01-01",
@@ -81,5 +64,5 @@
       "note": "web klubu neuveden nebo nefunguje"
     }
   },
-  "updatedAt": "2027-01-01T12:00:00.000Z"
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

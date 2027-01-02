@@ -4,17 +4,8 @@
   "club": "Simon’s Town Country Club",
   "country": "ZA",
   "region": "Western Cape",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    4,
-    4,
-    4,
-    4,
-    3,
-    3,
-    4,
-    4,
     3,
     4,
     4,
@@ -44,7 +35,8 @@
           "slopeRating": 115,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -64,7 +56,8 @@
           "slopeRating": 110,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -76,16 +69,7 @@
     9,
     17,
     7,
-    3,
-    6,
-    14,
-    16,
-    2,
-    12,
-    10,
-    18,
-    8,
-    4
+    3
   ],
   "lat": -34.200983,
   "lon": 18.454355,
@@ -95,6 +79,6 @@
     "email": "info@simonstowncountryclub.com"
   },
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (SIMONS TOWN COUNTRY CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T13:05:00.000Z"
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (SIMONS TOWN COUNTRY CLUB), overeno 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://satop100courses.com/the-a-z-of-sa-golf-courses/ (scitani 414 hrist pridruzenych ke GolfRSA, 2023) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

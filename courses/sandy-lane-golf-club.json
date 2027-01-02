@@ -4,17 +4,8 @@
   "club": "Sandy Lane Golf Club",
   "country": "ZA",
   "region": "North West",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    4,
-    3,
-    4,
-    3,
-    4,
-    4,
-    3,
-    5,
     5,
     4,
     3,
@@ -44,7 +35,8 @@
           "slopeRating": 139,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "front",
@@ -64,7 +56,8 @@
           "slopeRating": 129,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -76,16 +69,7 @@
     3,
     5,
     17,
-    7,
-    10,
-    2,
-    16,
-    12,
-    14,
-    4,
-    6,
-    18,
-    8
+    7
   ],
   "women": {
     "pars": [
@@ -97,36 +81,18 @@
       4,
       4,
       3,
-      5,
-      5,
-      5,
-      3,
-      4,
-      3,
-      4,
-      4,
-      3,
       5
     ],
     "strokeIndex": [
-      3,
-      13,
-      11,
-      9,
-      17,
-      1,
-      5,
-      15,
-      7,
-      4,
-      14,
-      12,
-      10,
-      18,
       2,
+      7,
       6,
-      16,
-      8
+      5,
+      9,
+      1,
+      3,
+      8,
+      4
     ]
   },
   "lat": -25.749037,
@@ -136,6 +102,6 @@
     "phone": "+27 12 244 3000"
   },
   "source": "manual",
-  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (SANDY LANE GOLF CLUB), overeno 2027-01-01; poloha podle svazu, v OpenStreetMap neoverena, muze byt priblizna",
-  "updatedAt": "2027-01-01T12:00:00.000Z"
+  "attribution": "Karta svazu GolfRSA (DotGolf): https://www.handicaps.co.za/ (SANDY LANE GOLF CLUB), overeno 2027-01-01; poloha podle svazu, v OpenStreetMap neoverena, muze byt priblizna; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://satop100courses.com/the-a-z-of-sa-golf-courses/ (scitani 414 hrist pridruzenych ke GolfRSA, 2023) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }
