@@ -3,17 +3,8 @@
   "name": "Berchtesgaden",
   "club": "Golfclub Berchtesgaden",
   "country": "DE",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    5,
-    4,
-    4,
-    3,
-    4,
-    4,
-    3,
-    4,
     4,
     5,
     4,
@@ -40,7 +31,8 @@
           "courseRating": 74.1,
           "slopeRating": 132
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -57,7 +49,8 @@
           "courseRating": 72.5,
           "slopeRating": 131
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -74,7 +67,8 @@
           "courseRating": 70.4,
           "slopeRating": 128
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "green",
@@ -91,12 +85,13 @@
           "courseRating": 58.6,
           "slopeRating": 100
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Podklad klubu: https://storage.e.jimdo.com/file/de8b3088-23ba-4a1d-8847-8051da21d8fd/Handicap%20Tabelle%2018Loch%202026.pdf; normy z teze karty (overeno 2026-12-31); pary jamek z OpenStreetMap (golf=hole, ODbL), klub je na webu po jamkach neuvadi, soucet 70 odpovida paru v tabulce norem klubu; delky po jamkach klub neuvadi; devitka hrana dvakrat z jinych odpalist; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Podklad klubu: https://storage.e.jimdo.com/file/de8b3088-23ba-4a1d-8847-8051da21d8fd/Handicap%20Tabelle%2018Loch%202026.pdf; normy z teze karty (overeno 2026-12-31); pary jamek z OpenStreetMap (golf=hole, ODbL), klub je na webu po jamkach neuvadi, soucet 70 odpovida paru v tabulce norem klubu; delky po jamkach klub neuvadi; devitka hrana dvakrat z jinych odpalist; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://api-v2.golf.de/v1.0/clubs/8811 (adresar svazu DGV) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 47.63636,
   "lon": 13.03803,
   "region": "Bayern",

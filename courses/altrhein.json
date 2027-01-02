@@ -3,17 +3,8 @@
   "name": "Altrhein",
   "club": "Golfclub Altrhein",
   "country": "DE",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    3,
-    3,
-    5,
-    4,
-    3,
-    3,
-    3,
     4,
     3,
     3,
@@ -33,16 +24,7 @@
     3,
     15,
     13,
-    7,
-    12,
-    6,
-    10,
-    18,
-    2,
-    4,
-    16,
-    14,
-    8
+    7
   ],
   "tees": [
     {
@@ -57,7 +39,8 @@
           "courseRating": 61.6,
           "slopeRating": 121
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -71,12 +54,13 @@
           "courseRating": 62.4,
           "slopeRating": 110
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.gcaltrhein.de/platz/scorekarte/; normy: https://www.gcaltrhein.de/platz/spielvorgabe/ (overeno 2026-12-31); na karte jsou starsi normy 61.5/121 a 62.5/109, pouzita tabulka norem klubu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.gcaltrhein.de/platz/scorekarte/; normy: https://www.gcaltrhein.de/platz/spielvorgabe/ (overeno 2026-12-31); na karte jsou starsi normy 61.5/121 a 62.5/109, pouzita tabulka norem klubu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://api-v2.golf.de/v1.0/clubs/7760 (adresar svazu DGV) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 48.8702,
   "lon": 8.1424,
   "region": "Baden-Württemberg",

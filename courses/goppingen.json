@@ -3,17 +3,8 @@
   "name": "Göppingen",
   "club": "Golf Club Göppingen",
   "country": "DE",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    4,
-    4,
-    5,
-    4,
-    4,
-    4,
-    3,
     4,
     4,
     4,
@@ -33,16 +24,7 @@
     17,
     11,
     13,
-    9,
-    16,
-    2,
-    8,
-    6,
-    4,
-    18,
-    12,
-    14,
-    10
+    9
   ],
   "tees": [
     {
@@ -57,7 +39,8 @@
           "courseRating": 70.5,
           "slopeRating": 126
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -71,12 +54,13 @@
           "courseRating": 73.2,
           "slopeRating": 131
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golf-gp.de/index.php/golfpark/platz-facts/scorecard; normy: https://www.golf-gp.de/index.php/golfpark/platz-facts/spielvorgaben (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golf-gp.de/index.php/golfpark/platz-facts/scorecard; normy: https://www.golf-gp.de/index.php/golfpark/platz-facts/spielvorgaben (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://api-v2.golf.de/v1.0/clubs/7773 (adresar svazu DGV) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 48.7071,
   "lon": 9.68865,
   "region": "Baden-Württemberg",
