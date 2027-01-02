@@ -4,17 +4,8 @@
   "club": "Golf du Château de la Vallade",
   "country": "FR",
   "region": "Nouvelle-Aquitaine",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -30,14 +21,15 @@
       "id": "tee",
       "name": "Tee",
       "par": 54,
-      "distance": 1200
+      "distance": 1200,
+      "holeCount": 18
     }
   ],
   "lat": 45.80165,
   "lon": -0.75082,
   "source": "manual",
-  "attribution": "Karta na webu klubu: https://www.golfdelavallade.com/parcours-pitch-putt/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30 (areál)",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Karta na webu klubu: https://www.golfdelavallade.com/parcours-pitch-putt/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-30 (areál); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.golfdelavallade.com/parcours-pitch-putt/ (9 greens, 18 departs) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://golfdelavallade.com",
     "phone": "+33 5 46 94 23 54",

@@ -3,17 +3,8 @@
   "name": "Dolomieu",
   "club": "Golf de Dolomieu",
   "country": "FR",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
     3,
     3,
     3,
@@ -29,24 +20,27 @@
       "id": "white",
       "name": "White",
       "par": 54,
-      "distance": 1388
+      "distance": 1388,
+      "holeCount": 18
     },
     {
       "id": "blue",
       "name": "Blue",
       "par": 54,
-      "distance": 1240
+      "distance": 1240,
+      "holeCount": 18
     },
     {
       "id": "red",
       "name": "Red",
       "par": 54,
-      "distance": 1102
+      "distance": 1102,
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Karta svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-dolomieu (Dolomieu Golf); chybi: stroke index, CR a SR (overeno 2026-12-31); poloha z adresare svazu ffgolf",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Karta svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-de-dolomieu (Dolomieu Golf); chybi: stroke index, CR a SR (overeno 2026-12-31); poloha z adresare svazu ffgolf; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: http://www.golfdedolomieu.com (parcours compact 9 trous) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 45.614,
   "lon": 5.495,
   "region": "Auvergne-Rhône-Alpes",

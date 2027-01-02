@@ -3,17 +3,8 @@
   "name": "Comminges - Montréjeau",
   "club": "Golf du Comminges",
   "country": "FR",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    5,
-    3,
-    4,
-    5,
-    4,
-    4,
-    4,
     4,
     3,
     5,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    15,
-    14,
-    11,
-    10,
-    17,
-    6,
     8,
-    1,
-    12,
-    16,
+    7,
     5,
+    4,
+    9,
     2,
     3,
-    13,
-    7,
-    9,
-    18,
-    4
+    1,
+    6
   ],
   "tees": [
     {
@@ -61,7 +43,8 @@
           "courseRating": 74.9,
           "slopeRating": 135
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -79,12 +62,13 @@
           "courseRating": 70.6,
           "slopeRating": 124
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://golfducomminges-montrejeau.fr; karta z 2. 4. 2018 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-du-comminges (Comminges, devitka dvakrat; etalonnage 2009, overeno 2026-12-31)",
-  "updatedAt": "2026-12-31T21:56:00.000Z",
+  "attribution": "Scorekarta klubu: https://golfducomminges-montrejeau.fr; karta z 2. 4. 2018 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-du-comminges (Comminges, devitka dvakrat; etalonnage 2009, overeno 2026-12-31); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://golfducomminges-montrejeau.fr (9 trous, 18 departs) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 43.07851,
   "lon": 0.56295,
   "region": "Occitanie",

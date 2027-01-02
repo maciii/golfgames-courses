@@ -3,17 +3,8 @@
   "name": "Centre Manche",
   "club": "Golf Centre Manche",
   "country": "FR",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    3,
-    5,
-    4,
-    4,
-    5,
-    4,
     4,
     3,
     4,
@@ -26,23 +17,14 @@
   ],
   "strokeIndex": [
     2,
-    15,
-    1,
-    13,
-    4,
-    12,
-    6,
-    17,
-    10,
-    3,
-    18,
-    5,
-    14,
     8,
-    11,
+    1,
+    7,
+    3,
+    6,
+    4,
     9,
-    16,
-    7
+    5
   ],
   "tees": [
     {
@@ -61,7 +43,8 @@
           "courseRating": 77.3,
           "slopeRating": 133
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -79,7 +62,8 @@
           "courseRating": 75.9,
           "slopeRating": 130
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -97,7 +81,8 @@
           "courseRating": 72.9,
           "slopeRating": 123
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -115,12 +100,13 @@
           "courseRating": 72.4,
           "slopeRating": 123
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: http://golfcentremanche.com/wp-content/uploads/2018/04/carte_de_score_site.png; karta 2018; devet jamek hranych dvakrat, stroke index je na 18 jamek; u bile karta uvadi celkem 5628 m, soucet jamek je 5646 m; CR a SR karta neuvadi; delka je soucet jamek, karta tiskne White 5628 m (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-centre-manche (Centre Manche, devitka dvakrat; etalonnage 2008, overeno 2026-12-31)",
-  "updatedAt": "2026-12-31T21:56:00.000Z",
+  "attribution": "Scorekarta klubu: http://golfcentremanche.com/wp-content/uploads/2018/04/carte_de_score_site.png; karta 2018; devet jamek hranych dvakrat, stroke index je na 18 jamek; u bile karta uvadi celkem 5628 m, soucet jamek je 5646 m; CR a SR karta neuvadi; delka je soucet jamek, karta tiskne White 5628 m (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/golf-centre-manche (Centre Manche, devitka dvakrat; etalonnage 2008, overeno 2026-12-31); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://golfcentremanche.com (9 trous) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 49.1753,
   "lon": -1.33545,
   "region": "Normandie",
