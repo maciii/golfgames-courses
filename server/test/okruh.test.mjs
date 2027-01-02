@@ -37,3 +37,17 @@ test('seznam oprav musí sedět na katalog', () => {
   assert.equal(zkontrolujZmenyJamek(zmeny, new Map([['a', 18]])).length, 1)
   assert.equal(zkontrolujZmenyJamek({ a: { from: 9, to: 9 } }, new Map([['a', 9]])).length, 2)
 })
+
+test('physicalHoles u karty delší než hřiště', () => {
+  const pars = Array(18).fill(3)
+  const chyby = (extra) => zkontrolujOkruh(hriste(pars, undefined, extra)).errors.length
+  assert.deepEqual(zkontrolujOkruh(hriste(pars, undefined, { physicalHoles: 6 })), { errors: [], warnings: [] })
+  assert.equal(chyby({ physicalHoles: 18 }), 1)
+  assert.equal(chyby({ physicalHoleOrder: null }), 1)
+  assert.equal(chyby({ physicalHoles: 6, holeCountVerified: { checked: '2027-01-02', source: 'x' } }), 1)
+  const dokola = Array.from({ length: 18 }, (_, i) => (i % 12) + 1)
+  assert.equal(chyby({ physicalHoles: 12, physicalHoleOrder: dokola }), 1)
+  assert.equal(chyby({ physicalHoles: 12, physicalHoleOrder: [...dokola.slice(0, 12), 7, 8, 9, 10, 11, 12] }), 0)
+  assert.equal(chyby({ physicalHoles: 12, physicalHoleOrder: null }), 0)
+  assert.equal(chyby({ physicalHoles: 12, physicalHoleOrder: [1, 2] }), 1)
+})

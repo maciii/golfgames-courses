@@ -47,7 +47,9 @@ export function sestavWeb(root, distDir) {
       ...(course.country ? { c: course.country } : {}),
       ...(course.region ? { r: course.region } : {}),
       ...(course.located ? { p: [+course.lat.toFixed(5), +course.lon.toFixed(5)] } : {}),
-      ...(course.holeCount ? { h: course.holeCount } : {}),
+      ...(course.holeCount ? { h: course.physicalHoles ?? course.holeCount } : {}),
+      // Par je za celou kartu, tak k němu patří i její délka.
+      ...(course.physicalHoles ? { g: course.holeCount } : {}),
       ...(course.par ? { a: course.par } : {}),
       ...(course.pars ? {} : { x: 1 }),
       ...(course.verified ? { u: course.verified } : {}),

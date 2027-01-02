@@ -68,6 +68,8 @@ for (const file of files) {
       ? { lat: course.lat, lon: course.lon }
       : {}),
     holeCount: course.holeCount,
+    // Skutečný počet jamek, když je karta na delší kolo.
+    ...(course.physicalHoles !== undefined ? { physicalHoles: course.physicalHoles } : {}),
     // Kolik má hřiště devítek - podle toho je v nabídce poznat resort, ze
     // kterého se kolo teprve skládá, ještě před stažením scorekarty.
     ...(Array.isArray(course.loops) && course.loops.length > 0

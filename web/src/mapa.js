@@ -28,7 +28,7 @@ let fitLater = false
 
 const place = (course) => [course.r, country(course.c)].filter(Boolean).join(', ')
 const month = (iso) => new Date(`${iso}T00:00:00Z`).toLocaleDateString(settings.locale, { timeZone: 'UTC', month: 'numeric', year: 'numeric' })
-const fact = (course) => el('span', { className: 'fact' }, dot(course.h), [course.h && count('holes', course.h), course.a && `${t('par').toLowerCase()} ${course.a}`].filter(Boolean).join(', '))
+const fact = (course) => el('span', { className: 'fact' }, dot(course.h), [course.h && count('holes', course.h), course.a && `${t('par').toLowerCase()} ${course.a}${course.g ? ` (${count('holes', course.g)})` : ''}`].filter(Boolean).join(', '))
 const mark = (course) => (course.s ? el('span', { className: 'fact' }, star(), decimal(course.s)) : null)
 const deal = (course) => (course.d ? el('span', { className: 'tag' }, course.d.map((id) => cards[id]).join(', ')) : null)
 

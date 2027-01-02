@@ -29,9 +29,31 @@ export function opakovanyOkruh({ holeCount, pars, strokeIndex }) {
   return null
 }
 
+/** Kontrola polí `physicalHoles` a `physicalHoleOrder`: kolik jamek má hřiště, když je karta delší. */
+function zkontrolujSkutecneJamky({ holeCount, physicalHoles, physicalHoleOrder: poradi, holeCountVerified }) {
+  if (physicalHoles === undefined) {
+    return poradi === undefined ? [] : ['physicalHoleOrder je bez physicalHoles']
+  }
+  const errors = []
+  if (!Number.isInteger(physicalHoles) || physicalHoles < 1 || physicalHoles >= holeCount) {
+    errors.push(`physicalHoles musí být celé číslo od 1 do ${holeCount - 1}`)
+  }
+  if (holeCountVerified !== undefined) errors.push('physicalHoles a holeCountVerified si odporují')
+  if (poradi !== undefined && poradi !== null) {
+    if (!Array.isArray(poradi) || poradi.length !== holeCount) errors.push(`physicalHoleOrder nemá délku ${holeCount}`)
+    else if (!poradi.every((jamka) => Number.isInteger(jamka) && jamka >= 1 && jamka <= physicalHoles)) {
+      errors.push(`physicalHoleOrder smí mít jen čísla jamek 1 až ${physicalHoles}`)
+    } else if (new Set(poradi).size !== physicalHoles) errors.push('physicalHoleOrder nemá všechny jamky hřiště')
+    else if (poradi.every((jamka, i) => jamka === (i % physicalHoles) + 1)) {
+      errors.push('physicalHoleOrder jde dokola, pole vynechat')
+    }
+  }
+  return errors
+}
+
 /** Kontrola pole `holeCountVerified` a podezření na opakovaný okruh. */
 export function zkontrolujOkruh(course) {
-  const errors = []
+  const errors = zkontrolujSkutecneJamky(course)
   const warnings = []
   const overeno = course.holeCountVerified
   if (overeno !== undefined) {
@@ -39,10 +61,10 @@ export function zkontrolujOkruh(course) {
     if (typeof overeno?.source !== 'string' || !overeno.source) errors.push('holeCountVerified: chybí source')
   }
   const nalez = opakovanyOkruh(course)
-  if (nalez && overeno === undefined) {
+  if (nalez && overeno === undefined && course.physicalHoles === undefined) {
     warnings.push(
       `pary se po ${nalez.okruh} jamkách opakují${nalez.jiste ? ' a stroke index také' : ''} - ` +
-        `nemá hřiště jen ${nalez.okruh} jamek? Ověřit, skutečných ${course.holeCount} zapsat do holeCountVerified`,
+        `nemá hřiště jen ${nalez.okruh} jamek? Ověřit, kratší okruh zapsat podle README, skutečných ${course.holeCount} do holeCountVerified`,
     )
   }
   return { errors, warnings }

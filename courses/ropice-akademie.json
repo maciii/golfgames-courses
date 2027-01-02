@@ -4,6 +4,7 @@
   "club": "Golf Club Třinec",
   "country": "CZ",
   "holeCount": 18,
+  "physicalHoles": 6,
   "pars": [
     3,
     3,
@@ -63,5 +64,6 @@
   "lat": 49.704167,
   "lon": 18.598056,
   "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "attribution": "Ceska golfova federace current scorecard; hriste ma 6 jamek hranych trikrat, pocet jamek: https://www.beskydgolf.com/verejne-hriste (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

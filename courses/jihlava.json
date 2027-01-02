@@ -4,6 +4,7 @@
   "club": "Golf Jihlava",
   "country": "CZ",
   "holeCount": 18,
+  "physicalHoles": 6,
   "pars": [
     3,
     4,
@@ -57,5 +58,6 @@
   "lat": 49.337778,
   "lon": 15.653611,
   "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "attribution": "Ceska golfova federace current scorecard; hriste ma 6 jamek hranych trikrat, pocet jamek: seznam hrist Ceske golfove federace https://www.cgf.cz (overeno 2027-01-01)",
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

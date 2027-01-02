@@ -4,6 +4,7 @@
   "club": "Golf Club Brno",
   "country": "CZ",
   "holeCount": 18,
+  "physicalHoles": 6,
   "pars": [
     3,
     3,
@@ -65,5 +66,6 @@
   "lat": 49.279444,
   "lon": 16.526111,
   "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "attribution": "Ceska golfova federace current scorecard; hriste ma 6 jamek hranych trikrat, pocet jamek: https://www.golfbrno.cz/golf/hriste (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

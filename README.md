@@ -339,8 +339,8 @@ klub podepsanou opravdu osmnáctijamkovou normu, patří k odpališti
 hraje dvakrát, svaz ji proto vede jako 18 jamek. `holeCount` a `pars` jsou u devítky
 počet jamek, které na hřišti opravdu jsou; norma, `par` a `distance` za celé kolo patří
 ke každému odpališti s `"holeCount": 18` (vzor `courses/hukvaldy.json`).
-**Šestky hrané třikrát se zatím nepřevádějí** a zůstávají vedené jako 18 jamek:
-aplikace by je na tři kola nenabídla. Totéž platí pro hřiště, kde má druhé kolo jiné pary.
+Šestky hrané třikrát, hřiště s jinými pary nebo stroke indexem ve druhém kole a hřiště s 10 až 16 jamkami
+se nezkracují, patří k nim pole `physicalHoles` (níže).
 Poznávací znamení: pary se po devíti (šesti) jamkách opakují a stroke index jde po
 dvojicích (11/12) nebo trojicích. Kontrola na to upozorní, počet jamek je ale vždy
 potřeba doložit klubem nebo svazem. Má-li hřiště opravdu osmnáct různých jamek,
@@ -358,6 +358,35 @@ Oprava počtu jamek nemění `id`. Vždy zvyšte (nebo doplňte) `updatedAt` a z
 ```jsonc
 { "hukvaldy": { "from": 18, "to": 9, "date": "2027-01-02" } }
 ```
+
+Velká Británie má soubor pro každou část: `GB-ENG.json`, `GB-SCT.json`, `GB-WLS.json`
+a `GB-NIR.json`. Hřiště patří právě do jednoho souboru.
+
+### Karta delší než hřiště: `physicalHoles`
+
+Některá hřiště mají méně jamek než jejich karta a zkrátit ji nejde beze ztráty: šestka se
+hraje třikrát, devítka má ve druhém kole jiné pary nebo stroke index, dvanáctka se dohrává na prvních jamkách.
+Karta (`holeCount`, `pars`, `strokeIndex`, normy) proto zůstává celá a skutečný počet
+jamek nese nepovinné pole:
+
+```jsonc
+"holeCount": 18,       // délka karty
+"physicalHoles": 12    // kolik jamek hřiště opravdu má
+```
+
+- Když pole chybí, platí `holeCount`. Hodnota je vždy menší než `holeCount`.
+- Jamky na kartě jdou dokola: u dvanáctky je 13. jamka znovu jamka 1.
+- Kde to neplatí, patří k poli `physicalHoleOrder` se skutečným číslem jamky pro každý
+  řádek karty, třeba `[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 1, 2, 3, 4, 5, 6, 9, 10]`. Má přesně
+  `holeCount` čísel od 1 do `physicalHoles` a uvádí se jen spolu s `physicalHoles`. Víme-li,
+  že jamky dokola nejdou, ale pořadí neznáme, zapište `"physicalHoleOrder": null`: počet
+  jamek se pak smí ukázat, ale řádky karty se nesmí párovat se skutečnými jamkami.
+- Počet jamek doložte v `attribution` (klub nebo svaz, datum) a zvyšte nebo doplňte `updatedAt`.
+  `id` se nemění a do `zmeny-jamek/` se to nezapisuje, protože `holeCount` zůstává.
+- Devítka, kde jsou pary obou kol shodné a stroke index jde po dvojicích (11/12), pole
+  nepotřebuje a zkracuje se na 9 jamek (výše). Má-li druhé kolo vlastní stroke index,
+  zkrácení by ho zahodilo a na kartě by se posunuly rány, proto pole dostane.
+- Pole vychází v `course/<id>.json`, `index.json` i `index/<KÓD ZEMĚ>.json`, pořadí jen ve scorekartě.
 
 ### Co vypadá jako chyba a chyba to není
 

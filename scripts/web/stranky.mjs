@@ -155,7 +155,7 @@ const radek = (href, name, n, max) =>
 
 /** Praporky odehraných hřišť a známky doplní `regiony.js`, bez skriptu by stejně nefungovaly. */
 const radkyHrist = ({ l }, courses, href) =>
-  courses.map((course) => `<li><a href="${href(`course/${course.id}/`)}">${esc(course.name)}<small>${dot(course.holeCount)} ${[course.holeCount, course.par && `${esc(l.t('par').toLowerCase())} ${course.par}`].filter(Boolean).join(', ')}</small></a></li>`).join('')
+  courses.map((course) => `<li><a href="${href(`course/${course.id}/`)}">${esc(course.name)}<small>${dot(course.physicalHoles ?? course.holeCount)} ${[course.physicalHoles ?? course.holeCount, course.par && `${esc(l.t('par').toLowerCase())} ${course.par}${course.physicalHoles ? ` (${esc(l.count('holes', course.holeCount))})` : ''}`].filter(Boolean).join(', ')}</small></a></li>`).join('')
 
 /** Mapa pokračuje z hlavní stránky do země a do regionu. Každý krok má vlastní adresu. */
 function regiony(ctx) {
@@ -293,7 +293,8 @@ function detail(ctx, course) {
 ${photo ? `<figure><img src="${esc(photoUrl(photo.url, 1280))}" alt="${esc(course.name)}" referrerpolicy="no-referrer"><figcaption>${esc(t('photo', { a: photo.author }))}, ${photo.url.includes('wikimedia.org') ? `<a href="${esc(safeUrl(photo.page) || photo.url)}" rel="noopener">Wikimedia Commons</a>, ` : ''}${esc(photo.license)}</figcaption></figure>` : picture ? `<img class="place" src="${asset(`poloha/${course.id}.svg`)}" alt="${esc(`${t('map')}: ${place}`)}">` : ''}
 <div class="wrap heading"><div class="grow"><a class="back" href="${href('')}">${esc(t('map_btn'))}</a><h1>${esc(course.name)}</h1><p>${esc([club, place].filter(Boolean).join(', '))}</p></div>
 ${cisla([
-  [(loops ? course.holeCount : parts[0].holes) ?? '–', t('col_holes')], [(loops ? course.par : parts[0].par) ?? '–', t('par'), ' id="par"'],
+  [course.physicalHoles ?? (loops ? course.holeCount : parts[0].holes) ?? '–', t('col_holes')],
+  [(loops ? course.par : parts[0].par) ?? '–', course.physicalHoles ? `${t('par')} (${l.count('holes', course.holeCount)})` : t('par'), ' id="par"'],
   ...(first ? [[first.m ? `${l.number(first.m)} m` : '–', [parts[0].name, first.name, t('length')].filter(Boolean).join(', '), ' id="delka"'], [rating(shown?.cr, 1), 'Course Rating', ' id="cr"'], [rating(shown?.sr), 'Slope Rating', ' id="sr"']] : []),
 ])}</div></div>
 <div class="wrap columns"><div class="content">

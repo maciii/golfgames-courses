@@ -4,6 +4,7 @@
   "club": "Golf Club Kšírovka",
   "country": "CZ",
   "holeCount": 18,
+  "physicalHoles": 6,
   "pars": [
     3,
     3,
@@ -65,5 +66,6 @@
   "lat": 49.169167,
   "lon": 16.618611,
   "source": "cgf-scorecard",
-  "attribution": "Ceska golfova federace current scorecard"
+  "attribution": "Ceska golfova federace current scorecard; hriste ma 6 jamek hranych trikrat, pocet jamek: seznam hrist Ceske golfove federace https://www.cgf.cz (overeno 2027-01-01)",
+  "updatedAt": "2027-01-02T00:00:00.000Z"
 }

@@ -130,7 +130,7 @@ Nejrychlejší je vyjít z hotového záznamu:
   devítky. Shodné pary nebo stroke index po dvojicích (11/12) znamenají nejspíš devítku hranou
   dvakrát, trojice šestku hranou třikrát. Skutečný počet jamek dolož klubem nebo svazem;
   opravdovou osmnáctku se shodnými pary potvrď polem `holeCountVerified` (README, „Tři pasti“).
-  Šestku zatím nech vedenou jako 18 jamek. Opravu počtu jamek zapiš do `zmeny-jamek/<KÓD>.json`.
+  Šestku a okruh s jinými pary nebo stroke indexem ve druhém kole nezkracuj, doplň `physicalHoles` (README). Opravu počtu jamek zapiš do `zmeny-jamek/<KÓD>.json`.
 - **`contact`**: web, telefon s předvolbou země, obecný e-mail klubu.
 - **`history`**: rok založení, architekt, přestavby, když na ně narazíš; vždy se `source`.
   Piš vlastními slovy.
