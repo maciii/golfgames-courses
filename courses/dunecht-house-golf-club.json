@@ -4,17 +4,8 @@
   "club": "Dunecht House Golf Club",
   "country": "GB",
   "region": "Aberdeenshire",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    5,
-    4,
-    4,
-    4,
-    3,
-    4,
-    4,
     4,
     4,
     5,
@@ -34,16 +25,7 @@
     15,
     17,
     1,
-    13,
-    4,
-    10,
-    8,
-    12,
-    6,
-    16,
-    18,
-    2,
-    14
+    13
   ],
   "tees": [
     {
@@ -59,7 +41,8 @@
         }
       },
       "courseRating": 71.8,
-      "slopeRating": 125
+      "slopeRating": 125,
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -79,7 +62,8 @@
         }
       },
       "courseRating": 69.4,
-      "slopeRating": 118
+      "slopeRating": 118,
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -99,7 +83,8 @@
         }
       },
       "courseRating": 74.6,
-      "slopeRating": 129
+      "slopeRating": 129,
+      "holeCount": 18
     }
   ],
   "women": {
@@ -112,43 +97,25 @@
       4,
       3,
       5,
-      4,
-      4,
-      4,
-      5,
-      4,
-      4,
-      4,
-      3,
-      5,
       4
     ],
     "strokeIndex": [
-      5,
-      15,
-      1,
-      9,
-      11,
-      7,
-      17,
       3,
-      13,
-      6,
-      16,
-      2,
-      10,
-      12,
       8,
-      18,
+      1,
+      5,
+      6,
       4,
-      14
+      9,
+      2,
+      7
     ]
   },
   "lat": 57.1586,
   "lon": -2.4095,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.dunechthousegolfclub.co.uk/course-hole-details?HoleID=2828656 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; par nekterych jamek se podle karty lisi: red u muzu, yellow u muzu, yellow u zen (celkovy par je u odpaliste); jiny stroke index podle karty, nezapsany: red u muzu, yellow u zen; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2212, trat Dunecht House), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.dunechthousegolfclub.co.uk/course-hole-details?HoleID=2828656 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; par nekterych jamek se podle karty lisi: red u muzu, yellow u muzu, yellow u zen (celkovy par je u odpaliste); jiny stroke index podle karty, nezapsany: red u muzu, yellow u zen; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2212, trat Dunecht House), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.dunechthousegolfclub.co.uk/course?ComeFromCat=481 (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.dunechthousegolfclub.co.uk",
     "email": "dhgcsecretary@btinternet.com"

@@ -4,17 +4,8 @@
   "club": "Taynuilt Golf Club",
   "country": "GB",
   "region": "Argyll and Bute",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    3,
-    4,
-    4,
-    3,
-    4,
-    3,
-    4,
     4,
     3,
     3,
@@ -26,24 +17,15 @@
     4
   ],
   "strokeIndex": [
-    7,
-    10,
-    15,
     4,
-    11,
-    18,
-    13,
     5,
-    1,
-    14,
     8,
-    12,
     2,
-    9,
-    17,
-    16,
     6,
-    3
+    9,
+    7,
+    3,
+    1
   ],
   "tees": [
     {
@@ -59,7 +41,8 @@
         }
       },
       "courseRating": 62.8,
-      "slopeRating": 108
+      "slopeRating": 108,
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -74,7 +57,8 @@
         }
       },
       "courseRating": 66.8,
-      "slopeRating": 111
+      "slopeRating": 111,
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -94,14 +78,15 @@
         }
       },
       "courseRating": 62.6,
-      "slopeRating": 107
+      "slopeRating": 107,
+      "holeCount": 18
     }
   ],
   "lat": 56.43447,
   "lon": -5.24131,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.taynuiltgolfclub.co.uk/course-hole-details?HoleID=1967358 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2641, trat Taynuilt), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.taynuiltgolfclub.co.uk/course-hole-details?HoleID=1967358 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2641, trat Taynuilt), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.taynuiltgolfclub.co.uk/course?ComeFromCat=275 (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.taynuiltgolfclub.co.uk",
     "phone": "+44 1631 564463",

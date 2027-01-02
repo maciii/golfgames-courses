@@ -4,17 +4,8 @@
   "club": "Castle Douglas Golf Club",
   "country": "GB",
   "region": "Dumfries and Galloway",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    4,
-    4,
-    4,
-    4,
-    4,
-    3,
-    4,
-    4,
     3,
     4,
     4,
@@ -34,16 +25,7 @@
     3,
     15,
     1,
-    7,
-    18,
-    14,
-    6,
-    10,
-    12,
-    4,
-    16,
-    2,
-    8
+    7
   ],
   "tees": [
     {
@@ -59,7 +41,8 @@
         }
       },
       "courseRating": 66.0,
-      "slopeRating": 119
+      "slopeRating": 119,
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -74,7 +57,8 @@
         }
       },
       "courseRating": 65.0,
-      "slopeRating": 118
+      "slopeRating": 118,
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -89,14 +73,15 @@
         }
       },
       "courseRating": 68.8,
-      "slopeRating": 120
+      "slopeRating": 120,
+      "holeCount": 18
     }
   ],
   "lat": 54.94299,
   "lon": -3.93892,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://cdgolfclub.co.uk/course/ (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych dvakrat; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2130, trat Castle Douglas), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://cdgolfclub.co.uk/course/ (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych dvakrat; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2130, trat Castle Douglas), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://cdgolfclub.co.uk/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://cdgolfclub.co.uk",
     "phone": "+44 1556 502801",
@@ -104,15 +89,6 @@
   },
   "women": {
     "pars": [
-      3,
-      4,
-      4,
-      4,
-      4,
-      5,
-      3,
-      5,
-      4,
       3,
       4,
       4,

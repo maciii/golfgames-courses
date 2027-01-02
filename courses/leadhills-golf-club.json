@@ -4,17 +4,8 @@
   "club": "Leadhills Golf Club",
   "country": "GB",
   "region": "South Lanarkshire",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    3,
-    4,
-    4,
-    4,
-    4,
-    4,
     4,
     4,
     3,
@@ -34,16 +25,7 @@
     9,
     1,
     5,
-    11,
-    8,
-    18,
-    14,
-    16,
-    4,
-    10,
-    2,
-    6,
-    12
+    11
   ],
   "tees": [
     {
@@ -64,7 +46,8 @@
           "slopeRating": 115,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -79,7 +62,8 @@
           "slopeRating": 101,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -94,14 +78,15 @@
           "slopeRating": 103,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "lat": 55.41455,
   "lon": -3.75372,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://primary.jwwb.nl/public/z/x/x/temp-srzwtiethphtyrfhkmkk/new-score-card-high.png?enable-io=true&width=1920 (overeno 2026-12-31); jamka 16 ma na karte 268 yardu, podle souctu a jamky 7 je zapsano 368; pary jamek zen z bilych jsou z cervenych; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; yellow u muzu ma jamku 9 par 3, jamku 18 par 3; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://primary.jwwb.nl/public/z/x/x/temp-srzwtiethphtyrfhkmkk/new-score-card-high.png?enable-io=true&width=1920 (overeno 2026-12-31); jamka 16 ma na karte 268 yardu, podle souctu a jamky 7 je zapsano 368; pary jamek zen z bilych jsou z cervenych; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; yellow u muzu ma jamku 9 par 3, jamku 18 par 3; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.leadhillsgolfclub.com/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.leadhillsgolfclub.com"
   }

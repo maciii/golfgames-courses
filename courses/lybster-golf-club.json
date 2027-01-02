@@ -4,17 +4,8 @@
   "club": "Lybster Golf Club",
   "country": "GB",
   "region": "Highland",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    3,
-    3,
-    3,
-    3,
-    4,
-    4,
-    4,
     4,
     3,
     3,
@@ -27,23 +18,14 @@
   ],
   "strokeIndex": [
     1,
-    5,
-    12,
-    16,
-    17,
-    13,
-    9,
-    8,
-    4,
-    2,
+    3,
     6,
-    11,
-    15,
-    18,
-    14,
-    10,
+    8,
+    9,
     7,
-    3
+    5,
+    4,
+    2
   ],
   "tees": [
     {
@@ -59,7 +41,8 @@
           "slopeRating": 101,
           "par": 62
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -74,13 +57,15 @@
           "slopeRating": 107,
           "par": 64
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
       "name": "Blue",
       "par": 62,
-      "distance": 2617
+      "distance": 2617,
+      "holeCount": 18
     }
   ],
   "women": {
@@ -93,43 +78,25 @@
       3,
       4,
       4,
-      4,
-      4,
-      4,
-      3,
-      3,
-      3,
-      3,
-      4,
-      4,
       4
     ],
     "strokeIndex": [
-      5,
-      15,
-      13,
-      9,
-      17,
-      7,
-      11,
-      1,
       3,
-      6,
-      16,
-      14,
-      10,
-      18,
       8,
-      12,
-      2,
-      4
+      7,
+      5,
+      9,
+      4,
+      6,
+      1,
+      2
     ]
   },
   "lat": 58.30409,
   "lon": -3.28235,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://lybstergolfclub.co.uk/wp-content/uploads/LGCScorecard.pdf (overeno 2026-12-31); modra odpaliste normu nemaji (karta uvadi N/A); devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://lybstergolfclub.co.uk/wp-content/uploads/LGCScorecard.pdf (overeno 2026-12-31); modra odpaliste normu nemaji (karta uvadi N/A); devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://lybstergolfclub.co.uk/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://lybstergolfclub.co.uk"
   },

@@ -4,17 +4,8 @@
   "club": "Anstruther Golf Club",
   "country": "GB",
   "region": "Fife",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    4,
-    3,
-    3,
-    3,
-    4,
-    3,
     4,
     3,
     4,
@@ -34,16 +25,7 @@
     13,
     3,
     7,
-    9,
-    18,
-    12,
-    6,
-    16,
-    2,
-    14,
-    4,
-    8,
-    10
+    9
   ],
   "tees": [
     {
@@ -59,7 +41,8 @@
         }
       },
       "courseRating": 63.4,
-      "slopeRating": 103
+      "slopeRating": 103,
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -74,7 +57,8 @@
         }
       },
       "courseRating": 62.6,
-      "slopeRating": 101
+      "slopeRating": 101,
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -89,7 +73,8 @@
         }
       },
       "courseRating": 66.8,
-      "slopeRating": 108
+      "slopeRating": 108,
+      "holeCount": 18
     }
   ],
   "women": {
@@ -102,43 +87,25 @@
       3,
       3,
       4,
-      4,
-      4,
-      3,
-      5,
-      4,
-      4,
-      3,
-      3,
-      4,
       4
     ],
     "strokeIndex": [
-      9,
-      3,
-      15,
       5,
-      13,
-      11,
-      1,
-      7,
-      17,
-      10,
-      4,
-      16,
-      6,
-      14,
-      12,
       2,
       8,
-      18
+      3,
+      7,
+      6,
+      1,
+      4,
+      9
     ]
   },
   "lat": 56.21693,
   "lon": -2.71162,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.anstruthergolf.co.uk/course-hole-details?HoleID=4241625 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; yellow u muzu ma na karte jiny stroke index, zapsan je z white; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2026, trat Anstruther), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.anstruthergolf.co.uk/course-hole-details?HoleID=4241625 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; yellow u muzu ma na karte jiny stroke index, zapsan je z white; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2026, trat Anstruther), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.anstruthergolf.co.uk/course?ComeFromCat=1031 (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.anstruthergolf.co.uk",
     "phone": "+44 1333 310956",

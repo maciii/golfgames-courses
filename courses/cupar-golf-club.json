@@ -4,17 +4,8 @@
   "club": "Cupar Golf Club",
   "country": "GB",
   "region": "Fife",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    4,
-    4,
-    4,
-    4,
-    3,
-    4,
-    4,
-    4,
     3,
     4,
     4,
@@ -26,24 +17,15 @@
     4
   ],
   "strokeIndex": [
-    11,
-    13,
-    9,
-    8,
-    1,
-    15,
-    4,
     6,
-    17,
-    12,
-    14,
-    10,
-    3,
-    2,
-    16,
-    5,
     7,
-    18
+    5,
+    4,
+    1,
+    8,
+    2,
+    3,
+    9
   ],
   "tees": [
     {
@@ -64,7 +46,8 @@
         }
       },
       "courseRating": 65.8,
-      "slopeRating": 119
+      "slopeRating": 119,
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -84,7 +67,8 @@
         }
       },
       "courseRating": 64.0,
-      "slopeRating": 115
+      "slopeRating": 115,
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -104,36 +88,28 @@
         }
       },
       "courseRating": 62.2,
-      "slopeRating": 112
+      "slopeRating": 112,
+      "holeCount": 18
     }
   ],
   "women": {
     "strokeIndex": [
-      17,
       9,
-      11,
-      7,
-      1,
-      13,
       5,
-      3,
-      15,
-      18,
-      12,
-      10,
-      8,
-      2,
-      14,
-      4,
       6,
-      16
+      4,
+      1,
+      7,
+      3,
+      2,
+      8
     ]
   },
   "lat": 56.30937,
   "lon": -3.00354,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.cupargolfclub.co.uk/course-hole-details?HoleID=3183283 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; yellow u muzu ma jamku 9 par 3, jamku 18 par 3; yellow: karta zen ma soucet 4732 yardu, zapsana je delka z karty muzu 4742; blue u muzu ma jamku 9 par 3, jamku 18 par 3; blue u zen ma jamku 9 par 3, jamku 18 par 3; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2168, trat Cupar), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.cupargolfclub.co.uk/course-hole-details?HoleID=3183283 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; yellow u muzu ma jamku 9 par 3, jamku 18 par 3; yellow: karta zen ma soucet 4732 yardu, zapsana je delka z karty muzu 4742; blue u muzu ma jamku 9 par 3, jamku 18 par 3; blue u zen ma jamku 9 par 3, jamku 18 par 3; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2168, trat Cupar), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.cupargolfclub.co.uk/course?ComeFromCat=636 (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.cupargolfclub.co.uk",
     "phone": "+44 1334 791332",

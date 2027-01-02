@@ -4,17 +4,8 @@
   "club": "Tillicoultry Golf Club",
   "country": "GB",
   "region": "Clackmannanshire",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    4,
-    4,
-    3,
-    4,
-    4,
-    4,
     4,
     4,
     3,
@@ -39,7 +30,8 @@
           "slopeRating": 110,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -54,7 +46,8 @@
           "slopeRating": 107,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -69,14 +62,15 @@
           "slopeRating": 123,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "lat": 56.15546,
   "lon": -3.75611,
   "source": "manual",
-  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2652, trat Tillicoultry), overeno 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2652, trat Tillicoultry), overeno 2027-01-01; klub kartu po jamkach nezverejnuje nebo jeho web nejde precist; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://camra.org.uk/pubs/tillicoultry-golf-club-tillicoultry-168515 (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "gaps": {
     "contact": {
       "checked": "2026-12-31",
@@ -84,24 +78,15 @@
     }
   },
   "strokeIndex": [
-    5,
-    7,
-    9,
-    17,
-    1,
-    15,
-    13,
     3,
-    11,
-    6,
-    8,
-    10,
-    18,
-    2,
-    14,
-    16,
     4,
-    12
+    5,
+    9,
+    1,
+    8,
+    7,
+    2,
+    6
   ],
   "women": {
     "pars": [
@@ -113,36 +98,18 @@
       3,
       4,
       5,
-      4,
-      4,
-      4,
-      3,
-      4,
-      4,
-      3,
-      4,
-      5,
       4
     ],
     "strokeIndex": [
-      3,
-      7,
-      9,
-      15,
-      1,
-      17,
-      13,
-      11,
-      5,
-      4,
-      8,
-      10,
-      16,
       2,
-      18,
-      14,
-      12,
-      6
+      4,
+      5,
+      8,
+      1,
+      9,
+      7,
+      6,
+      3
     ]
   }
 }

@@ -4,17 +4,8 @@
   "club": "Lochcarron Golf Club",
   "country": "GB",
   "region": "Highland",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    4,
-    3,
-    3,
-    3,
-    3,
-    3,
-    4,
-    3,
     3,
     4,
     3,
@@ -26,24 +17,15 @@
     3
   ],
   "strokeIndex": [
-    3,
-    15,
-    5,
-    9,
-    11,
-    1,
-    13,
-    17,
-    7,
-    4,
-    14,
-    6,
-    10,
-    12,
     2,
-    16,
-    18,
-    8
+    8,
+    3,
+    5,
+    6,
+    1,
+    7,
+    9,
+    4
   ],
   "tees": [
     {
@@ -64,7 +46,8 @@
           "slopeRating": 105,
           "par": 60
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
@@ -77,43 +60,25 @@
       3,
       3,
       4,
-      3,
-      3,
-      4,
-      4,
-      3,
-      3,
-      3,
-      3,
-      4,
       3
     ],
     "strokeIndex": [
       1,
-      9,
-      17,
-      7,
-      11,
-      3,
-      15,
-      13,
       5,
-      2,
-      10,
-      18,
-      8,
-      14,
+      9,
       4,
-      16,
-      12,
-      6
+      6,
+      2,
+      8,
+      7,
+      3
     ]
   },
   "lat": 57.41554,
   "lon": -5.47258,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://lochcarrongolfclub.co.uk/ (overeno 2027-01-01); devet jamek s ruznymi odpalisti pro druhe kolo; barvu odpalist karta neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://lochcarrongolfclub.co.uk/ (overeno 2027-01-01); devet jamek s ruznymi odpalisti pro druhe kolo; barvu odpalist karta neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://lochcarrongolfclub.co.uk/the-course/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://lochcarrongolfclub.co.uk",
     "email": "info@lochcarrongolfclub.co.uk"

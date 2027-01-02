@@ -4,17 +4,8 @@
   "club": "Abernethy Golf Club",
   "country": "GB",
   "region": "Highland",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    4,
-    3,
-    4,
-    4,
-    3,
-    4,
     4,
     3,
     4,
@@ -26,24 +17,15 @@
     4
   ],
   "strokeIndex": [
-    10,
-    17,
-    16,
-    4,
-    8,
-    14,
-    1,
     5,
-    12,
     9,
-    18,
-    15,
-    6,
-    3,
-    13,
+    8,
     2,
+    4,
     7,
-    11
+    1,
+    3,
+    6
   ],
   "tees": [
     {
@@ -64,7 +46,8 @@
         }
       },
       "courseRating": 66.4,
-      "slopeRating": 121
+      "slopeRating": 121,
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -84,7 +67,8 @@
         }
       },
       "courseRating": 69.6,
-      "slopeRating": 123
+      "slopeRating": 123,
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -104,7 +88,8 @@
         }
       },
       "courseRating": 64.4,
-      "slopeRating": 115
+      "slopeRating": 115,
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -124,20 +109,12 @@
         }
       },
       "courseRating": 62.0,
-      "slopeRating": 108
+      "slopeRating": 108,
+      "holeCount": 18
     }
   ],
   "women": {
     "pars": [
-      4,
-      3,
-      4,
-      4,
-      4,
-      4,
-      4,
-      4,
-      4,
       4,
       3,
       4,
@@ -152,8 +129,8 @@
   "lat": 57.27155,
   "lon": -3.64991,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.abernethygolfclub.com/course-hole-details?HoleID=3181897 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; white u zen ma jamku 7 par 5, jamku 16 par 5; yellow u zen ma jamku 5 par 3, jamku 14 par 3; blue u muzu ma jamku 1 par 3, jamku 10 par 3; blue u zen ma jamku 5 par 3, jamku 14 par 3; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2009, trat Abernethy), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.abernethygolfclub.com/course-hole-details?HoleID=3181897 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; white u zen ma jamku 7 par 5, jamku 16 par 5; yellow u zen ma jamku 5 par 3, jamku 14 par 3; blue u muzu ma jamku 1 par 3, jamku 10 par 3; blue u zen ma jamku 5 par 3, jamku 14 par 3; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2009, trat Abernethy), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.abernethygolfclub.com/handicap-charts?ComeFromCat=201 (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.abernethygolfclub.com",
     "phone": "+44 1479 821305"

@@ -4,17 +4,8 @@
   "club": "Innerleithen Golf Club",
   "country": "GB",
   "region": "Scottish Borders",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    4,
-    4,
-    4,
-    3,
-    5,
-    3,
-    5,
-    4,
     3,
     4,
     4,
@@ -26,24 +17,15 @@
     4
   ],
   "strokeIndex": [
-    10,
-    8,
-    4,
-    11,
-    17,
-    2,
-    15,
     5,
-    13,
-    7,
+    4,
+    2,
+    6,
     9,
     1,
-    12,
-    18,
+    8,
     3,
-    16,
-    6,
-    14
+    7
   ],
   "tees": [
     {
@@ -64,7 +46,8 @@
         }
       },
       "courseRating": 68.5,
-      "slopeRating": 121
+      "slopeRating": 121,
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -84,7 +67,8 @@
         }
       },
       "courseRating": 67.2,
-      "slopeRating": 118
+      "slopeRating": 118,
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -104,7 +88,8 @@
         }
       },
       "courseRating": 70.6,
-      "slopeRating": 115
+      "slopeRating": 115,
+      "holeCount": 18
     }
   ],
   "women": {
@@ -117,43 +102,25 @@
       5,
       3,
       5,
-      4,
-      3,
-      4,
-      5,
-      4,
-      3,
-      5,
-      3,
-      5,
       4
     ],
     "strokeIndex": [
-      9,
-      11,
       5,
-      13,
-      17,
-      1,
-      15,
+      6,
       3,
       7,
-      10,
-      12,
-      6,
-      14,
-      18,
+      9,
+      1,
+      8,
       2,
-      16,
-      4,
-      8
+      4
     ]
   },
   "lat": 55.63989,
   "lon": -3.05777,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.innerleithengolf.co.uk/scorecard.html (overeno 2026-12-31); devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2326, trat Innerleithen), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.innerleithengolf.co.uk/scorecard.html (overeno 2026-12-31); devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2326, trat Innerleithen), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: http://www.innerleithengolf.co.uk/course-overview.html (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.innerleithengolf.co.uk",
     "phone": "+44 1896 829024"

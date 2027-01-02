@@ -4,17 +4,8 @@
   "club": "St Fillans Golf Club",
   "country": "GB",
   "region": "Perth and Kinross",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    5,
-    4,
-    4,
-    4,
-    4,
-    4,
-    3,
-    4,
     4,
     5,
     4,
@@ -34,16 +25,7 @@
     15,
     1,
     13,
-    9,
-    6,
-    12,
-    18,
-    4,
-    8,
-    16,
-    2,
-    14,
-    10
+    9
   ],
   "tees": [
     {
@@ -64,7 +46,8 @@
         }
       },
       "courseRating": 70.0,
-      "slopeRating": 114
+      "slopeRating": 114,
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -84,7 +67,8 @@
         }
       },
       "courseRating": 67.0,
-      "slopeRating": 110
+      "slopeRating": 110,
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -104,7 +88,8 @@
         }
       },
       "courseRating": 71.6,
-      "slopeRating": 123
+      "slopeRating": 123,
+      "holeCount": 18
     }
   ],
   "women": {
@@ -117,43 +102,25 @@
       4,
       5,
       3,
-      4,
-      4,
-      5,
-      4,
-      4,
-      4,
-      4,
-      5,
-      3,
       4
     ],
     "strokeIndex": [
-      5,
-      9,
-      7,
-      1,
-      11,
-      17,
       3,
-      15,
-      13,
-      6,
-      10,
-      8,
-      2,
-      12,
-      18,
+      5,
       4,
-      16,
-      14
+      1,
+      6,
+      9,
+      2,
+      8,
+      7
     ]
   },
   "lat": 56.38883,
   "lon": -4.10168,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.st-fillans-golf.com/course-hole-details?HoleID=3184399 (overeno 2026-12-31); devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; white u zen ma jamku 4 par 5, jamku 13 par 5; yellow u muzu ma jamku 2 par 4, jamku 6 par 3, jamku 11 par 4, jamku 15 par 3; red u muzu ma jamku 2 par 4, jamku 6 par 3, jamku 11 par 4, jamku 15 par 3; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2608, trat St Fillans), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.st-fillans-golf.com/course-hole-details?HoleID=3184399 (overeno 2026-12-31); devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; white u zen ma jamku 4 par 5, jamku 13 par 5; yellow u muzu ma jamku 2 par 4, jamku 6 par 3, jamku 11 par 4, jamku 15 par 3; red u muzu ma jamku 2 par 4, jamku 6 par 3, jamku 11 par 4, jamku 15 par 3; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2608, trat St Fillans), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.st-fillans-golf.com/course?ComeFromCat=418 (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.st-fillans-golf.com",
     "phone": "+44 1764 685312",

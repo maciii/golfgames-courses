@@ -4,17 +4,8 @@
   "club": "Blair Atholl Golf Club",
   "country": "GB",
   "region": "Perth and Kinross",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    4,
-    3,
-    4,
-    3,
-    4,
-    4,
-    5,
     4,
     4,
     4,
@@ -34,16 +25,7 @@
     1,
     5,
     15,
-    9,
-    4,
-    8,
-    14,
-    18,
-    12,
-    2,
-    6,
-    16,
-    10
+    9
   ],
   "tees": [
     {
@@ -64,7 +46,8 @@
         }
       },
       "courseRating": 68.6,
-      "slopeRating": 118
+      "slopeRating": 118,
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -79,7 +62,8 @@
         }
       },
       "courseRating": 67.4,
-      "slopeRating": 115
+      "slopeRating": 115,
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -99,7 +83,8 @@
         }
       },
       "courseRating": 70.6,
-      "slopeRating": 119
+      "slopeRating": 119,
+      "holeCount": 18
     }
   ],
   "women": {
@@ -112,43 +97,25 @@
       3,
       4,
       4,
-      5,
-      5,
-      4,
-      4,
-      3,
-      4,
-      3,
-      4,
-      4,
       5
     ],
     "strokeIndex": [
-      13,
-      5,
-      15,
-      17,
-      11,
-      1,
-      9,
-      3,
       7,
-      14,
+      3,
+      8,
+      9,
       6,
-      16,
-      18,
-      12,
+      1,
+      5,
       2,
-      10,
-      4,
-      8
+      4
     ]
   },
   "lat": 56.7616,
   "lon": -3.83778,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.blairathollgolf.co.uk/course-hole-details?HoleID=3185155 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; white u zen ma jamku 15 par 4; yellow: karta zen ma soucet 5247 yardu, zapsana je delka z karty muzu 5478; red u muzu ma jamku 8 par 3, jamku 17 par 3; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2072, trat Blair Atholl), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.blairathollgolf.co.uk/course-hole-details?HoleID=3185155 (overeno 2026-12-31); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; white u zen ma jamku 15 par 4; yellow: karta zen ma soucet 5247 yardu, zapsana je delka z karty muzu 5478; red u muzu ma jamku 8 par 3, jamku 17 par 3; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2072, trat Blair Atholl), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.blairathollgolf.co.uk/course?ComeFromCat=1631 (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.blairathollgolf.co.uk",
     "phone": "+44 1796 481552",

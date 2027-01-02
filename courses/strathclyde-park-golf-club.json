@@ -4,17 +4,8 @@
   "club": "Strathclyde Park Golf Club",
   "country": "GB",
   "region": "South Lanarkshire",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    4,
-    4,
-    5,
-    3,
-    4,
-    5,
     4,
     4,
     3,
@@ -34,16 +25,7 @@
     15,
     7,
     5,
-    11,
-    4,
-    14,
-    10,
-    2,
-    18,
-    16,
-    8,
-    6,
-    12
+    11
   ],
   "tees": [
     {
@@ -59,7 +41,8 @@
           "slopeRating": 126,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "white-yellow",
@@ -74,7 +57,8 @@
           "slopeRating": 125,
           "par": 71
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -89,7 +73,8 @@
           "slopeRating": 124,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -109,36 +94,28 @@
           "slopeRating": 117,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
     "strokeIndex": [
-      3,
-      7,
-      15,
-      1,
-      11,
-      9,
-      13,
-      5,
-      17,
+      2,
       4,
       8,
-      16,
-      2,
-      12,
-      10,
-      14,
+      1,
       6,
-      18
+      5,
+      7,
+      3,
+      9
     ]
   },
   "lat": 55.78713,
   "lon": -4.04202,
   "source": "manual",
-  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2627, trat Strathclyde Park), overeno 2027-01-01; karta na webu klubu neni nebo ji nejde precist; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2627, trat Strathclyde Park), overeno 2027-01-01; karta na webu klubu neni nebo ji nejde precist; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.slleisureandculture.co.uk/info/244/strathclyde_park_golf_course (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.slleisureandculture.co.uk/info/244/strathclyde_park_golf_course",
     "phone": "+44 1698 429350"

@@ -4,17 +4,8 @@
   "club": "St Boswells Golf Club",
   "country": "GB",
   "region": "Scottish Borders",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    4,
-    3,
-    4,
-    4,
-    5,
-    4,
-    4,
     3,
     3,
     4,
@@ -26,24 +17,15 @@
     4
   ],
   "strokeIndex": [
-    7,
-    15,
-    9,
-    5,
-    1,
-    13,
-    17,
-    3,
-    11,
-    6,
-    16,
-    10,
-    8,
-    18,
-    12,
     4,
+    8,
+    5,
+    3,
+    1,
+    7,
+    9,
     2,
-    14
+    6
   ],
   "tees": [
     {
@@ -59,7 +41,8 @@
         }
       },
       "courseRating": 66.0,
-      "slopeRating": 114
+      "slopeRating": 114,
+      "holeCount": 18
     },
     {
       "id": "white",
@@ -74,7 +57,8 @@
         }
       },
       "courseRating": 65.4,
-      "slopeRating": 113
+      "slopeRating": 113,
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -89,7 +73,8 @@
         }
       },
       "courseRating": 64.0,
-      "slopeRating": 110
+      "slopeRating": 110,
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -104,7 +89,8 @@
         }
       },
       "courseRating": 68.0,
-      "slopeRating": 115
+      "slopeRating": 115,
+      "holeCount": 18
     }
   ],
   "women": {
@@ -117,43 +103,25 @@
       4,
       5,
       4,
-      4,
-      3,
-      3,
-      4,
-      3,
-      5,
-      4,
-      5,
-      4,
       4
     ],
     "strokeIndex": [
-      15,
-      17,
-      7,
-      13,
-      5,
-      9,
-      3,
-      1,
-      11,
-      16,
-      18,
       8,
-      14,
-      6,
-      10,
+      9,
       4,
+      7,
+      3,
+      5,
       2,
-      12
+      1,
+      6
     ]
   },
   "lat": 55.57825,
   "lon": -2.63816,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.stboswellsgolfclub.co.uk/course-hole-details?HoleID=2055969 (overeno 2026-12-31); devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; white u muzu ma na karte jiny stroke index, zapsan je z blue; yellow u muzu ma jamku 14 par 5, jamku 16 par 4; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2607, trat St Boswells), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.stboswellsgolfclub.co.uk/course-hole-details?HoleID=2055969 (overeno 2026-12-31); devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; white u muzu ma na karte jiny stroke index, zapsan je z blue; yellow u muzu ma jamku 14 par 5, jamku 16 par 4; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2607, trat St Boswells), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.stboswellsgolfclub.co.uk/course?ComeFromCat=186 (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.stboswellsgolfclub.co.uk",
     "phone": "+44 1835 823527",

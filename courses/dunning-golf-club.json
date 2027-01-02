@@ -4,17 +4,8 @@
   "club": "Dunning Golf Club",
   "country": "GB",
   "region": "Perth and Kinross",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    3,
-    3,
-    4,
-    4,
-    4,
-    4,
     4,
     3,
     4,
@@ -26,24 +17,15 @@
     4
   ],
   "strokeIndex": [
-    9,
     5,
-    13,
-    17,
-    15,
-    1,
-    7,
     3,
-    11,
-    10,
+    7,
+    9,
     8,
-    14,
-    6,
-    18,
-    2,
-    16,
+    1,
     4,
-    12
+    2,
+    6
   ],
   "tees": [
     {
@@ -64,7 +46,8 @@
         }
       },
       "courseRating": 64.3,
-      "slopeRating": 107
+      "slopeRating": 107,
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -84,7 +67,8 @@
         }
       },
       "courseRating": 65.9,
-      "slopeRating": 112
+      "slopeRating": 112,
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -104,14 +88,15 @@
         }
       },
       "courseRating": 62.4,
-      "slopeRating": 105
+      "slopeRating": 105,
+      "holeCount": 18
     }
   ],
   "lat": 56.31379,
   "lon": -3.59311,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.dunninggolfclub.co.uk/uploads/20250213_website scorecard.jpeg (overeno 2026-12-31); karta uvadi jen Slope Rating bez Course Ratingu (muzi 107/105/106, zeny 116/111/112 z bilych/zlutych/cervenych), proto normy nejsou zapsane; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2216, trat Dunning), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.dunninggolfclub.co.uk/uploads/20250213_website scorecard.jpeg (overeno 2026-12-31); karta uvadi jen Slope Rating bez Course Ratingu (muzi 107/105/106, zeny 116/111/112 z bilych/zlutych/cervenych), proto normy nejsou zapsane; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2216, trat Dunning), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.dunninggolfclub.co.uk/dunning-course-guide.php (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.dunninggolfclub.co.uk",
     "email": "secretary@dunninggolfclub.co.uk"

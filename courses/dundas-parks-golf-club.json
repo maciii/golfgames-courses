@@ -4,17 +4,8 @@
   "club": "Dundas Parks Golf Club",
   "country": "GB",
   "region": "City of Edinburgh",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    5,
-    4,
-    4,
-    4,
-    4,
-    3,
-    4,
-    3,
     4,
     5,
     4,
@@ -34,16 +25,7 @@
     1,
     11,
     3,
-    13,
-    16,
-    10,
-    6,
-    18,
-    8,
-    2,
-    12,
-    4,
-    14
+    13
   ],
   "tees": [
     {
@@ -59,7 +41,8 @@
           "slopeRating": 114,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -74,7 +57,8 @@
           "slopeRating": 111,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "black",
@@ -89,7 +73,8 @@
           "slopeRating": 109,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -104,7 +89,8 @@
           "slopeRating": 119,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
@@ -117,43 +103,25 @@
       5,
       3,
       4,
-      3,
-      4,
-      5,
-      4,
-      4,
-      4,
-      5,
-      3,
-      4,
       3
     ],
     "strokeIndex": [
-      11,
-      3,
-      7,
-      13,
-      5,
-      9,
-      15,
-      1,
-      17,
-      12,
-      4,
-      8,
-      14,
       6,
-      10,
-      16,
       2,
-      18
+      4,
+      7,
+      3,
+      5,
+      8,
+      1,
+      9
     ]
   },
   "lat": 55.97331,
   "lon": -3.40762,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.dundasparksgolf.co.uk/course-card (overeno 2026-12-31); pohlavi norem stranka neuvadi, odvozeno: cervena ma vyssi CR nez delsi odpaliste, je tedy damska; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.dundasparksgolf.co.uk/course-card (overeno 2026-12-31); pohlavi norem stranka neuvadi, odvozeno: cervena ma vyssi CR nez delsi odpaliste, je tedy damska; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.dundasparksgolf.co.uk/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.dundasparksgolf.co.uk",
     "email": "enquiries@dundasparksgolf.co.uk"

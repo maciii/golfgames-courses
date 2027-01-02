@@ -4,17 +4,8 @@
   "club": "Tobermory Golf Club",
   "country": "GB",
   "region": "Argyll and Bute",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    3,
-    4,
-    4,
-    3,
-    4,
-    3,
     4,
     4,
     3,
@@ -34,16 +25,7 @@
     3,
     11,
     5,
-    17,
-    8,
-    2,
-    14,
-    10,
-    16,
-    4,
-    12,
-    6,
-    18
+    17
   ],
   "tees": [
     {
@@ -59,7 +41,8 @@
           "slopeRating": 98,
           "par": 64
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -74,7 +57,8 @@
           "slopeRating": 96,
           "par": 64
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -94,7 +78,8 @@
           "slopeRating": 98,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
@@ -107,43 +92,25 @@
       5,
       3,
       4,
-      3,
-      4,
-      4,
-      4,
-      3,
-      4,
-      5,
-      3,
-      4,
       3
     ],
     "strokeIndex": [
-      2,
-      4,
-      16,
-      10,
-      14,
-      12,
-      8,
-      6,
-      18,
-      3,
       1,
-      17,
-      11,
-      15,
-      9,
+      2,
+      8,
       5,
       7,
-      13
+      6,
+      4,
+      3,
+      9
     ]
   },
   "lat": 56.62893,
   "lon": -6.06425,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.tobermorygolfclub.com/course-card (overeno 2027-01-01); devet jamek hranych dvakrat; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.tobermorygolfclub.com/course-card (overeno 2027-01-01); devet jamek hranych dvakrat; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.isle-of-mull.net/things-to-do/golf-courses/tobermory-golf-course (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.tobermorygolfclub.com",
     "email": "secretary@tobermorygolfclub.com"

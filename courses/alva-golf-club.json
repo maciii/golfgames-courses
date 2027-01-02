@@ -4,17 +4,8 @@
   "club": "Alva Golf Club",
   "country": "GB",
   "region": "Clackmannanshire",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    3,
-    4,
-    4,
-    3,
-    4,
-    4,
     4,
     4,
     3,
@@ -34,16 +25,7 @@
     9,
     17,
     3,
-    5,
-    8,
-    12,
-    14,
-    16,
-    2,
-    10,
-    18,
-    4,
-    6
+    5
   ],
   "tees": [
     {
@@ -59,7 +41,8 @@
           "slopeRating": 116,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -79,36 +62,28 @@
           "slopeRating": 109,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
     "strokeIndex": [
-      9,
-      13,
-      3,
-      15,
-      1,
-      11,
-      17,
       5,
       7,
-      12,
-      14,
-      4,
-      16,
       2,
       8,
-      18,
+      1,
       6,
-      10
+      9,
+      3,
+      4
     ]
   },
   "lat": 56.15641,
   "lon": -3.8043,
   "source": "manual",
-  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2020, trat Alva), overeno 2027-01-01; karta na webu klubu neni nebo ji nejde precist; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2020, trat Alva), overeno 2027-01-01; karta na webu klubu neni nebo ji nejde precist; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.alvagolfclub.co.uk/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.alvagolfclub.co.uk/",
     "phone": "+44 1259 760431"

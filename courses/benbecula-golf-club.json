@@ -4,17 +4,8 @@
   "club": "Benbecula Golf Club",
   "country": "GB",
   "region": "Na h-Eileanan Siar",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    4,
-    3,
-    4,
-    4,
-    3,
-    4,
-    3,
     3,
     3,
     4,
@@ -26,56 +17,41 @@
     3
   ],
   "strokeIndex": [
-    17,
-    2,
-    18,
-    14,
-    1,
-    4,
     8,
-    11,
-    10,
-    13,
-    7,
-    16,
+    2,
     9,
+    7,
+    1,
     3,
-    12,
-    5,
+    4,
     6,
-    15
+    5
   ],
   "tees": [
     {
       "id": "white",
       "name": "White",
       "par": 62,
-      "distance": 3821
+      "distance": 3821,
+      "holeCount": 18
     },
     {
       "id": "yellow",
       "name": "Yellow",
       "par": 62,
-      "distance": 3377
+      "distance": 3377,
+      "holeCount": 18
     },
     {
       "id": "red",
       "name": "Red",
       "par": 64,
-      "distance": 3312
+      "distance": 3312,
+      "holeCount": 18
     }
   ],
   "women": {
     "pars": [
-      3,
-      3,
-      4,
-      3,
-      5,
-      4,
-      3,
-      4,
-      3,
       3,
       3,
       4,
@@ -90,8 +66,8 @@
   "lat": 57.45295,
   "lon": -7.39197,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.benbeculagolfclub.co.uk/_files/ugd/5a5ec4_1945215887fc4de29c5fcbe0687ac745.pdf (overeno 2027-01-01); karta uvadi jen starsi SSS, Course Rating a Slope Rating ne; devet jamek s ruznymi odpalisti pro druhe kolo; karta tiskne u zlutych a cervenych 3764 yardu, jamky davaji 3693 a 3622; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.benbeculagolfclub.co.uk/_files/ugd/5a5ec4_1945215887fc4de29c5fcbe0687ac745.pdf (overeno 2027-01-01); karta uvadi jen starsi SSS, Course Rating a Slope Rating ne; devet jamek s ruznymi odpalisti pro druhe kolo; karta tiskne u zlutych a cervenych 3764 yardu, jamky davaji 3693 a 3622; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.benbeculagolfclub.co.uk/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.benbeculagolfclub.co.uk"
   },

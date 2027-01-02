@@ -4,17 +4,8 @@
   "club": "Cruden Bay Golf Club",
   "country": "GB",
   "region": "Aberdeenshire",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    4,
-    3,
-    4,
-    3,
-    3,
-    4,
-    3,
     4,
     4,
     4,
@@ -34,16 +25,7 @@
     7,
     13,
     1,
-    15,
-    10,
-    4,
-    6,
-    18,
-    12,
-    8,
-    14,
-    2,
-    16
+    15
   ],
   "tees": [
     {
@@ -64,7 +46,8 @@
           "slopeRating": 120,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "white",
@@ -84,7 +67,8 @@
           "slopeRating": 105,
           "par": 64
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -104,7 +88,8 @@
           "slopeRating": 93,
           "par": 54
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
@@ -117,43 +102,25 @@
       3,
       3,
       5,
-      3,
-      4,
-      4,
-      4,
-      3,
-      4,
-      3,
-      3,
-      5,
       3
     ],
     "strokeIndex": [
-      13,
-      1,
       7,
-      17,
-      11,
-      3,
-      9,
-      5,
-      15,
-      14,
-      2,
-      8,
-      18,
-      12,
+      1,
       4,
-      10,
+      9,
       6,
-      16
+      2,
+      5,
+      3,
+      8
     ]
   },
   "lat": 57.40656,
   "lon": -1.85858,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://crudenbaygolfclub.co.uk/wp-content/uploads/2025/06/Cruden-Bay-St-Olaf-Course-Mens-2025.png (overeno 2026-12-31); devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; par nekterych jamek se podle karty lisi: white u muzu, white u zen, yellow u muzu, yellow u zen (celkovy par je u odpaliste); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://crudenbaygolfclub.co.uk/wp-content/uploads/2025/06/Cruden-Bay-St-Olaf-Course-Mens-2025.png (overeno 2026-12-31); devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; par nekterych jamek se podle karty lisi: white u muzu, white u zen, yellow u muzu, yellow u zen (celkovy par je u odpaliste); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://crudenbaygolfclub.co.uk/wp-content/uploads/2025/06/Cruden-Bay-St-Olaf-Course-Mens-2025.png (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.crudenbaygolfclub.co.uk",
     "phone": "+44 1779 812285",

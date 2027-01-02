@@ -4,17 +4,8 @@
   "club": "Bishopshire Golf Club",
   "country": "GB",
   "region": "Perth and Kinross",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    3,
-    4,
-    4,
-    3,
-    4,
-    4,
-    4,
     4,
     3,
     3,
@@ -26,24 +17,15 @@
     4
   ],
   "strokeIndex": [
-    11,
-    7,
-    18,
-    1,
-    14,
-    5,
-    15,
-    4,
-    10,
-    12,
-    8,
-    17,
-    2,
-    13,
     6,
-    16,
+    4,
+    9,
+    1,
+    7,
     3,
-    9
+    8,
+    2,
+    5
   ],
   "tees": [
     {
@@ -59,7 +41,8 @@
         }
       },
       "courseRating": 63.2,
-      "slopeRating": 110
+      "slopeRating": 110,
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -79,7 +62,8 @@
         }
       },
       "courseRating": 61.8,
-      "slopeRating": 108
+      "slopeRating": 108,
+      "holeCount": 18
     }
   ],
   "women": {
@@ -92,43 +76,25 @@
       3,
       4,
       4,
-      3,
-      4,
-      3,
-      3,
-      4,
-      4,
-      3,
-      4,
-      4,
       3
     ],
     "strokeIndex": [
-      15,
-      5,
-      17,
-      1,
-      7,
-      11,
-      13,
-      9,
-      3,
-      16,
-      6,
-      18,
-      2,
       8,
-      12,
-      14,
-      10,
-      4
+      3,
+      9,
+      1,
+      4,
+      6,
+      7,
+      5,
+      2
     ]
   },
   "lat": 56.20903,
   "lon": -3.32325,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.bishopshiregolf.club/course-hole-details?HoleID=553195 (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; yellow u muzu ma jamku 9 par 3, jamku 18 par 3; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2071, trat Bishopshire Golf Club), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.bishopshiregolf.club/course-hole-details?HoleID=553195 (overeno 2027-01-01); Course Rating ani Slope Rating klub na webu neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; yellow u muzu ma jamku 9 par 3, jamku 18 par 3; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2071, trat Bishopshire Golf Club), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.bishopshiregolf.club/course (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.bishopshiregolf.club",
     "phone": "+44 1592 773224"

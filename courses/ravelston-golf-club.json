@@ -4,17 +4,8 @@
   "club": "Ravelston Golf Club",
   "country": "GB",
   "region": "City of Edinburgh",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    4,
-    3,
-    4,
-    4,
-    4,
-    3,
     4,
     3,
     4,
@@ -34,16 +25,7 @@
     7,
     3,
     11,
-    17,
-    10,
-    6,
-    14,
-    2,
-    16,
-    8,
-    4,
-    12,
-    18
+    17
   ],
   "tees": [
     {
@@ -59,7 +41,8 @@
           "slopeRating": 114,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -74,7 +57,8 @@
           "slopeRating": 116,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -94,7 +78,8 @@
           "slopeRating": 115,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
@@ -107,43 +92,25 @@
       5,
       4,
       4,
-      3,
-      4,
-      4,
-      4,
-      4,
-      3,
-      5,
-      4,
-      4,
       3
     ],
     "strokeIndex": [
-      5,
-      17,
-      9,
-      1,
-      11,
-      13,
-      7,
       3,
-      15,
+      9,
+      5,
+      1,
       6,
-      18,
-      10,
-      2,
-      12,
-      14,
-      8,
+      7,
       4,
-      16
+      2,
+      8
     ]
   },
   "lat": 55.9528,
   "lon": -3.26153,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.ravelstongolfclub.co.uk/scorecard (overeno 2026-12-31); pohlavi u bilych a cervenych stranka neuvadi, odvozeno: cervena ma vyssi CR nez delsi bila, je tedy damska; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.ravelstongolfclub.co.uk/scorecard (overeno 2026-12-31); pohlavi u bilych a cervenych stranka neuvadi, odvozeno: cervena ma vyssi CR nez delsi bila, je tedy damska; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.ravelstongolfclub.co.uk/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.ravelstongolfclub.co.uk"
   },

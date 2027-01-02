@@ -4,17 +4,8 @@
   "club": "Killin Golf Club",
   "country": "GB",
   "region": "Stirling",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    3,
-    4,
-    3,
-    4,
-    4,
-    3,
-    5,
     4,
     3,
     3,
@@ -26,24 +17,15 @@
     5
   ],
   "strokeIndex": [
+    5,
+    2,
+    7,
+    1,
     9,
     3,
-    13,
-    1,
-    17,
-    5,
-    7,
-    15,
-    11,
     4,
-    6,
-    14,
-    2,
-    18,
-    12,
     8,
-    16,
-    10
+    6
   ],
   "tees": [
     {
@@ -59,7 +41,8 @@
           "slopeRating": 113,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -74,7 +57,8 @@
           "slopeRating": 112,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -89,36 +73,28 @@
           "slopeRating": 112,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
     "strokeIndex": [
-      3,
-      11,
-      17,
-      1,
-      9,
-      15,
-      7,
-      13,
-      5,
-      16,
-      8,
-      18,
       2,
-      10,
-      14,
       6,
-      12,
-      4
+      9,
+      1,
+      5,
+      8,
+      4,
+      7,
+      3
     ]
   },
   "lat": 56.47874,
   "lon": -4.31873,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.killingolfclub.co.uk/course-hole-details?HoleID=1405533 (overeno 2026-12-31); devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.killingolfclub.co.uk/course-hole-details?HoleID=1405533 (overeno 2026-12-31); devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://lochtay-vacations.co.uk/local-activities/off-site-activities/killin-golf-club (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.killingolfclub.co.uk",
     "phone": "+44 1567 820312"

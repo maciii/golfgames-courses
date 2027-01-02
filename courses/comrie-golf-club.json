@@ -4,17 +4,8 @@
   "club": "Comrie Golf Club",
   "country": "GB",
   "region": "Perth and Kinross",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    4,
-    3,
-    5,
-    4,
-    4,
-    4,
     4,
     4,
     3,
@@ -26,24 +17,15 @@
     4
   ],
   "strokeIndex": [
-    15,
-    17,
-    5,
-    1,
-    13,
-    11,
-    9,
-    7,
-    3,
-    16,
-    18,
-    6,
-    2,
-    12,
-    14,
-    10,
     8,
-    4
+    9,
+    3,
+    1,
+    7,
+    6,
+    5,
+    4,
+    2
   ],
   "tees": [
     {
@@ -59,7 +41,8 @@
           "slopeRating": 129,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "white",
@@ -74,7 +57,8 @@
           "slopeRating": 125,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -89,7 +73,8 @@
           "slopeRating": 123,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -109,7 +94,8 @@
           "slopeRating": 127,
           "par": 74
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "black",
@@ -129,7 +115,8 @@
           "slopeRating": 120,
           "par": 74
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
@@ -142,43 +129,25 @@
       5,
       4,
       4,
-      5,
-      4,
-      4,
-      3,
-      5,
-      3,
-      5,
-      4,
-      4,
       5
     ],
     "strokeIndex": [
-      5,
-      17,
-      13,
-      1,
-      15,
-      9,
-      11,
-      7,
       3,
-      6,
-      18,
-      12,
-      2,
-      16,
-      10,
-      14,
+      9,
+      7,
+      1,
       8,
-      4
+      5,
+      6,
+      4,
+      2
     ]
   },
   "lat": 56.38021,
   "lon": -3.98516,
   "source": "manual",
-  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2148, trat Comrie), overeno 2027-01-01; karta na webu klubu neni nebo ji nejde precist; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "attribution": "Karta a normy: Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2148, trat Comrie), overeno 2027-01-01; karta na webu klubu neni nebo ji nejde precist; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.comriegolf.co.uk/course (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.comriegolf.co.uk/",
     "phone": "+44 1764 670055"

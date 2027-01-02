@@ -4,17 +4,8 @@
   "club": "Bridge of Allan Golf Club",
   "country": "GB",
   "region": "Stirling",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    4,
-    4,
-    4,
-    3,
-    4,
-    4,
-    4,
-    3,
     3,
     4,
     4,
@@ -26,24 +17,15 @@
     3
   ],
   "strokeIndex": [
-    7,
-    15,
-    5,
-    11,
-    9,
     4,
-    17,
-    1,
-    13,
     8,
-    16,
-    6,
-    12,
-    10,
-    2,
-    18,
     3,
-    14
+    6,
+    5,
+    2,
+    9,
+    1,
+    7
   ],
   "tees": [
     {
@@ -64,7 +46,8 @@
           "slopeRating": 125,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -84,7 +67,8 @@
           "slopeRating": 121,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -104,36 +88,28 @@
           "slopeRating": 116,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
     "strokeIndex": [
-      7,
-      11,
       4,
-      9,
-      15,
       6,
-      13,
-      1,
-      17,
-      8,
-      12,
       2,
-      10,
-      18,
       5,
-      14,
+      8,
       3,
-      16
+      7,
+      1,
+      9
     ]
   },
   "lat": 56.16106,
   "lon": -3.94083,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.bofagc.com/wp-content/uploads/sites/5918/2023/01/Scorecard-Sheet1.pdf (overeno 2026-12-31); karta uvadi ze zlutych par 68, tabulka norem 66; pary jamek zen z bilych a zlutych a muzu z cervenych klub neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; yellow u muzu ma jamku 1 par 4, jamku 10 par 4; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.bofagc.com/wp-content/uploads/sites/5918/2023/01/Scorecard-Sheet1.pdf (overeno 2026-12-31); karta uvadi ze zlutych par 68, tabulka norem 66; pary jamek zen z bilych a zlutych a muzu z cervenych klub neuvadi; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; yellow u muzu ma jamku 1 par 4, jamku 10 par 4; delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.bofagc.com/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.bofagc.com",
     "phone": "+44 1786 832332",

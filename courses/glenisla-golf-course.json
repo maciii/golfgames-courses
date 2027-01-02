@@ -4,17 +4,8 @@
   "club": "Alyth Golf Club",
   "country": "GB",
   "region": "Perth and Kinross",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    4,
-    4,
-    4,
-    5,
-    4,
-    3,
     4,
     3,
     4,
@@ -34,29 +25,22 @@
     1,
     5,
     13,
-    15,
-    8,
-    18,
-    4,
-    12,
-    10,
-    2,
-    6,
-    14,
-    16
+    15
   ],
   "tees": [
     {
       "id": "gents",
       "name": "Gents",
       "par": 70,
-      "distance": 5696
+      "distance": 5696,
+      "holeCount": 18
     },
     {
       "id": "ladies",
       "name": "Ladies",
       "par": 70,
-      "distance": 5020
+      "distance": 5020,
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -71,36 +55,28 @@
           "slopeRating": 124,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
     "strokeIndex": [
-      9,
-      17,
       5,
-      7,
-      11,
+      9,
       3,
-      1,
-      13,
-      15,
-      10,
-      18,
-      6,
-      8,
-      12,
       4,
+      6,
       2,
-      14,
-      16
+      1,
+      7,
+      8
     ]
   },
   "lat": 56.62354,
   "lon": -3.21268,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://static1.squarespace.com/static/673b37086fcfcc2ccfb4280c/t/6748df93c6aa4452ca295b49/1732829075244/glenislascorecard.JPG (overeno 2026-12-31); karta uvadi jen starsi SSS, Course Rating a Slope Rating ne; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2021, trat Alyth (Glenisla Back 9)), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T03:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://static1.squarespace.com/static/673b37086fcfcc2ccfb4280c/t/6748df93c6aa4452ca295b49/1732829075244/glenislascorecard.JPG (overeno 2026-12-31); karta uvadi jen starsi SSS, Course Rating a Slope Rating ne; devet jamek hranych na dve kola, klub je vede jako osmnact s vlastnim stroke indexem; delky prepocteny z yardu; chybejici udaje doplneny ze svazu Scottish Golf, https://www.scottishgolf.org/find-a-facility (clubId 2021, trat Alyth (Glenisla Back 9)), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.alythgolfclub.co.uk/glenisla-course (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.alythgolfclub.co.uk/glenisla-course",
     "phone": "+44 1828 632268",
