@@ -3,17 +3,8 @@
   "name": "Ridgeway Golf Club",
   "club": "Ridgeway Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    5,
-    4,
-    3,
-    3,
-    4,
-    3,
-    5,
-    4,
     3,
     5,
     4,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    16,
-    4,
-    6,
-    14,
     8,
-    18,
-    10,
     2,
-    12,
-    11,
     3,
-    1,
-    15,
-    13,
-    17,
-    9,
     7,
-    5
+    4,
+    9,
+    5,
+    1,
+    6
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 119,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -73,7 +56,8 @@
           "slopeRating": 117,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -88,7 +72,8 @@
           "slopeRating": 109,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
@@ -101,41 +86,23 @@
       4,
       3,
       5,
-      4,
-      3,
-      4,
-      4,
-      3,
-      3,
-      4,
-      3,
-      5,
       4
     ],
     "strokeIndex": [
-      14,
-      2,
-      4,
-      12,
-      16,
-      18,
-      8,
-      10,
-      6,
-      15,
+      7,
       1,
-      3,
+      2,
+      6,
+      8,
       9,
-      13,
-      17,
-      11,
+      4,
       5,
-      7
+      3
     ]
   },
   "source": "manual",
-  "attribution": "Karta a normy: Wales Golf, https://www.walesgolf.org/find-a-facility (clubId 6101162, trat Ridgeway); karta na webu klubu neni nebo ji nejde precist (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T01:30:00.000Z",
+  "attribution": "Karta a normy: Wales Golf, https://www.walesgolf.org/find-a-facility (clubId 6101162, trat Ridgeway); karta na webu klubu neni nebo ji nejde precist (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.ridgewaygolf.org/golf/ (web klubu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 51.55429,
   "lon": -3.22036,
   "region": "Caerphilly",

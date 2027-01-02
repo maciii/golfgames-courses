@@ -3,17 +3,8 @@
   "name": "Knighton Golf Club",
   "club": "Knighton Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    4,
-    3,
-    3,
-    4,
-    5,
-    4,
     4,
     4,
     3,
@@ -33,16 +24,7 @@
     3,
     15,
     17,
-    7,
-    10,
-    2,
-    12,
-    6,
-    14,
-    4,
-    16,
-    18,
-    8
+    7
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 111,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -73,7 +56,8 @@
           "slopeRating": 108,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -88,34 +72,26 @@
           "slopeRating": 118,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
     "strokeIndex": [
-      5,
       3,
-      13,
-      15,
-      17,
-      11,
-      9,
-      1,
-      7,
-      6,
-      4,
-      14,
-      16,
-      18,
-      12,
-      10,
       2,
-      8
+      7,
+      8,
+      9,
+      6,
+      5,
+      1,
+      4
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://knightongolf.co.uk/data/uploads/score-card-2026.png; devet jamek hranych dvakrat; karta 2026, normy z tabulek platnych od 29. 7. 2024 (https://knightongolf.co.uk/index.php?id=course-details); kombinace zlutych a bilych odpalist (Yellites, 65.3/109) neni zapsana (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://knightongolf.co.uk/data/uploads/score-card-2026.png; devet jamek hranych dvakrat; karta 2026, normy z tabulek platnych od 29. 7. 2024 (https://knightongolf.co.uk/index.php?id=course-details); kombinace zlutych a bilych odpalist (Yellites, 65.3/109) neni zapsana (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://knightongolf.co.uk (web klubu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 52.3381,
   "lon": -3.0506,
   "region": "Powys",

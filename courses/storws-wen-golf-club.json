@@ -3,17 +3,8 @@
   "name": "Storws Wen Golf Club",
   "club": "Storws Wen Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    4,
-    4,
-    3,
-    3,
-    4,
-    4,
-    5,
     4,
     4,
     4,
@@ -25,24 +16,15 @@
     5
   ],
   "strokeIndex": [
-    3,
-    8,
-    6,
-    15,
-    10,
-    17,
-    1,
-    4,
-    13,
-    12,
-    9,
-    7,
-    16,
-    11,
-    18,
     2,
     5,
-    14
+    4,
+    8,
+    6,
+    9,
+    1,
+    3,
+    7
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 115,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -73,7 +56,8 @@
           "slopeRating": 113,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -88,12 +72,13 @@
           "slopeRating": 122,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Karta a normy: Wales Golf, https://www.walesgolf.org/find-a-facility (clubId 6101311, trat Storws Wen); karta na webu klubu neni nebo ji nejde precist (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T01:30:00.000Z",
+  "attribution": "Karta a normy: Wales Golf, https://www.walesgolf.org/find-a-facility (clubId 6101311, trat Storws Wen); karta na webu klubu neni nebo ji nejde precist (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.visitwales.com/product/915832 (Visit Wales) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 53.31751,
   "lon": -4.25325,
   "region": "Isle of Anglesey",

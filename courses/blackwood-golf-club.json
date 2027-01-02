@@ -3,17 +3,8 @@
   "name": "Blackwood Golf Club",
   "club": "Blackwood Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    4,
-    3,
-    4,
-    4,
-    3,
-    4,
     4,
     4,
     3,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    6,
-    2,
-    13,
-    16,
-    9,
     3,
-    7,
-    17,
-    12,
-    5,
     1,
-    14,
-    15,
-    10,
-    4,
+    7,
     8,
-    18,
-    11
+    5,
+    2,
+    4,
+    9,
+    6
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 125,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -73,7 +56,8 @@
           "slopeRating": 121,
           "par": 66
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -88,7 +72,8 @@
           "slopeRating": 122,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
@@ -101,41 +86,23 @@
       4,
       4,
       3,
-      4,
-      5,
-      5,
-      3,
-      4,
-      3,
-      4,
-      4,
-      3,
       4
     ],
     "strokeIndex": [
-      8,
-      2,
-      16,
-      12,
-      14,
       4,
-      6,
-      18,
-      10,
-      7,
       1,
-      15,
-      11,
-      13,
+      8,
+      6,
+      7,
+      2,
       3,
-      5,
-      17,
-      9
+      9,
+      5
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.blackwoodgc.co.uk/course/scorecard/; karta 2022; devet jamek hranych dvakrat, bile maji ve druhem kole jine delky; pohlavi karta uvadi jen u cervenych (Ladies) (overeno 2026-12-31); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Wales Golf, https://www.walesgolf.org/find-a-facility (clubId 6200033), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T01:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.blackwoodgc.co.uk/course/scorecard/; karta 2022; devet jamek hranych dvakrat, bile maji ve druhem kole jine delky; pohlavi karta uvadi jen u cervenych (Ladies) (overeno 2026-12-31); delky prepocteny z yardu; chybejici udaje doplneny ze svazu Wales Golf, https://www.walesgolf.org/find-a-facility (clubId 6200033), 2027-01-01; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.blackwoodgc.co.uk/course/ (web klubu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 51.67686,
   "lon": -3.1992,
   "region": "Caerphilly",

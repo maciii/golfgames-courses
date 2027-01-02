@@ -3,17 +3,8 @@
   "name": "Pontnewydd Golf Club",
   "club": "Pontnewydd Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    4,
-    3,
-    4,
-    5,
-    3,
-    4,
     4,
     4,
     3,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    15,
-    5,
-    9,
-    1,
-    11,
-    13,
-    7,
-    3,
-    17,
-    14,
-    4,
-    10,
-    2,
     8,
+    3,
+    5,
+    1,
     6,
-    12,
-    18,
-    16
+    7,
+    4,
+    2,
+    9
   ],
   "tees": [
     {
@@ -63,7 +45,8 @@
           "slopeRating": 121,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -83,7 +66,8 @@
           "slopeRating": 120,
           "par": 68
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -103,7 +87,8 @@
           "slopeRating": 115,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
@@ -116,41 +101,23 @@
       4,
       5,
       3,
-      4,
-      4,
-      4,
-      3,
-      5,
-      3,
-      4,
-      5,
-      3,
       4
     ],
     "strokeIndex": [
-      11,
-      3,
-      17,
-      13,
-      15,
-      5,
-      1,
-      7,
-      9,
-      10,
-      4,
-      14,
-      12,
-      8,
       6,
       2,
-      18,
-      16
+      9,
+      7,
+      8,
+      3,
+      1,
+      4,
+      5
     ]
   },
   "source": "manual",
-  "attribution": "Karta a normy: Wales Golf, https://www.walesgolf.org/find-a-facility (clubId 6101002, trat Pontnewydd); karta na webu klubu neni nebo ji nejde precist; kratsi predni odpaliste Blue vynechana (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T01:30:00.000Z",
+  "attribution": "Karta a normy: Wales Golf, https://www.walesgolf.org/find-a-facility (clubId 6101002, trat Pontnewydd); karta na webu klubu neni nebo ji nejde precist; kratsi predni odpaliste Blue vynechana (overeno 2027-01-01); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.pontnewyddgolf.co.uk (web klubu: oficialne devitka, 11 greenu a dalsi odpaliste) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 51.6706,
   "lon": -3.03909,
   "region": "Torfaen",
