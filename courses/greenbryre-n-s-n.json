@@ -1,6 +1,6 @@
 {
   "id": "greenbryre-n-s-n",
-  "name": "Greenbryre N-S-N",
+  "name": "Greenbryre Golf & Country Club",
   "club": "Greenbryre Golf & Country Club",
   "country": "CA",
   "region": "Saskatchewan",
@@ -152,8 +152,8 @@
   "lat": 52.081761,
   "lon": -106.579986,
   "source": "manual",
-  "attribution": "Karta svazu Golf Canada: https://www.golfcanada.ca/golf-facility/greenbryre-golf-country-club-en/ (overeno 2027-01-01); delky prevedeny z yardu; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T18:00:00.000Z",
+  "attribution": "Karta svazu Golf Canada: https://www.golfcanada.ca/golf-facility/greenbryre-golf-country-club-en/ (overeno 2027-01-01); delky prevedeny z yardu; poloha OpenStreetMap contributors (ODbL); karta plati pro poradi sestek North, South, North",
+  "updatedAt": "2027-01-02T15:45:00.000Z",
   "contact": {
     "web": "https://www.greenbryre.com/"
   }

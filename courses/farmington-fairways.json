@@ -3,17 +3,8 @@
   "name": "Farmington Fairways",
   "country": "CA",
   "region": "British Columbia",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    4,
-    3,
-    5,
-    4,
-    4,
-    3,
-    5,
     4,
     4,
     4,
@@ -26,15 +17,6 @@
   ],
   "women": {
     "pars": [
-      4,
-      4,
-      4,
-      3,
-      5,
-      4,
-      5,
-      3,
-      5,
       4,
       4,
       4,
@@ -65,7 +47,8 @@
           "slopeRating": 133,
           "par": 74
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "white",
@@ -85,7 +68,8 @@
           "slopeRating": 130,
           "par": 74
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -105,14 +89,15 @@
           "slopeRating": 121,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "lat": 55.858067,
   "lon": -120.395676,
   "source": "manual",
-  "attribution": "Karta svazu Golf Canada: https://www.golfcanada.ca/golf-facility/farmington-fairways-ltd-en/ (overeno 2027-01-01); delky prevedeny z yardu; poloha OpenStreetMap contributors (ODbL)",
-  "updatedAt": "2027-01-01T18:00:00.000Z",
+  "attribution": "Karta svazu Golf Canada: https://www.golfcanada.ca/golf-facility/farmington-fairways-ltd-en/ (overeno 2027-01-01); delky prevedeny z yardu; poloha OpenStreetMap contributors (ODbL); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: web klubu: http://www.farmingtonfairways.com/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "http://www.farmingtonfairways.com/",
     "phone": "+1 250 926 7415"

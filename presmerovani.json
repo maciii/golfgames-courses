@@ -83,5 +83,6 @@
     "id": "tsukuba-gakuen-golf-club-ibaraki",
     "sameLayout": true
   },
-  "trump-turnberry-arran-course": { "id": "trump-turnberry-trumps-twelve", "sameLayout": false }
+  "trump-turnberry-arran-course": { "id": "trump-turnberry-trumps-twelve", "sameLayout": false },
+  "greenbryre-s-n-s": { "id": "greenbryre-n-s-n", "sameLayout": false }
 }
