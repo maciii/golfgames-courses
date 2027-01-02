@@ -3,17 +3,8 @@
   "name": "Bushfoot Golf Club",
   "club": "Bushfoot Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    4,
-    4,
-    5,
-    3,
-    4,
-    4,
     4,
     3,
     4,
@@ -25,24 +16,15 @@
     4
   ],
   "strokeIndex": [
-    4,
-    12,
-    16,
-    6,
     2,
-    10,
-    14,
-    18,
+    6,
     8,
-    1,
-    17,
-    13,
-    5,
     3,
-    9,
+    1,
+    5,
     7,
-    15,
-    11
+    9,
+    4
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 126,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -73,7 +56,8 @@
           "slopeRating": 120,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -88,34 +72,26 @@
           "slopeRating": 123,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
     "strokeIndex": [
-      10,
-      16,
-      12,
-      2,
+      5,
       8,
-      4,
-      18,
-      14,
       6,
-      7,
-      17,
-      11,
       1,
-      3,
+      4,
+      2,
       9,
-      15,
-      13,
-      5
+      7,
+      3
     ]
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://bushfootgolfclub.co.uk/wp-content/uploads/2022/06/63347-Bushfoot-Classic-Card.pdf; devet jamek hranych dvakrat z jinych odpalist, karta je na osmnact; normy z tabulek klubu z unora 2026 (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://bushfootgolfclub.co.uk/wp-content/uploads/2022/06/63347-Bushfoot-Classic-Card.pdf; devet jamek hranych dvakrat z jinych odpalist, karta je na osmnact; normy z tabulek klubu z unora 2026 (overeno 2026-12-31); delky prepocteny z yardu; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://bushfootgolfclub.co.uk (web klubu: 9 hole boutique golf course, osmnáct z různých odpališť) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 55.21689,
   "lon": -6.53274,
   "region": "County Antrim",

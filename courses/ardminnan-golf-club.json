@@ -3,17 +3,8 @@
   "name": "Ardminnan Golf Club",
   "club": "Ardminnan Golf Club",
   "country": "GB",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    4,
-    3,
-    4,
-    4,
-    5,
-    4,
     4,
     4,
     3,
@@ -33,16 +24,7 @@
     1,
     15,
     17,
-    3,
-    12,
-    14,
-    8,
-    6,
-    10,
-    2,
-    16,
-    18,
-    4
+    3
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "slopeRating": 120,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -73,7 +56,8 @@
           "slopeRating": 119,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -88,34 +72,26 @@
           "slopeRating": 117,
           "par": 70
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "women": {
     "strokeIndex": [
-      5,
-      15,
-      13,
-      7,
-      11,
-      1,
-      17,
-      9,
       3,
       8,
-      16,
-      14,
+      7,
+      4,
       6,
-      12,
-      2,
-      18,
-      10,
-      4
+      1,
+      9,
+      5,
+      2
     ]
   },
   "source": "manual",
-  "attribution": "Karta a normy: Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30004, trat Ardminnan), 2027-01-01; kartu s jamkami jsme na webu klubu nenasli; devitka hrana dvakrat z jinych delek a s vlastnim stroke indexem pro 18 jamek; delky prepocteny z yardu (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2027-01-01T02:00:00.000Z",
+  "attribution": "Karta a normy: Golf Ireland, https://www.golfireland.ie/find-a-club (clubId 30004, trat Ardminnan), 2027-01-01; kartu s jamkami jsme na webu klubu nenasli; devitka hrana dvakrat z jinych delek a s vlastnim stroke indexem pro 18 jamek; delky prepocteny z yardu (overeno 2027-01-01); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.visitardsandnorthdown.com/things-to-do/ardminnan-golf-club-p746951 (turistický web okresu Ards and North Down: nine hole, 9 holes) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 54.4157,
   "lon": -5.4715,
   "region": "County Down",
