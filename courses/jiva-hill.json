@@ -3,17 +3,8 @@
   "name": "Jiva Hill",
   "club": "Jiva Hill Golf Club",
   "country": "FR",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    4,
-    3,
-    3,
-    3,
-    3,
-    4,
-    3,
     4,
     4,
     4,
@@ -25,24 +16,15 @@
     3
   ],
   "strokeIndex": [
-    9,
-    1,
-    12,
-    15,
-    3,
-    11,
-    7,
-    4,
-    17,
-    10,
-    8,
     5,
-    14,
+    1,
+    7,
+    8,
     2,
-    16,
     6,
-    13,
-    18
+    4,
+    3,
+    9
   ],
   "tees": [
     {
@@ -61,7 +43,8 @@
           "courseRating": 63.9,
           "slopeRating": 110
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -75,18 +58,20 @@
           "courseRating": 62.8,
           "slopeRating": 109
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "orange",
       "name": "Orange",
       "par": 62,
-      "distance": 2594
+      "distance": 2594,
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://jivahillgolf.com/models/gallerymedia/assets/9//91af732bc1d56_carte-des-scores.pdf; pohlavi u norem karta neuvadi, urceno podle vysky CR (kratsi modra a cervena maji vyssi CR, tedy damske); oranzova ma na karte normu 54/100 bez pohlavi, neni zapsana; chybi: CR a SR chybi pro Orange (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/jiva-hill-golf-club (Jiva Hill Golf, devitka dvakrat; etalonnage 2014, overeno 2026-12-31)",
-  "updatedAt": "2026-12-31T21:56:00.000Z",
+  "attribution": "Scorekarta klubu: https://jivahillgolf.com/models/gallerymedia/assets/9//91af732bc1d56_carte-des-scores.pdf; pohlavi u norem karta neuvadi, urceno podle vysky CR (kratsi modra a cervena maji vyssi CR, tedy damske); oranzova ma na karte normu 54/100 bez pohlavi, neni zapsana; chybi: CR a SR chybi pro Orange (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; doplneno (normy) z karty svazu ffgolf: https://www.ffgolf.org/parcours-detours/guide-des-golfs/jiva-hill-golf-club (Jiva Hill Golf, devitka dvakrat; etalonnage 2014, overeno 2026-12-31); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://jivahillgolf.com (9 trous, 18 departs) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 46.27116,
   "lon": 6.02096,
   "region": "Auvergne-Rhône-Alpes",
