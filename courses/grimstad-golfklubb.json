@@ -4,17 +4,8 @@
   "club": "Grimstad Golfklubb",
   "country": "NO",
   "region": "Agder",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    5,
-    3,
-    4,
-    3,
-    4,
-    3,
-    4,
     4,
     4,
     5,
@@ -26,24 +17,15 @@
     4
   ],
   "strokeIndex": [
-    9,
-    3,
     5,
-    15,
-    7,
-    11,
-    1,
-    17,
-    13,
-    12,
+    2,
+    3,
+    8,
     4,
     6,
-    8,
-    10,
-    18,
-    2,
-    16,
-    14
+    1,
+    9,
+    7
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "courseRating": 65.9,
           "slopeRating": 129
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "tee-47",
@@ -76,7 +59,8 @@
           "courseRating": 70.8,
           "slopeRating": 130
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "tee-42",
@@ -94,7 +78,8 @@
           "courseRating": 66.7,
           "slopeRating": 123
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "tee-29",
@@ -112,12 +97,13 @@
           "courseRating": 60.6,
           "slopeRating": 113
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=51b73ff2-7ef4-491f-aae2-2c5b1b64bea6 (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T20:30:00.000Z",
+  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=51b73ff2-7ef4-491f-aae2-2c5b1b64bea6 (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: klub v GolfBoxu https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=51b73ff2-7ef4-491f-aae2-2c5b1b64bea6 (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 58.35873,
   "lon": 8.63861,
   "contact": {

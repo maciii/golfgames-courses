@@ -4,17 +4,8 @@
   "club": "Ringerike Golfklubb",
   "country": "NO",
   "region": "Buskerud",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    5,
-    4,
-    3,
-    3,
-    4,
-    5,
-    4,
-    3,
     4,
     5,
     4,
@@ -34,16 +25,7 @@
     9,
     3,
     11,
-    15,
-    8,
-    6,
-    2,
-    18,
-    14,
-    10,
-    4,
-    12,
-    16
+    15
   ],
   "tees": [
     {
@@ -62,7 +44,8 @@
           "courseRating": 72.3,
           "slopeRating": 132
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -80,12 +63,13 @@
           "courseRating": 69.5,
           "slopeRating": 126
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=80440cfa-7fdf-47f5-83b6-b8740f22b106 (overeno 2026-12-31); normy z webu klubu https://www.ringerikegk.no/banen/slopetabell (platne do 2034), GolfBox ma jine; hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T20:30:00.000Z",
+  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=80440cfa-7fdf-47f5-83b6-b8740f22b106 (overeno 2026-12-31); normy z webu klubu https://www.ringerikegk.no/banen/slopetabell (platne do 2034), GolfBox ma jine; hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: klub v GolfBoxu https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=80440cfa-7fdf-47f5-83b6-b8740f22b106 (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 60.34886,
   "lon": 10.10044,
   "contact": {

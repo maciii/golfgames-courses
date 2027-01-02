@@ -4,17 +4,8 @@
   "club": "North Cape Golf Club",
   "country": "NO",
   "region": "Finnmark",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    4,
-    5,
-    3,
-    4,
-    5,
-    4,
-    3,
     4,
     4,
     4,
@@ -34,16 +25,7 @@
     7,
     5,
     1,
-    9,
-    16,
-    4,
-    12,
-    14,
-    18,
-    8,
-    6,
-    2,
-    10
+    9
   ],
   "tees": [
     {
@@ -62,7 +44,8 @@
           "courseRating": 76.8,
           "slopeRating": 137
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow-blue",
@@ -80,7 +63,8 @@
           "courseRating": 74.8,
           "slopeRating": 133
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -98,7 +82,8 @@
           "courseRating": 72.8,
           "slopeRating": 129
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue-red",
@@ -116,7 +101,8 @@
           "courseRating": 71.3,
           "slopeRating": 126
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -134,12 +120,13 @@
           "courseRating": 69.8,
           "slopeRating": 123
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=ddd0f7cd-85a3-44a4-9408-fd258bf112df (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T20:30:00.000Z",
+  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=ddd0f7cd-85a3-44a4-9408-fd258bf112df (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.travel-finnmark.no/banak-links-golfpark-lakselv/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 70.07122,
   "lon": 24.9864,
   "contact": {

@@ -4,17 +4,8 @@
   "club": "Krokhol Golfklubb",
   "country": "NO",
   "region": "Akershus",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    4,
-    5,
-    3,
-    5,
-    4,
-    4,
-    4,
-    4,
     3,
     4,
     5,
@@ -34,16 +25,7 @@
     13,
     1,
     5,
-    11,
-    18,
-    8,
-    10,
-    16,
-    4,
-    14,
-    2,
-    6,
-    12
+    11
   ],
   "tees": [
     {
@@ -62,7 +44,8 @@
           "courseRating": 74.5,
           "slopeRating": 138
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "tee-47",
@@ -80,7 +63,8 @@
           "courseRating": 71.4,
           "slopeRating": 132
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "tee-42",
@@ -98,7 +82,8 @@
           "courseRating": 68.2,
           "slopeRating": 125
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "tee-35",
@@ -116,12 +101,13 @@
           "courseRating": 63.9,
           "slopeRating": 116
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=386afaaf-7190-4345-9b25-e95301c9f1a3 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T20:30:00.000Z",
+  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=386afaaf-7190-4345-9b25-e95301c9f1a3 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://golferen.no/tidligere-del-av-krokhol-golfbane-er-blitt-karet-til-verdens-beste-diskgolfbane/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 59.80506,
   "lon": 10.92747,
   "contact": {

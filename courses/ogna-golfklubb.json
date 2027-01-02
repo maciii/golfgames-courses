@@ -4,17 +4,8 @@
   "club": "Ogna Golfklubb",
   "country": "NO",
   "region": "Rogaland",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    3,
-    4,
-    4,
-    4,
-    4,
-    4,
-    4,
-    3,
     5,
     3,
     4,
@@ -34,16 +25,7 @@
     7,
     13,
     9,
-    15,
-    2,
-    18,
-    12,
-    4,
-    6,
-    8,
-    14,
-    10,
-    16
+    15
   ],
   "tees": [
     {
@@ -62,7 +44,8 @@
           "courseRating": 71.7,
           "slopeRating": 120
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "black",
@@ -80,7 +63,8 @@
           "courseRating": 66.3,
           "slopeRating": 108
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -98,12 +82,13 @@
           "courseRating": 62.5,
           "slopeRating": 104
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=a110e37f-8b7c-4672-acf9-d8422b70e8cf (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T20:30:00.000Z",
+  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=a110e37f-8b7c-4672-acf9-d8422b70e8cf (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.ognagolf.no (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 58.52492,
   "lon": 5.79777,
   "contact": {

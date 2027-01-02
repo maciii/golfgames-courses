@@ -4,17 +4,8 @@
   "club": "Ski Golfklubb",
   "country": "NO",
   "region": "Akershus",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    5,
-    4,
-    3,
-    5,
-    4,
-    4,
-    4,
-    3,
     3,
     5,
     4,
@@ -26,24 +17,15 @@
     3
   ],
   "strokeIndex": [
-    7,
+    4,
     1,
-    15,
-    17,
-    5,
+    8,
     9,
     3,
-    11,
-    13,
-    16,
-    4,
-    14,
-    18,
-    6,
-    8,
+    5,
     2,
-    10,
-    12
+    6,
+    7
   ],
   "tees": [
     {
@@ -62,7 +44,8 @@
           "courseRating": 69.8,
           "slopeRating": 117
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -80,7 +63,8 @@
           "courseRating": 68.8,
           "slopeRating": 114
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -98,7 +82,8 @@
           "courseRating": 66.2,
           "slopeRating": 116
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "orange",
@@ -116,12 +101,13 @@
           "courseRating": 57.0,
           "slopeRating": 99
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://skigk.no/bane/scorekort; normy: https://skigk.no/bane/slopetabeller (cteno v prohlizeci) (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://skigk.no/bane/scorekort; normy: https://skigk.no/bane/slopetabeller (cteno v prohlizeci) (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: klub v GolfBoxu https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=ca2748c6-7fde-4e57-88c2-b4ca726ffdea (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 59.72069,
   "lon": 10.92048,
   "contact": {

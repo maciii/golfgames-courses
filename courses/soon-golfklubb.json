@@ -4,17 +4,8 @@
   "club": "Soon Golfklubb",
   "country": "NO",
   "region": "Akershus",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    5,
-    4,
-    4,
-    4,
-    4,
-    3,
-    4,
-    3,
     4,
     5,
     4,
@@ -34,16 +25,7 @@
     13,
     17,
     9,
-    7,
-    12,
-    4,
-    6,
-    16,
-    2,
-    14,
-    18,
-    10,
-    8
+    7
   ],
   "tees": [
     {
@@ -62,7 +44,8 @@
           "courseRating": 75.6,
           "slopeRating": 138
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "tee-52",
@@ -80,7 +63,8 @@
           "courseRating": 73.4,
           "slopeRating": 134
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "tee-50",
@@ -98,7 +82,8 @@
           "courseRating": 72.4,
           "slopeRating": 130
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "tee-42",
@@ -116,12 +101,13 @@
           "courseRating": 68,
           "slopeRating": 119
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=1bb2d9b9-9d09-42ee-b96e-18e7358bb25c (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T20:30:00.000Z",
+  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=1bb2d9b9-9d09-42ee-b96e-18e7358bb25c (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: klub v GolfBoxu https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=1bb2d9b9-9d09-42ee-b96e-18e7358bb25c (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 59.53419,
   "lon": 10.67819,
   "contact": {

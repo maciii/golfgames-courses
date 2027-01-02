@@ -4,17 +4,8 @@
   "club": "Bjørnefjorden Golfklubb",
   "country": "NO",
   "region": "Vestland",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    5,
-    4,
-    3,
-    4,
-    4,
-    4,
-    4,
-    3,
     3,
     5,
     4,
@@ -34,16 +25,7 @@
     9,
     1,
     5,
-    15,
-    14,
-    4,
-    12,
-    18,
-    8,
-    10,
-    2,
-    6,
-    16
+    15
   ],
   "tees": [
     {
@@ -62,7 +44,8 @@
           "courseRating": 71.8,
           "slopeRating": 123
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "tee-41",
@@ -80,7 +63,8 @@
           "courseRating": 69.1,
           "slopeRating": 120
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "tee-27",
@@ -98,12 +82,13 @@
           "courseRating": 60.1,
           "slopeRating": 101
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.bjgk.no/banen/scorekort-slopetabell (normy platne do 2029) (overeno 2026-12-31); pri docasnem greenu 8/17 klub kartu ani normy nepouziva; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.bjgk.no/banen/scorekort-slopetabell (normy platne do 2029) (overeno 2026-12-31); pri docasnem greenu 8/17 klub kartu ani normy nepouziva; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.bjgk.no/banen (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 60.19169,
   "lon": 5.4784,
   "contact": {

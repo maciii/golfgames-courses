@@ -4,17 +4,8 @@
   "club": "Mandal Golfklubb",
   "country": "NO",
   "region": "Agder",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    5,
-    3,
-    4,
-    5,
-    3,
-    4,
-    4,
     3,
     3,
     5,
@@ -34,16 +25,7 @@
     3,
     11,
     5,
-    1,
-    14,
-    18,
-    10,
-    16,
-    8,
-    4,
-    12,
-    6,
-    2
+    1
   ],
   "tees": [
     {
@@ -58,7 +40,8 @@
           "courseRating": 69,
           "slopeRating": 134
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "tee-50",
@@ -76,7 +59,8 @@
           "courseRating": 75.3,
           "slopeRating": 138
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "tee-48",
@@ -94,7 +78,8 @@
           "courseRating": 74.1,
           "slopeRating": 136
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "tee-44",
@@ -112,7 +97,8 @@
           "courseRating": 71.7,
           "slopeRating": 132
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "tee-40",
@@ -130,7 +116,8 @@
           "courseRating": 69.2,
           "slopeRating": 128
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "tee-33",
@@ -148,12 +135,13 @@
           "courseRating": 65.1,
           "slopeRating": 118
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=f7eb3452-53d4-4213-8482-c42e3b1d3252 (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T20:30:00.000Z",
+  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=f7eb3452-53d4-4213-8482-c42e3b1d3252 (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://mandalgk.no/klubben/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 58.03889,
   "lon": 7.4134,
   "contact": {

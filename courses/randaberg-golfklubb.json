@@ -4,17 +4,8 @@
   "club": "Randaberg golfklubb",
   "country": "NO",
   "region": "Rogaland",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    4,
-    3,
-    4,
-    3,
-    4,
-    4,
-    3,
     3,
     3,
     4,
@@ -26,24 +17,15 @@
     3
   ],
   "strokeIndex": [
-    12,
-    3,
-    13,
-    7,
-    2,
-    16,
-    9,
     6,
-    14,
-    10,
+    2,
+    7,
     4,
-    11,
-    17,
     1,
-    18,
-    8,
+    9,
     5,
-    15
+    3,
+    8
   ],
   "tees": [
     {
@@ -62,7 +44,8 @@
           "courseRating": 62.7,
           "slopeRating": 112
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -80,7 +63,8 @@
           "courseRating": 60.6,
           "slopeRating": 108
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -98,12 +82,13 @@
           "courseRating": 55,
           "slopeRating": 96
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=86690a95-f88a-41a0-aa12-52dbaec465ca (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T20:30:00.000Z",
+  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=86690a95-f88a-41a0-aa12-52dbaec465ca (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.randaberggolf.no/banen (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 59.02717,
   "lon": 5.58856,
   "contact": {

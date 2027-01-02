@@ -4,17 +4,8 @@
   "club": "Hovden Golfklubb",
   "country": "NO",
   "region": "Agder",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    3,
-    5,
-    3,
-    4,
-    4,
-    4,
     4,
     4,
     3,
@@ -26,24 +17,15 @@
     4
   ],
   "strokeIndex": [
-    18,
-    6,
-    14,
-    15,
-    8,
-    10,
-    12,
-    3,
-    1,
-    17,
-    5,
-    13,
-    16,
-    7,
     9,
-    11,
+    3,
+    7,
+    8,
     4,
-    2
+    5,
+    6,
+    2,
+    1
   ],
   "tees": [
     {
@@ -62,7 +44,8 @@
           "courseRating": 70.4,
           "slopeRating": 128
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -80,12 +63,13 @@
           "courseRating": 67.1,
           "slopeRating": 120
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=2e24dc2d-20ef-455f-874d-97e32c819fd4 (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T20:30:00.000Z",
+  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=2e24dc2d-20ef-455f-874d-97e32c819fd4 (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.hovdengolf.com (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 59.48863,
   "lon": 7.39916,
   "contact": {

@@ -4,17 +4,8 @@
   "club": "Halden Golfklubb",
   "country": "NO",
   "region": "Østfold",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    4,
-    5,
-    5,
-    4,
-    3,
-    4,
-    4,
-    3,
     3,
     4,
     5,
@@ -26,24 +17,15 @@
     3
   ],
   "strokeIndex": [
-    11,
-    1,
-    17,
-    5,
-    3,
-    13,
-    7,
-    15,
-    9,
-    16,
-    2,
-    18,
-    4,
-    10,
     6,
+    1,
+    9,
+    3,
+    2,
+    7,
+    4,
     8,
-    14,
-    12
+    5
   ],
   "tees": [
     {
@@ -62,7 +44,8 @@
           "courseRating": 71,
           "slopeRating": 127
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -80,12 +63,13 @@
           "courseRating": 66.8,
           "slopeRating": 119
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://haldengk.no/start/banen/scorekort; normy: https://haldengk.no/start/banen/slopetabell (overeno 2026-12-31); karta tiskne soucet zlutych 4651 m a cervenych 3982 m, jamky davaji 4683 a 3996 m; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T20:45:00.000Z",
+  "attribution": "Scorekarta klubu: https://haldengk.no/start/banen/scorekort; normy: https://haldengk.no/start/banen/slopetabell (overeno 2026-12-31); karta tiskne soucet zlutych 4651 m a cervenych 3982 m, jamky davaji 4683 a 3996 m; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://haldengk.no/start/banen (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 59.11313,
   "lon": 11.40862,
   "contact": {

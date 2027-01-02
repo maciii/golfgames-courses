@@ -4,17 +4,8 @@
   "club": "Eiker Golfklubb",
   "country": "NO",
   "region": "Buskerud",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    3,
-    4,
-    3,
-    4,
-    4,
-    4,
-    4,
-    3,
     5,
     3,
     4,
@@ -34,16 +25,7 @@
     15,
     5,
     11,
-    13,
-    4,
-    10,
-    8,
-    18,
-    2,
-    16,
-    6,
-    12,
-    14
+    13
   ],
   "tees": [
     {
@@ -62,7 +44,8 @@
           "courseRating": 71.5,
           "slopeRating": 127
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -80,12 +63,13 @@
           "courseRating": 67.8,
           "slopeRating": 124
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.eikergolf.no/banen/ (karta 2018) (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.eikergolf.no/banen/ (karta 2018) (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.eikergolf.no/banen/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 59.7363,
   "lon": 10.00541,
   "contact": {

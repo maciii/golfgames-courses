@@ -4,17 +4,8 @@
   "club": "Tønsberg Golfklubb",
   "country": "NO",
   "region": "Vestfold",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    4,
-    4,
-    3,
-    5,
-    3,
-    3,
-    4,
     3,
     3,
     4,
@@ -34,16 +25,7 @@
     1,
     13,
     11,
-    3,
-    18,
-    6,
-    8,
-    10,
-    16,
-    2,
-    14,
-    12,
-    4
+    3
   ],
   "tees": [
     {
@@ -62,7 +44,8 @@
           "courseRating": 66.1,
           "slopeRating": 121
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "white",
@@ -80,7 +63,8 @@
           "courseRating": 64.8,
           "slopeRating": 119
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "orange",
@@ -98,7 +82,8 @@
           "courseRating": 63.5,
           "slopeRating": 117
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -116,7 +101,8 @@
           "courseRating": 62.6,
           "slopeRating": 116
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -134,7 +120,8 @@
           "courseRating": 62.2,
           "slopeRating": 112
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "blue",
@@ -152,12 +139,13 @@
           "courseRating": 60.4,
           "slopeRating": 112
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: karta a slope tabulky v PDF na https://tonsberggolf.no (normy platne do 2035) (overeno 2026-12-31); devet jamek hranych dvakrat z kombinaci odpalist; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: karta a slope tabulky v PDF na https://tonsberggolf.no (normy platne do 2035) (overeno 2026-12-31); devet jamek hranych dvakrat z kombinaci odpalist; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://tonsberggolf.no (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 59.33302,
   "lon": 10.30624,
   "contact": {

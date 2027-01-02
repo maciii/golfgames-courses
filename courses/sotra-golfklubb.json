@@ -4,17 +4,8 @@
   "club": "Sotra Golfklubb",
   "country": "NO",
   "region": "Vestland",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    4,
-    4,
-    3,
-    4,
-    3,
-    3,
     3,
     3,
     3,
@@ -34,16 +25,7 @@
     17,
     1,
     3,
-    9,
-    16,
-    12,
-    14,
-    8,
-    6,
-    18,
-    2,
-    4,
-    10
+    9
   ],
   "tees": [
     {
@@ -62,12 +44,13 @@
           "courseRating": 58,
           "slopeRating": 104
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=5a12147c-c0f1-4616-a63a-e6e24afe2316 (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T20:30:00.000Z",
+  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=5a12147c-c0f1-4616-a63a-e6e24afe2316 (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.golfhistorie.no/assets/files/jubileumsboker/historien-om-sotra-golfklubb.pdf (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 60.35127,
   "lon": 5.08413,
   "contact": {

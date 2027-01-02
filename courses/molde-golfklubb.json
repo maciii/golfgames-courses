@@ -4,17 +4,8 @@
   "club": "Molde Golfklubb",
   "country": "NO",
   "region": "Møre og Romsdal",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    4,
-    4,
-    4,
-    3,
-    5,
-    4,
-    4,
-    4,
     3,
     4,
     4,
@@ -34,16 +25,7 @@
     5,
     17,
     11,
-    1,
-    14,
-    10,
-    8,
-    4,
-    16,
-    6,
-    18,
-    12,
-    2
+    1
   ],
   "tees": [
     {
@@ -62,7 +44,8 @@
           "courseRating": 77.3,
           "slopeRating": 149
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "yellow",
@@ -80,7 +63,8 @@
           "courseRating": 74.6,
           "slopeRating": 143
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -98,7 +82,8 @@
           "courseRating": 70.6,
           "slopeRating": 136
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "tee-27",
@@ -116,12 +101,13 @@
           "courseRating": 59.4,
           "slopeRating": 114
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=6e1f1787-8f1f-45be-b117-664946aebb85 (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T20:30:00.000Z",
+  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=6e1f1787-8f1f-45be-b117-664946aebb85 (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.fjordnorway.com/no/se-og-gjore/eikrem-golfbane (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 62.75548,
   "lon": 7.26136,
   "contact": {

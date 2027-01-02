@@ -4,17 +4,8 @@
   "club": "Odda Golfklubb",
   "country": "NO",
   "region": "Vestland",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    3,
-    4,
-    4,
-    3,
-    3,
-    4,
-    3,
     3,
     3,
     3,
@@ -34,16 +25,7 @@
     5,
     11,
     1,
-    9,
-    4,
-    16,
-    18,
-    14,
-    8,
-    6,
-    12,
-    2,
-    10
+    9
   ],
   "tees": [
     {
@@ -62,7 +44,8 @@
           "courseRating": 61.6,
           "slopeRating": 101
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -80,12 +63,13 @@
           "courseRating": 59.7,
           "slopeRating": 100
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=b3fa2d58-98ee-4a36-8f78-6f23d10514b7 (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha z verejne mapy klubu GolfBox 2026-12-31, v OpenStreetMap hriste neni",
-  "updatedAt": "2026-12-31T20:30:00.000Z",
+  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=b3fa2d58-98ee-4a36-8f78-6f23d10514b7 (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha z verejne mapy klubu GolfBox 2026-12-31, v OpenStreetMap hriste neni; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: klub v GolfBoxu https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=b3fa2d58-98ee-4a36-8f78-6f23d10514b7 (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 60.09385,
   "lon": 6.52881,
   "contact": {

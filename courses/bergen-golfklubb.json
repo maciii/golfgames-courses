@@ -4,17 +4,8 @@
   "club": "Bergen Golfklubb",
   "country": "NO",
   "region": "Vestland",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    3,
-    4,
-    4,
-    5,
-    4,
-    4,
-    4,
-    3,
     3,
     3,
     4,
@@ -26,24 +17,15 @@
     3
   ],
   "strokeIndex": [
-    17,
     9,
     5,
-    11,
-    1,
-    7,
     3,
-    13,
-    15,
-    16,
-    18,
-    4,
-    8,
-    2,
-    12,
     6,
-    14,
-    10
+    1,
+    4,
+    2,
+    7,
+    8
   ],
   "tees": [
     {
@@ -62,7 +44,8 @@
           "courseRating": 73.2,
           "slopeRating": 119
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "tee-38",
@@ -80,7 +63,8 @@
           "courseRating": 68.7,
           "slopeRating": 109
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "tee-22",
@@ -98,12 +82,13 @@
           "courseRating": 58,
           "slopeRating": 87
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=52e58038-502c-4339-90ce-b7180fd198f0 (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T20:30:00.000Z",
+  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=52e58038-502c-4339-90ce-b7180fd198f0 (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: klub v GolfBoxu https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=52e58038-502c-4339-90ce-b7180fd198f0 (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 60.44732,
   "lon": 5.31524,
   "contact": {

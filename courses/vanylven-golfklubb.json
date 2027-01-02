@@ -4,17 +4,8 @@
   "club": "Vanylven Golfklubb",
   "country": "NO",
   "region": "Møre og Romsdal",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    3,
-    4,
-    5,
-    4,
-    4,
-    3,
     4,
     3,
     4,
@@ -34,16 +25,7 @@
     1,
     7,
     9,
-    11,
-    16,
-    18,
-    4,
-    14,
-    6,
-    2,
-    8,
-    10,
-    12
+    11
   ],
   "tees": [
     {
@@ -62,7 +44,8 @@
           "courseRating": 67.6,
           "slopeRating": 116
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -80,12 +63,13 @@
           "courseRating": 64.4,
           "slopeRating": 110
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=8cbbd147-2e69-434e-aa81-9ee4b75accab (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T20:30:00.000Z",
+  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=8cbbd147-2e69-434e-aa81-9ee4b75accab (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.vangolf.no (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 62.11005,
   "lon": 5.67151,
   "contact": {

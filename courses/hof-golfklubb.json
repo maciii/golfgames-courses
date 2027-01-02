@@ -4,17 +4,8 @@
   "club": "Hof Golfklubb",
   "country": "NO",
   "region": "Vestfold",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    3,
-    3,
-    3,
-    5,
-    4,
-    4,
     4,
     3,
     4,
@@ -34,16 +25,7 @@
     13,
     1,
     5,
-    9,
-    12,
-    8,
-    16,
-    18,
-    4,
-    14,
-    2,
-    6,
-    10
+    9
   ],
   "tees": [
     {
@@ -62,7 +44,8 @@
           "courseRating": 69.7,
           "slopeRating": 125
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -80,12 +63,13 @@
           "courseRating": 68.5,
           "slopeRating": 122
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Scorekarta klubu: stranky jamek na https://hofgolfklubb.no (hull 1 az 18) (overeno 2026-12-31); chybejici normy z verejne karty klubu v GolfBoxu https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=db5188be-2fd7-48ec-8f7a-59adba25e6b0 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T20:30:00.000Z",
+  "attribution": "Scorekarta klubu: stranky jamek na https://hofgolfklubb.no (hull 1 az 18) (overeno 2026-12-31); chybejici normy z verejne karty klubu v GolfBoxu https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=db5188be-2fd7-48ec-8f7a-59adba25e6b0 (overeno 2026-12-31); poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: klub v GolfBoxu https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=db5188be-2fd7-48ec-8f7a-59adba25e6b0 (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 59.53704,
   "lon": 10.08523,
   "contact": {

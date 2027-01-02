@@ -4,17 +4,8 @@
   "club": "Oppdal Golfklubb",
   "country": "NO",
   "region": "Trøndelag",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    5,
-    4,
-    3,
-    4,
-    4,
-    5,
     4,
     3,
     4,
@@ -26,23 +17,14 @@
     5
   ],
   "strokeIndex": [
-    4,
-    16,
-    14,
     2,
     8,
-    18,
-    10,
-    12,
-    6,
-    1,
-    17,
-    13,
     7,
-    11,
-    15,
-    5,
+    1,
+    4,
     9,
+    5,
+    6,
     3
   ],
   "tees": [
@@ -62,7 +44,8 @@
           "courseRating": 77,
           "slopeRating": 144
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "red",
@@ -80,12 +63,13 @@
           "courseRating": 73.2,
           "slopeRating": 136
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "source": "manual",
-  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=051a5314-14eb-4056-bf1c-06ff81c9c817 (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31",
-  "updatedAt": "2026-12-31T20:30:00.000Z",
+  "attribution": "Verejna karta a normy klubu v GolfBoxu: https://www.golfbox.no/portal/club_info/clubCourse2016.asp?Club_GUID=051a5314-14eb-4056-bf1c-06ff81c9c817 (overeno 2026-12-31); hriste ma 9 jamek, dalsi kolo se hraje z jinych odpalist nebo s vlastnim stroke indexem; poloha OpenStreetMap contributors (ODbL) 2026-12-31; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.oppdalgolfklubb.no (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "lat": 62.59352,
   "lon": 9.70531,
   "contact": {
