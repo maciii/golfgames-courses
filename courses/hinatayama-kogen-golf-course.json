@@ -6,17 +6,8 @@
   "region": "Nagano",
   "lat": 36.52727,
   "lon": 137.79348,
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    5,
-    4,
-    3,
-    5,
-    4,
-    3,
-    4,
-    4,
     4,
     5,
     4,
@@ -31,15 +22,17 @@
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 5800
+      "distance": 5800,
+      "par": 72,
+      "holeCount": 18
     }
   ],
   "contact": {
     "web": "https://www.hinatayamagolf.jp"
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.hinatayamagolf.jp (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 日向山高原ゴルフコース; poloha https://www.openstreetmap.org/way/1108556627 OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T20:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.hinatayamagolf.jp (overeno 2027-01-01); delky prepocteny z yardu; mistni nazev: 日向山高原ゴルフコース; poloha https://www.openstreetmap.org/way/1108556627 OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.hinatayamagolf.jp (web klubu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:10:00.000Z",
   "gaps": {
     "ratings": {
       "checked": "2027-01-01",

@@ -6,17 +6,8 @@
   "region": "Saitama",
   "lat": 35.81511,
   "lon": 139.63947,
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    3,
-    4,
-    4,
-    5,
-    4,
-    4,
-    4,
-    3,
     5,
     3,
     4,
@@ -27,9 +18,12 @@
     4,
     3
   ],
+  "contact": {
+    "web": "https://www.todapublicgolf.jp/"
+  },
   "source": "manual",
-  "attribution": "Uredni seznam hrist prefektury Saitama: https://www.pref.saitama.lg.jp/documents/1939/r8_golf-jo-riyou-zei_tokubetu-cyousyu-gimusya.pdf (overeno 2027-01-01); mistni nazev: 戸田パブリックゴルフコース; poloha OpenStreetMap contributors (ODbL) 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 22. 1. 2010, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Uredni seznam hrist prefektury Saitama: https://www.pref.saitama.lg.jp/documents/1939/r8_golf-jo-riyou-zei_tokubetu-cyousyu-gimusya.pdf (overeno 2027-01-01); mistni nazev: 戸田パブリックゴルフコース; poloha OpenStreetMap contributors (ODbL) 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 22. 1. 2010, přečteno 2. 1. 2027); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.todapublicgolf.jp/ (web klubu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:10:00.000Z",
   "gaps": {
     "strokeIndex": {
       "checked": "2027-01-01",

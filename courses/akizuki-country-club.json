@@ -6,17 +6,8 @@
   "region": "Fukuoka",
   "lat": 33.43345,
   "lon": 130.71278,
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    4,
-    5,
-    4,
-    5,
-    3,
-    4,
     4,
     3,
     4,
@@ -31,20 +22,24 @@
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 5305
+      "distance": 5305,
+      "par": 72,
+      "holeCount": 18
     },
     {
       "id": "ladies",
       "name": "Ladies",
-      "distance": 4608
+      "distance": 4608,
+      "par": 72,
+      "holeCount": 18
     }
   ],
   "contact": {
     "web": "https://akizuki-cc.jp/"
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://akizuki-cc.jp/course/ (overeno 2027-01-01); delky prepocteny z yardu; Uredni seznam hrist prefektury Fukuoka: https://www.pref.fukuoka.lg.jp/uploaded/attachment/301971.pdf (overeno 2027-01-01); mistni nazev: 秋月カントリークラブ; poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
-  "updatedAt": "2027-01-01T20:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://akizuki-cc.jp/course/ (overeno 2027-01-01); delky prepocteny z yardu; Uredni seznam hrist prefektury Fukuoka: https://www.pref.fukuoka.lg.jp/uploaded/attachment/301971.pdf (overeno 2027-01-01); mistni nazev: 秋月カントリークラブ; poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://akizuki-cc.jp/course/ (web klubu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:10:00.000Z",
   "gaps": {
     "ratings": {
       "checked": "2027-01-01",

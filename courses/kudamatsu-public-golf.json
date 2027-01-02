@@ -6,17 +6,8 @@
   "region": "Yamaguchi",
   "lat": 34.01268,
   "lon": 131.84688,
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    5,
-    4,
-    3,
-    5,
-    4,
-    4,
-    3,
-    4,
     4,
     5,
     4,
@@ -31,15 +22,17 @@
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 5575
+      "distance": 5575,
+      "par": 72,
+      "holeCount": 18
     }
   ],
   "contact": {
     "web": "https://www.k-park.co.jp/public/course/"
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.k-park.co.jp/public/course/ (overeno 2027-01-01); delky prepocteny z yardu; klub uvadi jedine odpaliste bez nazvu, delky jsou ke greenu Korai; Uredni seznam hrist prefektury Yamaguchi: https://www.pref.yamaguchi.lg.jp/uploaded/life/313389_597522_misc.pdf (overeno 2027-01-01); mistni nazev: くだまつパブリックゴルフ; priblizna poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01",
-  "updatedAt": "2027-01-01T20:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.k-park.co.jp/public/course/ (overeno 2027-01-01); delky prepocteny z yardu; klub uvadi jedine odpaliste bez nazvu, delky jsou ke greenu Korai; Uredni seznam hrist prefektury Yamaguchi: https://www.pref.yamaguchi.lg.jp/uploaded/life/313389_597522_misc.pdf (overeno 2027-01-01); mistni nazev: くだまつパブリックゴルフ; priblizna poloha podle adresy klubu, zdroj Geospatial Information Authority of Japan 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.k-park.co.jp/public/course/ (web klubu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:10:00.000Z",
   "gaps": {
     "ratings": {
       "checked": "2027-01-01",

@@ -6,17 +6,8 @@
   "region": "Ehime",
   "lat": 33.89047,
   "lon": 133.18142,
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    4,
-    3,
-    4,
-    4,
-    3,
-    5,
-    4,
-    4,
     5,
     4,
     3,
@@ -31,7 +22,9 @@
     {
       "id": "regular",
       "name": "Regular",
-      "distance": 5337
+      "distance": 5337,
+      "par": 72,
+      "holeCount": 18
     }
   ],
   "contact": {
@@ -39,8 +32,8 @@
     "phone": "+81 897-56-5141"
   },
   "source": "manual",
-  "attribution": "Scorekarta klubu: http://saijyo-gc.sakura.ne.jp/guide.html (overeno 2027-01-01); delky prepocteny z yardu; klub uvadi jedine odpaliste bez nazvu; Web klubu: http://saijyo-gc.sakura.ne.jp/ (overeno 2027-01-01); mistni nazev: 西条ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T20:30:00.000Z",
+  "attribution": "Scorekarta klubu: http://saijyo-gc.sakura.ne.jp/guide.html (overeno 2027-01-01); delky prepocteny z yardu; klub uvadi jedine odpaliste bez nazvu; Web klubu: http://saijyo-gc.sakura.ne.jp/ (overeno 2027-01-01); mistni nazev: 西条ゴルフ倶楽部; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: http://saijyo-gc.sakura.ne.jp/ (web klubu) (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:10:00.000Z",
   "gaps": {
     "ratings": {
       "checked": "2027-01-01",
