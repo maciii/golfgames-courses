@@ -4,35 +4,69 @@
   "country": "US",
   "region": "New York",
   "holeCount": 9,
+  "pars": [
+    4,
+    3,
+    4,
+    5,
+    3,
+    5,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white-blue",
+      "name": "White/Blue",
+      "courseRating": 69.5,
+      "slopeRating": 124,
+      "par": 70,
+      "distance": 5501,
+      "ratings": {
+        "men": {
+          "courseRating": 69.5,
+          "slopeRating": 124,
+          "par": 70
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "red-yellow",
+      "name": "Red/Yellow",
+      "courseRating": 72.2,
+      "slopeRating": 123,
+      "par": 71,
+      "distance": 5101,
+      "ratings": {
+        "women": {
+          "courseRating": 72.2,
+          "slopeRating": 123,
+          "par": 71
+        }
+      },
+      "holeCount": 18
+    }
+  ],
+  "strokeIndex": [
+    4,
+    7,
+    5,
+    6,
+    8,
+    2,
+    9,
+    3,
+    1
+  ],
   "lat": 41.514845,
   "lon": -73.976999,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.southerndutchesscc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1308015841, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.southerndutchesscc.com/wp-content/uploads/2022/06/score-card-image.jpg (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů; okruh má 9 jamek podle webu klubu https://www.southerndutchesscc.com/, normy, par a délky odpališť platí za 18 jamek); Hřiště podle webu klubu https://www.southerndutchesscc.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1308015841, 2027-01-01",
+  "updatedAt": "2027-01-02T15:00:00.000Z",
   "contact": {
     "web": "https://www.southerndutchesscc.com/",
     "phone": "+1 845 831 1774"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

@@ -3,17 +3,8 @@
   "name": "Turtle Cove Property Owners Association Inc",
   "country": "US",
   "region": "Georgia",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    3,
-    4,
-    3,
-    3,
-    3,
-    4,
-    3,
-    3,
     4,
     3,
     4,
@@ -29,13 +20,15 @@
       "id": "middle",
       "name": "middle",
       "par": 60,
-      "distance": 3685
+      "distance": 3685,
+      "holeCount": 18
     },
     {
       "id": "forward",
       "name": "forward",
       "par": 60,
-      "distance": 3255
+      "distance": 3255,
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -47,22 +40,13 @@
     15,
     1,
     5,
-    11,
-    10,
-    14,
-    4,
-    8,
-    18,
-    16,
-    2,
-    6,
-    12
+    11
   ],
   "lat": 33.369745,
   "lon": -83.842253,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste b6d2e648-d3fd-4c4a-bdc3-6586ac50d909, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste b6d2e648-d3fd-4c4a-bdc3-6586ac50d909, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: http://turtlecovepoa.com/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "http://turtlecovepoa.com/",
     "phone": "+1 706 468 8805"

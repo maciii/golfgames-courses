@@ -4,35 +4,76 @@
   "country": "US",
   "region": "Missouri",
   "holeCount": 9,
+  "pars": [
+    4,
+    4,
+    5,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 65.6,
+      "slopeRating": 113,
+      "par": 68,
+      "distance": 4780,
+      "holeCount": 18
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 65.0,
+      "slopeRating": 112,
+      "par": 68,
+      "distance": 4656,
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 61.6,
+      "slopeRating": 101,
+      "par": 68,
+      "distance": 4054,
+      "ratings": {
+        "men": {
+          "courseRating": 61.6,
+          "slopeRating": 101,
+          "par": 68
+        },
+        "women": {
+          "courseRating": 64.8,
+          "slopeRating": 104,
+          "par": 68
+        }
+      },
+      "holeCount": 18
+    }
+  ],
+  "strokeIndex": [
+    9,
+    2,
+    6,
+    3,
+    5,
+    7,
+    4,
+    1,
+    8
+  ],
   "lat": 38.406891,
   "lon": -90.335922,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.castlebluffgolf.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha Overture Maps Places (CDLA Permissive 2.0), 2027-01-02",
-  "updatedAt": "2027-01-02T11:30:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.castlebluffgolf.com/_files/ugd/5f314c_dc9cf62f3f08432e9de514c3ad586060.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů; okruh má 9 jamek podle webu klubu https://www.castlebluffgolf.com/, normy, par a délky odpališť platí za 18 jamek); Hřiště podle webu klubu https://www.castlebluffgolf.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha Overture Maps Places (CDLA Permissive 2.0), 2027-01-02",
+  "updatedAt": "2027-01-02T15:00:00.000Z",
   "contact": {
     "web": "https://www.castlebluffgolf.com/",
     "phone": "+1 314 846 8100"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "ratings": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
-    "distance": {
-      "checked": "2027-01-02",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    }
   }
 }

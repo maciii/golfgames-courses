@@ -5,17 +5,8 @@
   "region": "North Carolina",
   "lat": 35.216645,
   "lon": -82.255522,
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    5,
-    4,
-    3,
-    4,
-    5,
-    4,
-    4,
-    3,
-    4,
     5,
     4,
     3,
@@ -27,8 +18,8 @@
     4
   ],
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.tryoncountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/560378403, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 2. 7. 2012, přečteno 2. 1. 2027)",
-  "updatedAt": "2027-01-02T05:40:00.000Z",
+  "attribution": "Hřiště podle webu klubu https://www.tryoncountryclub.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/560378403, 2027-01-01; pary z dat třetí strany, ne z karty klubu (údaje z 2. 7. 2012, přečteno 2. 1. 2027); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.tryoncountryclub.com/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T13:00:00.000Z",
   "contact": {
     "web": "https://www.tryoncountryclub.com/"
   },

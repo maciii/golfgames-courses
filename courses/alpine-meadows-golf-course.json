@@ -3,17 +3,8 @@
   "name": "Alpine Meadows Golf Course",
   "country": "US",
   "region": "Oregon",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    3,
-    4,
-    4,
-    3,
-    5,
-    5,
-    4,
-    4,
-    4,
     3,
     4,
     4,
@@ -43,7 +34,8 @@
           "slopeRating": 126,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "orange-white",
@@ -63,14 +55,15 @@
           "slopeRating": 120,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "lat": 45.433544,
   "lon": -117.295548,
   "source": "manual",
-  "attribution": "Scorekarta klubu: https://www.golfalpinemeadows.com/_app/immutable/assets/scorecard-back.JcnCskI3.gif (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.golfalpinemeadows.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/314515644, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.golfalpinemeadows.com/_app/immutable/assets/scorecard-back.JcnCskI3.gif (normy a pary, strojově přečteno a ověřeno součty 2027-01-01; délky převedeny z yardů); Hřiště podle webu klubu https://www.golfalpinemeadows.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/314515644, 2027-01-01; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.golfalpinemeadows.com/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.golfalpinemeadows.com/",
     "phone": "+1 541 426 3246"

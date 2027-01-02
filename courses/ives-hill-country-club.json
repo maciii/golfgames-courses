@@ -3,17 +3,8 @@
   "name": "Ives Hill Country Club",
   "country": "US",
   "region": "New York",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    5,
-    4,
-    3,
-    4,
-    4,
-    4,
     4,
     4,
     3,
@@ -37,7 +28,8 @@
           "slopeRating": 123,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "white",
@@ -51,7 +43,8 @@
           "slopeRating": 117,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     },
     {
       "id": "gold",
@@ -65,7 +58,8 @@
           "slopeRating": 123,
           "par": 72
         }
-      }
+      },
+      "holeCount": 18
     }
   ],
   "strokeIndex": [
@@ -77,22 +71,13 @@
     11,
     5,
     7,
-    15,
-    18,
-    2,
-    10,
-    14,
-    4,
-    12,
-    6,
-    8,
-    16
+    15
   ],
   "lat": 43.960158,
   "lon": -75.934828,
   "source": "opengolfapi",
-  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9da497ab-dfed-42d5-89c9-d60e00dea0c1, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "OpenGolfAPI (https://opengolfapi.org, ODbL 1.0), hriste 9da497ab-dfed-42d5-89c9-d60e00dea0c1, prevzato 2027-01-01, klubem neovereno; poloha OpenStreetMap contributors (ODbL) 2027-01-01; chybejici stroke index jedne jamky doplnen jako jedine zbyvajici cislo; okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://iveshill.com/gallery (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "http://iveshillgc.com",
     "phone": "+1 315 221 4341"

@@ -3,17 +3,8 @@
   "name": "Windcrest Golf Club",
   "country": "US",
   "region": "Texas",
-  "holeCount": 18,
+  "holeCount": 9,
   "pars": [
-    4,
-    4,
-    3,
-    4,
-    3,
-    4,
-    3,
-    4,
-    5,
     4,
     4,
     3,
@@ -28,8 +19,8 @@
   "lat": 29.517701,
   "lon": -98.377877,
   "source": "manual",
-  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/79661221, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01)",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Pary jamek a poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/79661221, 2027-01-01, klubem neověřeno; hřiště vede i adresář Garmin (2027-01-01); okruh ma 9 jamek, normy, par a delky odpalist plati za 18 jamek (2x9), pocet jamek: https://www.windcrestgolfclub.net/ (overeno 2027-01-02)",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "contact": {
     "web": "https://www.windcrestgolfclub.net/"
   }

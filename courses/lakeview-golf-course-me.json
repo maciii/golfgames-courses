@@ -3,12 +3,12 @@
   "name": "Lakeview Golf Course",
   "country": "US",
   "region": "Maine",
-  "holeCount": 18,
+  "holeCount": 9,
   "lat": 44.643524,
   "lon": -69.351677,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu http://www.lakeviewgolfcoursemaine.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha Overture Maps Places (CDLA Permissive 2.0), 2027-01-02",
-  "updatedAt": "2027-01-02T11:30:00.000Z",
+  "attribution": "Počet jamek: https://www.bangordailynews.com/2012/07/26/sports/after-85-years-lakeview-golf-course-in-burnham-continues-to-provide-traditional-experience (2027-01-02); Hřiště podle webu klubu http://www.lakeviewgolfcoursemaine.com/ (ověřeno 2027-01-02), klubem neověřeno; poloha Overture Maps Places (CDLA Permissive 2.0), 2027-01-02",
+  "updatedAt": "2027-01-02T15:00:00.000Z",
   "contact": {
     "web": "http://www.lakeviewgolfcoursemaine.com/",
     "phone": "+1 207 948 5414"

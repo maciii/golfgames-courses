@@ -4,35 +4,69 @@
   "country": "US",
   "region": "Oregon",
   "holeCount": 9,
+  "pars": [
+    5,
+    4,
+    4,
+    3,
+    5,
+    4,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white-blue",
+      "name": "White/Blue",
+      "courseRating": 68.2,
+      "slopeRating": 117,
+      "par": 72,
+      "distance": 5365,
+      "ratings": {
+        "men": {
+          "courseRating": 68.2,
+          "slopeRating": 117,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "yellow-red",
+      "name": "Yellow/Red",
+      "courseRating": 70.7,
+      "slopeRating": 119,
+      "par": 74,
+      "distance": 4736,
+      "ratings": {
+        "women": {
+          "courseRating": 70.7,
+          "slopeRating": 119,
+          "par": 74
+        }
+      },
+      "holeCount": 18
+    }
+  ],
+  "strokeIndex": [
+    4,
+    9,
+    7,
+    5,
+    3,
+    1,
+    8,
+    2,
+    6
+  ],
   "lat": 45.745237,
   "lon": -119.187136,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://echohillsgolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/7423591, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://echohillsgolfcourse.com/wp-content/uploads/2026/03/Echo-Hills-Scorecard.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů; okruh má 9 jamek podle webu klubu https://echohillsgolfcourse.com/, normy, par a délky odpališť platí za 18 jamek); Hřiště podle webu klubu https://echohillsgolfcourse.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/7423591, 2027-01-01",
+  "updatedAt": "2027-01-02T15:00:00.000Z",
   "contact": {
     "web": "https://echohillsgolfcourse.com/",
     "phone": "+1 541 376 8244"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    }
   }
 }

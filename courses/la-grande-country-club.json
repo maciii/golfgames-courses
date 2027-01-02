@@ -4,34 +4,117 @@
   "country": "US",
   "region": "Oregon",
   "holeCount": 9,
+  "pars": [
+    4,
+    5,
+    3,
+    4,
+    4,
+    3,
+    4,
+    4,
+    5
+  ],
+  "tees": [
+    {
+      "id": "black-blue",
+      "name": "Black/Blue",
+      "courseRating": 71.5,
+      "slopeRating": 122,
+      "par": 72,
+      "distance": 6048,
+      "holeCount": 18
+    },
+    {
+      "id": "players",
+      "name": "Player's",
+      "courseRating": 70.0,
+      "slopeRating": 118,
+      "par": 72,
+      "distance": 5761,
+      "holeCount": 18
+    },
+    {
+      "id": "red-green",
+      "name": "Red/Green",
+      "courseRating": 68.3,
+      "slopeRating": 115,
+      "par": 72,
+      "distance": 5453,
+      "ratings": {
+        "men": {
+          "courseRating": 68.3,
+          "slopeRating": 115,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 73.8,
+          "slopeRating": 132,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "white-yellow",
+      "name": "White/Yellow",
+      "courseRating": 64.4,
+      "slopeRating": 107,
+      "par": 72,
+      "distance": 4751,
+      "ratings": {
+        "men": {
+          "courseRating": 64.4,
+          "slopeRating": 107,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 69.3,
+          "slopeRating": 119,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 62.0,
+      "slopeRating": 105,
+      "par": 72,
+      "distance": 4438,
+      "ratings": {
+        "men": {
+          "courseRating": 62.0,
+          "slopeRating": 105,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 67.4,
+          "slopeRating": 113,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    }
+  ],
+  "strokeIndex": [
+    1,
+    6,
+    8,
+    7,
+    4,
+    9,
+    5,
+    2,
+    3
+  ],
   "lat": 45.333816,
   "lon": -118.042757,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.lagrandecountryclub.com/-home (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/469780293, 2027-01-01",
-  "updatedAt": "2027-01-01T21:00:00.000Z",
+  "attribution": "Scorekarta klubu: http://cdn.cybergolf.com/images/1954/LGCC-Scorecard.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů; okruh má 9 jamek podle webu klubu https://www.lagrandecountryclub.com/-home, normy, par a délky odpališť platí za 18 jamek); Hřiště podle webu klubu https://www.lagrandecountryclub.com/-home (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/469780293, 2027-01-01",
+  "updatedAt": "2027-01-02T15:00:00.000Z",
   "contact": {
     "web": "https://www.lagrandecountryclub.com/-home"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

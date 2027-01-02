@@ -4,34 +4,75 @@
   "country": "US",
   "region": "New York",
   "holeCount": 9,
+  "pars": [
+    5,
+    4,
+    4,
+    4,
+    5,
+    3,
+    4,
+    4,
+    3
+  ],
+  "tees": [
+    {
+      "id": "back",
+      "name": "Back",
+      "courseRating": 71.2,
+      "slopeRating": 125,
+      "par": 72,
+      "distance": 5865,
+      "holeCount": 18
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "courseRating": 67.7,
+      "slopeRating": 119,
+      "par": 72,
+      "distance": 5316,
+      "holeCount": 18
+    },
+    {
+      "id": "forward",
+      "name": "Forward",
+      "courseRating": 65.3,
+      "slopeRating": 114,
+      "par": 72,
+      "distance": 4887,
+      "ratings": {
+        "men": {
+          "courseRating": 65.3,
+          "slopeRating": 114,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 71.3,
+          "slopeRating": 126,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    }
+  ],
+  "strokeIndex": [
+    8,
+    7,
+    3,
+    1,
+    5,
+    4,
+    2,
+    6,
+    9
+  ],
   "lat": 42.762536,
   "lon": -73.690973,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.vsicc.net/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/121854129, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.vsicc.net/images/stories/SCORECARD_2020_D6.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů; okruh má 9 jamek podle webu klubu https://www.vsicc.net/, normy, par a délky odpališť platí za 18 jamek); Hřiště podle webu klubu https://www.vsicc.net/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/121854129, 2027-01-01",
+  "updatedAt": "2027-01-02T15:00:00.000Z",
   "contact": {
     "web": "https://www.vsicc.net/"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

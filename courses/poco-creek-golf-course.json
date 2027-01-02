@@ -4,35 +4,71 @@
   "country": "US",
   "region": "Nebraska",
   "holeCount": 9,
+  "pars": [
+    3,
+    3,
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "blue",
+      "name": "Blue",
+      "courseRating": 70.0,
+      "slopeRating": 114,
+      "par": 70,
+      "distance": 5742,
+      "holeCount": 18
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 68.2,
+      "slopeRating": 113,
+      "par": 70,
+      "distance": 5419,
+      "holeCount": 18
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "courseRating": 68.2,
+      "slopeRating": 113,
+      "par": 72,
+      "distance": 4504,
+      "ratings": {
+        "women": {
+          "courseRating": 68.2,
+          "slopeRating": 113,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    }
+  ],
+  "strokeIndex": [
+    1,
+    6,
+    2,
+    3,
+    7,
+    4,
+    5,
+    9,
+    8
+  ],
   "lat": 40.866061,
   "lon": -97.990513,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://pococreek.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/6639451, 2027-01-01",
-  "updatedAt": "2027-01-01T22:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://pococreek.com/wp-content/uploads/2019/02/score-card.jpg?w=740 (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů; okruh má 9 jamek podle webu klubu https://pococreek.com/, normy, par a délky odpališť platí za 18 jamek); Hřiště podle webu klubu https://pococreek.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/6639451, 2027-01-01",
+  "updatedAt": "2027-01-02T15:00:00.000Z",
   "contact": {
     "web": "https://pococreek.com/",
     "phone": "+1 402 694 3662"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena nebo nečitelná"
-    }
   }
 }

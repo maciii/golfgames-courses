@@ -1,0 +1,111 @@
+{
+  "id": "minnesota-national-golf-course-9-hole",
+  "name": "Minnesota National Golf Course - 9-Hole Course",
+  "club": "Minnesota National Golf Course",
+  "country": "US",
+  "region": "Minnesota",
+  "holeCount": 9,
+  "pars": [
+    5,
+    3,
+    4,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white",
+      "name": "White",
+      "courseRating": 64.4,
+      "slopeRating": 102,
+      "par": 66,
+      "distance": 4532,
+      "ratings": {
+        "men": {
+          "courseRating": 64.4,
+          "slopeRating": 102,
+          "par": 66
+        },
+        "women": {
+          "courseRating": 69.2,
+          "slopeRating": 114,
+          "par": 66
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "courseRating": 62.8,
+      "slopeRating": 99,
+      "par": 66,
+      "distance": 4087,
+      "ratings": {
+        "men": {
+          "courseRating": 62.8,
+          "slopeRating": 99,
+          "par": 66
+        },
+        "women": {
+          "courseRating": 66.6,
+          "slopeRating": 109,
+          "par": 66
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "courseRating": 60.8,
+      "slopeRating": 97,
+      "par": 66,
+      "distance": 3456,
+      "ratings": {
+        "men": {
+          "courseRating": 60.8,
+          "slopeRating": 97,
+          "par": 66
+        },
+        "women": {
+          "courseRating": 62.6,
+          "slopeRating": 100,
+          "par": 66
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "junior",
+      "name": "Junior",
+      "par": 66,
+      "distance": 2436,
+      "holeCount": 18
+    }
+  ],
+  "strokeIndex": [
+    2,
+    8,
+    6,
+    7,
+    9,
+    4,
+    5,
+    3,
+    1
+  ],
+  "lat": 46.703496,
+  "lon": -93.347121,
+  "source": "manual",
+  "attribution": "Scorekarta klubu: https://minnesotanational.com/wp-content/uploads/2025/02/scorecard.pdf (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů; okruh má 9 jamek podle webu klubu https://minnesotanational.com/, normy, par a délky odpališť platí za 18 jamek); Hřiště podle webu klubu https://minnesotanational.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1557709945, 2027-01-01",
+  "updatedAt": "2027-01-02T15:00:00.000Z",
+  "contact": {
+    "web": "https://minnesotanational.com/",
+    "phone": "+1 218 426 4444"
+  }
+}

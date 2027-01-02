@@ -3,36 +3,80 @@
   "name": "Collegiate Peaks Golf Course",
   "country": "US",
   "region": "Colorado",
-  "holeCount": 18,
+  "holeCount": 9,
+  "pars": [
+    4,
+    5,
+    4,
+    4,
+    5,
+    3,
+    4,
+    3,
+    4
+  ],
+  "tees": [
+    {
+      "id": "white-blue",
+      "name": "White/Blue",
+      "courseRating": 69.7,
+      "slopeRating": 124,
+      "par": 72,
+      "distance": 5679,
+      "ratings": {
+        "men": {
+          "courseRating": 69.7,
+          "slopeRating": 124,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 76.1,
+          "slopeRating": 141,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    },
+    {
+      "id": "green-gold",
+      "name": "Green/Gold",
+      "courseRating": 63.7,
+      "slopeRating": 106,
+      "par": 72,
+      "distance": 4707,
+      "ratings": {
+        "men": {
+          "courseRating": 63.7,
+          "slopeRating": 106,
+          "par": 72
+        },
+        "women": {
+          "courseRating": 68.0,
+          "slopeRating": 127,
+          "par": 72
+        }
+      },
+      "holeCount": 18
+    }
+  ],
+  "strokeIndex": [
+    5,
+    4,
+    7,
+    1,
+    8,
+    6,
+    2,
+    9,
+    3
+  ],
   "lat": 38.83718,
   "lon": -106.163026,
   "source": "manual",
-  "attribution": "Hřiště podle webu klubu https://www.collegiatepeaksgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/16177412, 2027-01-01",
-  "updatedAt": "2027-01-01T00:00:00.000Z",
+  "attribution": "Scorekarta klubu: https://www.collegiatepeaksgolf.com/media/widgetkit/scorecard-back-4c289050be42a38869d4739e349cfc6a.jpg (pary, délky, SI, normy, přečteno okem 2027-01-02; délky převedeny z yardů; okruh má 9 jamek podle webu klubu https://www.collegiatepeaksgolf.com/, normy, par a délky odpališť platí za 18 jamek); Hřiště podle webu klubu https://www.collegiatepeaksgolf.com/ (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/relation/16177412, 2027-01-01",
+  "updatedAt": "2027-01-02T15:00:00.000Z",
   "contact": {
     "web": "https://www.collegiatepeaksgolf.com/",
     "phone": "+1 719 395 8189"
-  },
-  "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "strokeIndex": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "ratings": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    },
-    "distance": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "OpenGolfAPI ani OpenStreetMap pary nemají úplné, karta klubu zatím nečtena"
-    }
   }
 }

@@ -3,18 +3,25 @@
   "name": "Carolina Golf Club at Botany Woods",
   "country": "US",
   "region": "South Carolina",
-  "holeCount": 18,
+  "holeCount": 9,
+  "pars": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "tees": [],
   "lat": 34.890541,
   "lon": -82.333099,
   "source": "manual",
-  "attribution": "Hřiště podle seznamu Carolinas Golf Association https://carolinasgolf.org/courses (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1197572977, 2027-01-01",
-  "updatedAt": "2027-01-01T23:30:00.000Z",
+  "attribution": "Počet jamek a samé pary 3: https://sites.google.com/view/carolinagolfbw/about-us (2027-01-02); Hřiště podle seznamu Carolinas Golf Association https://carolinasgolf.org/courses (ověřeno 2027-01-01); poloha OpenStreetMap contributors (ODbL), https://www.openstreetmap.org/way/1197572977, 2027-01-01",
+  "updatedAt": "2027-01-02T15:00:00.000Z",
   "gaps": {
-    "pars": {
-      "checked": "2027-01-01",
-      "reason": "unclear",
-      "note": "karta klubu zatím nenalezena"
-    },
     "strokeIndex": {
       "checked": "2027-01-01",
       "reason": "unclear",
